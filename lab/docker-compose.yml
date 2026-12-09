@@ -1,0 +1,6 @@
+services:
+  freqtrade:
+    image: freqtradeorg/freqtrade:stable
+    volumes:
+      - ./user_data:/freqtrade/user_data
+    command: trade --config /freqtrade/user_data/config.json --strategy LabBaseline

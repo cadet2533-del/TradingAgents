@@ -1,0 +1,37 @@
+name: Paper Lab
+on:
+  push:
+    branches: [ai-trading-lab]
+    paths: ['lab/**', '.github/workflows/paper-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: lab
+    steps:
+      - uses: actions/checkout@v4
+      - name: Static checks
+        run: |
+          python -m compileall -q .
+          python -c 'import json; c=json.load(open("user_data/config.json")); assert c["dry_run"] is True and c["trading_mode"]=="spot" and not c["exchange"]["key"] and not c["exchange"]["secret"]'
+      - name: Validate engine
+        run: |
+          docker compose pull
+          docker compose run --rm freqtrade list-strategies --config /freqtrade/user_data/config.json
+      - name: Historical data and baseline
+        run: |
+          docker compose run --rm freqtrade download-data --exchange kraken --pairs BTC/USDT ETH/USDT --timeframes 1h --days 700
+          docker compose run --rm freqtrade backtesting --config /freqtrade/user_data/config.json --strategy LabBaseline --timerange 20260101-20260701 --enable-protections --cache none | tee baseline-training.log
+          docker compose run --rm freqtrade backtesting --config /freqtrade/user_data/config.json --strategy LabBaseline --timerange 20260701-20261201 --enable-protections --cache none | tee baseline-holdout.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paper-lab-results
+          path: |
+            lab/*.log
+            lab/user_data/backtest_results/

@@ -1,0 +1,50 @@
+{
+  "dry_run": true,
+  "dry_run_wallet": 10000,
+  "trading_mode": "spot",
+  "max_open_trades": 2,
+  "stake_currency": "USDT",
+  "stake_amount": 500,
+  "tradable_balance_ratio": 0.99,
+  "timeframe": "1h",
+  "fee": 0.0015,
+  "exchange": {
+    "name": "kraken",
+    "key": "",
+    "secret": "",
+    "pair_whitelist": [
+      "BTC/USDT",
+      "ETH/USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "entry_pricing": {
+    "price_side": "same",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "exit_pricing": {
+    "price_side": "same",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "unfilledtimeout": {
+    "entry": 10,
+    "exit": 10,
+    "unit": "minutes"
+  },
+  "telegram": {
+    "enabled": false
+  },
+  "api_server": {
+    "enabled": false
+  },
+  "initial_state": "running",
+  "db_url": "sqlite:////freqtrade/user_data/lab.sqlite",
+  "dataformat_ohlcv": "feather"
+}

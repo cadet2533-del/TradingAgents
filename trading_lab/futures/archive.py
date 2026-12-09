@@ -1,24 +1,29 @@
 """Download official Binance Vision USD-M archives and validate the minute grid."""
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
-from hashlib import sha256
 import io
 import json
-from pathlib import Path
 import tempfile
 import time
-from urllib.request import urlopen
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
+from hashlib import sha256
+from pathlib import Path
+from urllib.request import urlopen
 
 import numpy as np
 import pandas as pd
 
 SYMBOLS = ("BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT")
-START, TRAIN_END, VALID_END, END = "2023-01-01", "2025-01-01", "2026-01-01", "2026-12-01"
+START, TRAIN_END, VALID_END, END = (
+    "2023-01-01",
+    "2025-01-01",
+    "2026-01-01",
+    "2026-12-01",
+)
 BASE = "https://data.binance.vision/data/futures/um/monthly"
 MINUTE_MS = 60_000
-COLUMNS = ("open", "high", "low", "close", "volume")
+COLUMNS = ("open", "high", "low", "close", "volume", "trades", "taker")
 CACHE = Path("trading_lab/runs/futures-cache")
 
 
@@ -83,10 +88,19 @@ def paths(symbol, month):
 
 def fetch_all(cache, start=START, end=END, workers=12):
     months = pd.date_range(start, end, inclusive="left", freq="MS")
-    rels = [name for market in SYMBOLS for month in months for name in paths(market, month)]
+    rels = [
+        name for market in SYMBOLS for month in months for name in paths(market, month)
+    ]
     results = {}
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for i, (name, sha) in enumerate(zip(rels, pool.map(lambda name: fetch_archive(cache, name), rels), strict=True), 1):
+        for i, (name, sha) in enumerate(
+            zip(
+                rels,
+                pool.map(lambda name: fetch_archive(cache, name), rels),
+                strict=True,
+            ),
+            1,
+        ):
             results[name] = sha
             if i % 40 == 0 or i == len(rels):
                 print(f"Verified {i}/{len(rels)} archives", flush=True)
@@ -103,7 +117,9 @@ def read_archive(path, columns):
             raise ValueError(f"Unexpected expanded size: {path.name}")
         raw = archive.read(info)
     skip = not raw.lstrip(b"\xef\xbb\xbf").split(b",", 1)[0].isdigit()
-    data = pd.read_csv(io.BytesIO(raw), header=None, usecols=columns, skiprows=int(skip))
+    data = pd.read_csv(
+        io.BytesIO(raw), header=None, usecols=columns, skiprows=int(skip)
+    )
     return data.to_numpy(dtype=np.float64)
 
 
@@ -111,7 +127,7 @@ def load(cache, start=START, end=END):
     """Return contiguous float32 price arrays, float64 rates and data coverage metadata."""
     origin, finish = minute(start), minute(end)
     months = pd.date_range(start, end, inclusive="left", freq="MS")
-    prices = np.full((len(SYMBOLS), finish - origin, 5), np.nan, np.float32)
+    prices = np.full((len(SYMBOLS), finish - origin, len(COLUMNS)), np.nan, np.float32)
     rates = np.zeros((len(SYMBOLS), finish - origin), np.float64)
     coverage = {}
     for symbol_id, symbol in enumerate(SYMBOLS):
@@ -119,45 +135,73 @@ def load(cache, start=START, end=END):
         breakdown = []
         for month in months:
             kline, funding = paths(symbol, month)
-            raw = read_archive(cache / kline, [0, 1, 2, 3, 4, 5])
+            raw = read_archive(cache / kline, [0, 1, 2, 3, 4, 5, 8, 9])
             timestamps = raw[:, 0].astype(np.int64)
             this = minute(month)
             next_ = minute(month + pd.offsets.MonthBegin())
             indices = timestamps // MINUTE_MS - origin
-            o, h, l, c, volume = raw[:, 1:].T
+            o, h, l, c, volume, trades, taker = raw[:, 1:].T
             if (
-                len(raw) == 0 or not np.isfinite(raw).all()
+                len(raw) == 0
+                or not np.isfinite(raw).all()
                 or np.any(timestamps % MINUTE_MS)
                 or np.any(np.diff(timestamps) <= 0)
-                or np.min(indices) < this - origin or np.max(indices) >= next_ - origin
-                or np.any(l <= 0) or np.any(h < np.maximum(o, c))
-                or np.any(l > np.minimum(o, c)) or np.any(volume < 0)
+                or np.min(indices) < this - origin
+                or np.max(indices) >= next_ - origin
+                or np.any(l <= 0)
+                or np.any(h < np.maximum(o, c))
+                or np.any(l > np.minimum(o, c))
+                or np.any(volume < 0)
+                or np.any(trades < 0)
+                or np.any(trades != trades.astype(np.int64))
+                or np.any(taker < 0)
+                or np.any(taker > volume + 1e-8)
             ):
                 raise ValueError(f"Invalid kline data in {kline}")
-            if len(raw) / (next_ - this) < .99:
-                raise ValueError(f"Less than 99% minute coverage in {kline}: {len(raw)}/{next_ - this}")
+            if len(raw) < 0.99 * (next_ - this):
+                raise ValueError(
+                    f"Less than 99% minute coverage in {kline}: {len(raw)}/{next_ - this}"
+                )
             prices[symbol_id, indices] = raw[:, 1:]
             fund = read_archive(cache / funding, [0, 1, 2])
             if not np.isfinite(fund).all() or len(fund) < 20:
                 raise ValueError(f"Invalid or incomplete funding data in {funding}")
             for stamp, interval, rate in fund:
-                nearest = int(round(stamp / MINUTE_MS))
+                nearest = round(stamp / MINUTE_MS)
                 if not 0 < interval <= 24 or abs(rate) >= 1:
                     raise ValueError(f"Invalid funding event in {funding}")
-                if nearest in seen_funding and seen_funding[nearest] != (rate, interval):
+                if nearest in seen_funding and seen_funding[nearest] != (
+                    rate,
+                    interval,
+                ):
                     raise ValueError(f"Conflicting funding events in {funding}")
                 seen_funding[nearest] = (rate, interval)
-            breakdown.append({"month": f"{month:%Y-%m}", "minutes": len(raw), "expected": next_ - this,
-                              "funding_rows": len(fund)})
-        actual_fund = sorted(stamp for stamp in seen_funding if origin <= stamp < finish)
+            breakdown.append(
+                {
+                    "month": f"{month:%Y-%m}",
+                    "minutes": len(raw),
+                    "expected": next_ - this,
+                    "funding_rows": len(fund),
+                }
+            )
+        actual_fund = sorted(
+            stamp for stamp in seen_funding if origin <= stamp < finish
+        )
         maximum_funding_gap = max(np.diff([origin, *actual_fund, finish]))
         # Funding cadence changes by contract and period. Flag gaps rather than assume 8h everywhere.
         for stamp in actual_fund:
             rates[symbol_id, stamp - origin] = seen_funding[stamp][0]
-        coverage[symbol] = {"minutes": int(np.isfinite(prices[symbol_id, :, 0]).sum()),
-                            "expected": finish - origin, "funding_events": len(actual_fund),
-                            "max_funding_gap_minutes": int(maximum_funding_gap), "monthly": breakdown}
-        print(f"{symbol}: {coverage[symbol]['minutes']} minutes, {len(actual_fund)} funding rows", flush=True)
+        coverage[symbol] = {
+            "minutes": int(np.isfinite(prices[symbol_id, :, 0]).sum()),
+            "expected": finish - origin,
+            "funding_events": len(actual_fund),
+            "max_funding_gap_minutes": int(maximum_funding_gap),
+            "monthly": breakdown,
+        }
+        print(
+            f"{symbol}: {coverage[symbol]['minutes']} minutes, {len(actual_fund)} funding rows",
+            flush=True,
+        )
     return prices, rates, coverage
 
 

@@ -2,18 +2,18 @@
 
 import math
 
-from numba import njit
 import numpy as np
 import pandas as pd
+from numba import njit
 
-INITIAL, RISK, MAX_POSITION, STOP = 10_000., .005, .18, .01
-DAILY_LIMIT, DRAWDOWN = .02, .10
-FEE, SLIP = .0005, .0002
+INITIAL, RISK, MAX_POSITION, STOP = 10_000.0, 0.005, 0.18, 0.01
+DAILY_LIMIT, DRAWDOWN, BOOK_RISK, PARTICIPATION = 0.02, 0.10, 0.015, 0.001
+FEE, SLIP = 0.0005, 0.0002
 
 
 @njit(cache=True)
 def mark(cash, qty, direction, fills, prices, fee, slip):
-    equity, gross = cash, 0.
+    equity, gross = cash, 0.0
     for j in range(len(qty)):
         if direction[j] == 0:
             continue
@@ -24,7 +24,19 @@ def mark(cash, qty, direction, fills, prices, fee, slip):
 
 
 @njit(cache=True)
-def close(cash, i, raw, qty, side, fills, balance_at_entry, counters_by_market, records, fee, slip):
+def close(
+    cash,
+    i,
+    raw,
+    qty,
+    side,
+    fills,
+    balance_at_entry,
+    counters_by_market,
+    records,
+    fee,
+    slip,
+):
     execution = raw * (1 - side[i] * slip)
     cost = qty[i] * execution * fee
     cash += side[i] * qty[i] * (execution - fills[i]) - cost
@@ -52,16 +64,17 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
     side = np.zeros(symbols, np.int8)
     fills = np.zeros(symbols)
     stops = np.zeros(symbols)
+    planned = np.zeros(symbols)
     expiry = np.zeros(symbols, np.int64)
     accrued = np.zeros(symbols)
     current = np.full(symbols, np.nan)
     adverse = np.empty(symbols)
     lowpath = np.empty(symbols)
-    counters = np.zeros(13)
+    counters = np.zeros(14)
     per_market = np.zeros((symbols, 2))
     days = np.empty((hi - lo) // 1440)
     cash = peak = previous = day_start = INITIAL
-    maximum_dd, worst_day, max_exposure = 0., 0., 0.
+    maximum_dd, worst_day, max_exposure = 0.0, 0.0, 0.0
     day_locked = halted = False
     active = 0
     for t in range(lo, hi):
@@ -91,7 +104,19 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
             if side[j] != 0 and np.isfinite(o):
                 stopped = not passive and side[j] * (o - stops[j]) <= 0
                 if stopped or t >= expiry[j]:
-                    cash = close(cash, j, o, qty, side, fills, accrued, per_market, counters, fee, slip)
+                    cash = close(
+                        cash,
+                        j,
+                        o,
+                        qty,
+                        side,
+                        fills,
+                        accrued,
+                        per_market,
+                        counters,
+                        fee,
+                        slip,
+                    )
                     counters[10] += stopped
                     active -= 1
 
@@ -111,10 +136,26 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
         if halted or day_locked or gross > opening:
             for j in range(symbols):
                 if side[j] != 0:
-                    cash = close(cash, j, current[j], qty, side, fills, accrued, per_market, counters, fee, slip)
-            active, opening, gross = 0, cash, 0.
+                    cash = close(
+                        cash,
+                        j,
+                        current[j],
+                        qty,
+                        side,
+                        fills,
+                        accrued,
+                        per_market,
+                        counters,
+                        fee,
+                        slip,
+                    )
+            active, opening, gross = 0, cash, 0.0
 
         if has_vote and not day_locked and not halted:
+            reserved = 0.0
+            for j in range(symbols):
+                if side[j] != 0:
+                    reserved += planned[j]
             for j in range(symbols):
                 v = votes[j, flags // width - 1]
                 raw = prices[j, t, 0]
@@ -124,10 +165,25 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
                 stop = fill * (1 - v * STOP)
                 stop_exec = stop * (1 - v * slip)
                 risk_per_unit = abs(fill - stop_exec) + fee * (fill + stop_exec)
-                notional = min(MAX_POSITION * opening, max(0., .98 * opening - gross))
-                units = min(notional / fill, opening * RISK / risk_per_unit) if not passive else notional / fill
+                notional = min(MAX_POSITION * opening, max(0.0, 0.98 * opening - gross))
+                units = (
+                    min(notional / fill, opening * RISK / risk_per_unit)
+                    if not passive
+                    else notional / fill
+                )
+                liquid = prices[j, t - 1, 4] * PARTICIPATION
+                if not np.isfinite(liquid):
+                    continue
+                units = min(units, liquid)
+                if not passive:
+                    units = min(
+                        units, max(0.0, opening * BOOK_RISK - reserved) / risk_per_unit
+                    )
                 if units * fill < 10:
                     continue
+                planned[j] = units * risk_per_unit
+                reserved += planned[j]
+                counters[13] = max(counters[13], reserved / opening)
                 qty[j], fills[j], stops[j], side[j] = units, fill, stop, v
                 expiry[j] = hi if passive else t + hold
                 entry_fee = qty[j] * fill * fee
@@ -149,7 +205,7 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
                 adverse[j] = point
             low, gross = mark(cash, qty, side, fills, adverse, fee, slip)
             if low <= floor or gross > low:
-                safe, unsafe = 0., 1.
+                safe, unsafe = 0.0, 1.0
                 for _ in range(24):
                     x = (safe + unsafe) / 2
                     for j in range(symbols):
@@ -168,12 +224,36 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
                 halted = low <= dd_floor
                 for j in range(symbols):
                     if side[j] != 0:
-                        cash = close(cash, j, adverse[j], qty, side, fills, accrued, per_market, counters, fee, slip)
+                        cash = close(
+                            cash,
+                            j,
+                            adverse[j],
+                            qty,
+                            side,
+                            fills,
+                            accrued,
+                            per_market,
+                            counters,
+                            fee,
+                            slip,
+                        )
                 active = 0
             elif not passive:
                 for j in range(symbols):
                     if side[j] != 0 and side[j] * (adverse[j] - stops[j]) <= 0:
-                        cash = close(cash, j, stops[j], qty, side, fills, accrued, per_market, counters, fee, slip)
+                        cash = close(
+                            cash,
+                            j,
+                            stops[j],
+                            qty,
+                            side,
+                            fills,
+                            accrued,
+                            per_market,
+                            counters,
+                            fee,
+                            slip,
+                        )
                         counters[10] += 1
                         active -= 1
             maximum_dd = max(maximum_dd, (peak - low) / peak)
@@ -184,7 +264,19 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
             if np.isfinite(c):
                 current[j] = c
             if side[j] != 0 and t == hi - 1:
-                cash = close(cash, j, current[j], qty, side, fills, accrued, per_market, counters, fee, slip)
+                cash = close(
+                    cash,
+                    j,
+                    current[j],
+                    qty,
+                    side,
+                    fills,
+                    accrued,
+                    per_market,
+                    counters,
+                    fee,
+                    slip,
+                )
         previous, gross = mark(cash, qty, side, fills, current, fee, slip)
         peak = max(peak, previous)
         max_exposure = max(max_exposure, gross / max(previous, 1e-12))
@@ -195,28 +287,72 @@ def replay(prices, rates, votes, width, lo, hi, hold, fee, slip, delay, passive=
     return cash, maximum_dd, worst_day, max_exposure, counters, per_market, days
 
 
-def metrics(prices, rates, votes, width, lo, hi, hold, start, symbols, *, stress=False, passive=False):
+def metrics(
+    prices,
+    rates,
+    votes,
+    width,
+    lo,
+    hi,
+    hold,
+    start,
+    symbols,
+    *,
+    stress=False,
+    passive=False,
+):
     fee, slip, delay = (2 * FEE, 2 * SLIP, 1) if stress else (FEE, SLIP, 0)
     final, dd, worst, leverage, count, per_market, days = replay(
-        prices, rates, np.ascontiguousarray(votes), width, lo, hi, hold, fee, slip, delay, passive
+        prices,
+        rates,
+        np.ascontiguousarray(votes),
+        width,
+        lo,
+        hi,
+        hold,
+        fee,
+        slip,
+        delay,
+        passive,
     )
     stamps = pd.date_range(start, periods=len(days), freq="D")
     equity = pd.Series(days, index=stamps)
     months_end = equity.groupby(equity.index.to_period("M")).last()
     monthly = months_end / months_end.shift(fill_value=INITIAL) - 1
     daily = days / np.concatenate(([INITIAL], days[:-1])) - 1
-    sharpe = math.sqrt(365) * daily.mean() / daily.std() if daily.std() else None
+    std = daily.std()
+    standardized = (daily - daily.mean()) / std if std else None
+    sharpe = math.sqrt(365) * daily.mean() / std if std else None
     return {
-        "final_usdt": final, "net_return": final / INITIAL - 1,
-        "max_drawdown": dd, "worst_day": worst, "max_gross_equity_ratio": leverage,
-        "geometric_monthly_return": (final / INITIAL) ** (1 / len(monthly)) - 1 if final > 0 else -1.,
+        "final_usdt": final,
+        "net_return": final / INITIAL - 1,
+        "max_drawdown": dd,
+        "worst_day": worst,
+        "max_gross_equity_ratio": leverage,
+        "max_planned_book_risk_at_entry": count[13],
+        "geometric_monthly_return": (final / INITIAL) ** (1 / len(monthly)) - 1
+        if final > 0
+        else -1.0,
         "profitable_month_fraction": float((monthly > 0).mean()),
-        "annualized_daily_sharpe": sharpe, "profit_factor": count[7] / count[8] if count[8] else None,
-        "trades": int(count[0]), "long_trades": int(count[1]), "short_trades": int(count[2]),
-        "fees_usdt": count[3], "slippage_usdt": count[4], "funding_pnl_usdt": count[5],
-        "turnover_usdt": count[6], "win_fraction": count[9] / count[0] if count[0] else None,
-        "stop_exits": int(count[10]), "daily_halts": int(count[11]),
+        "annualized_daily_sharpe": sharpe,
+        "daily_observations": len(daily),
+        "daily_skew": float(np.mean(standardized**3)) if std else None,
+        "daily_kurtosis": float(np.mean(standardized**4)) if std else None,
+        "profit_factor": count[7] / count[8] if count[8] else None,
+        "trades": int(count[0]),
+        "long_trades": int(count[1]),
+        "short_trades": int(count[2]),
+        "fees_usdt": count[3],
+        "slippage_usdt": count[4],
+        "funding_pnl_usdt": count[5],
+        "turnover_usdt": count[6],
+        "win_fraction": count[9] / count[0] if count[0] else None,
+        "stop_exits": int(count[10]),
+        "daily_halts": int(count[11]),
         "drawdown_halt_minute": int(count[12]) if count[12] else None,
         "monthly_returns": {str(month): value for month, value in monthly.items()},
-        "per_symbol": {s: {"trades": int(n), "net_usdt": pnl} for s, (n, pnl) in zip(symbols, per_market, strict=True)},
+        "per_symbol": {
+            s: {"trades": int(n), "net_usdt": pnl}
+            for s, (n, pnl) in zip(symbols, per_market, strict=True)
+        },
     }

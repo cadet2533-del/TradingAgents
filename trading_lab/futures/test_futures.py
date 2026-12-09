@@ -3,7 +3,14 @@ import unittest
 import numpy as np
 from PIL import Image
 
-from trading_lab.futures.chart_agent import CANDLES, HEIGHT, PANEL, WIDTH, draw_panel, inspect_panel
+from trading_lab.futures.chart_agent import (
+    CANDLES,
+    HEIGHT,
+    PANEL,
+    WIDTH,
+    draw_panel,
+    inspect_panel,
+)
 from trading_lab.futures.features import alignment, inputs
 from trading_lab.futures.replay import metrics
 from trading_lab.futures.statistics import adjust
@@ -11,7 +18,10 @@ from trading_lab.futures.study import OFFSETS, sample_masks
 
 
 def fixtures():
-    markets = np.broadcast_to(np.array([100., 100.1, 99.9, 100., 1.], np.float32), (5, 2880, 5)).copy()
+    markets = np.broadcast_to(
+        np.array([100.0, 100.1, 99.9, 100.0, 1000.0, 200.0, 500.0], np.float32),
+        (5, 2880, 7),
+    ).copy()
     return markets, np.zeros(markets.shape[:2])
 
 
@@ -38,12 +48,14 @@ class FuturesTests(unittest.TestCase):
         self.assertTrue(np.isnan(targets[0, 0]))
         lo, hi = OFFSETS["validation"]
         starts = np.array([lo - 3, lo, lo + 3, hi - 3])
-        self.assertEqual(sample_masks(starts, starts + 3)["validation"].tolist(),
-                         [False, False, True, False])
+        self.assertEqual(
+            sample_masks(starts, starts + 3)["validation"].tolist(),
+            [False, False, True, False],
+        )
 
     def test_long_short_and_funding_cash_flows(self):
         markets, rates = fixtures()
-        rates[0, 11] = .001
+        rates[0, 11] = 0.001
         votes = np.zeros(rates.shape, np.int8)
         votes[0, 9] = 1
         args = (1, 0, 2880, 5, "2025-01-01", tuple("ABCDE"))
@@ -53,15 +65,20 @@ class FuturesTests(unittest.TestCase):
         self.assertLess(long["funding_pnl_usdt"], 0)
         self.assertGreater(short["funding_pnl_usdt"], 0)
         for out in (long, short):
-            expected = 10_000 - out["fees_usdt"] - out["slippage_usdt"] + out["funding_pnl_usdt"]
+            expected = (
+                10_000
+                - out["fees_usdt"]
+                - out["slippage_usdt"]
+                + out["funding_pnl_usdt"]
+            )
             self.assertAlmostEqual(out["final_usdt"], expected)
             self.assertLess(out["max_gross_equity_ratio"], 1)
 
     def test_corrections_and_image_agent(self):
-        tests = [{"p": .001}, {"p": .04}, {"p": .05}, {"p": .5}]
+        tests = [{"p": 0.001}, {"p": 0.04}, {"p": 0.05}, {"p": 0.5}]
         adjust(tests)
-        self.assertAlmostEqual(tests[0]["holm_p"], .004)
-        self.assertAlmostEqual(tests[3]["bh_q"], .5)
+        self.assertAlmostEqual(tests[0]["holm_p"], 0.004)
+        self.assertAlmostEqual(tests[3]["bh_q"], 0.5)
         markets, _ = fixtures()
         markets[0, :20, 3] = 100.05
         bars, _, _ = inputs(markets[:, :CANDLES], 1)

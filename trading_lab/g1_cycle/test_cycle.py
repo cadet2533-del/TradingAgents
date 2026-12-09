@@ -20,7 +20,7 @@ class Cycle(unittest.TestCase):
         stamps = np.array([60_000, 60_001, 300_000, 300_010])
         market = Market.from_arrays(data, stamps, np.array([0.7, 0.01, 0.02, 0.4]))
         for side in (-1, 1):
-            value = outcome(market, np.array([1]), 4, np.array([side]))
+            value = outcome(market, np.array([1]), 4, np.array([side], dtype=np.int8))
             self.assertAlmostEqual(value.funding_cost[0], side * 320)
             self.assertAlmostEqual(value.gross[0], side * 1000)
             self.assertAlmostEqual(value.spread[0], 2.1)

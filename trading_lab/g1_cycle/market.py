@@ -184,7 +184,7 @@ def outcome(market, entry, horizon, side, multiplier=1):
     left = np.searchsorted(market.funding_ms, entry * 60_000, side="right")
     right = np.searchsorted(market.funding_ms, end * 60_000, side="right")
     funding = (
-        10_000
+        10_000.0
         * side
         * (market.cum_funding[right] - market.cum_funding[left])
         / price[entry]

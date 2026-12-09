@@ -477,289 +477,337 @@
       "minutes": 2059200,
       "expected": 2059200,
       "funding_events": 4290,
+      "invalid_microstructure_rows": 0,
       "max_funding_gap_minutes": 480,
       "monthly": [
         {
           "month": "2023-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-02",
           "minutes": 41760,
           "expected": 41760,
-          "funding_rows": 87
+          "funding_rows": 87,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         }
       ]
     },
@@ -767,289 +815,337 @@
       "minutes": 2059200,
       "expected": 2059200,
       "funding_events": 4290,
+      "invalid_microstructure_rows": 0,
       "max_funding_gap_minutes": 480,
       "monthly": [
         {
           "month": "2023-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-02",
           "minutes": 41760,
           "expected": 41760,
-          "funding_rows": 87
+          "funding_rows": 87,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         }
       ]
     },
@@ -1057,289 +1153,337 @@
       "minutes": 2059200,
       "expected": 2059200,
       "funding_events": 4290,
+      "invalid_microstructure_rows": 0,
       "max_funding_gap_minutes": 480,
       "monthly": [
         {
           "month": "2023-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-02",
           "minutes": 41760,
           "expected": 41760,
-          "funding_rows": 87
+          "funding_rows": 87,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         }
       ]
     },
@@ -1347,289 +1491,337 @@
       "minutes": 2059200,
       "expected": 2059200,
       "funding_events": 4290,
+      "invalid_microstructure_rows": 0,
       "max_funding_gap_minutes": 480,
       "monthly": [
         {
           "month": "2023-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-02",
           "minutes": 41760,
           "expected": 41760,
-          "funding_rows": 87
+          "funding_rows": 87,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         }
       ]
     },
@@ -1637,289 +1829,337 @@
       "minutes": 2059200,
       "expected": 2059200,
       "funding_events": 4290,
+      "invalid_microstructure_rows": 1,
       "max_funding_gap_minutes": 480,
       "monthly": [
         {
           "month": "2023-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2023-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 1
         },
         {
           "month": "2023-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-02",
           "minutes": 41760,
           "expected": 41760,
-          "funding_rows": 87
+          "funding_rows": 87,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2024-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2025-12",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-01",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-02",
           "minutes": 40320,
           "expected": 40320,
-          "funding_rows": 84
+          "funding_rows": 84,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-03",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-04",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-05",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-06",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-07",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-08",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-09",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-10",
           "minutes": 44640,
           "expected": 44640,
-          "funding_rows": 93
+          "funding_rows": 93,
+          "invalid_microstructure_rows": 0
         },
         {
           "month": "2026-11",
           "minutes": 43200,
           "expected": 43200,
-          "funding_rows": 90
+          "funding_rows": 90,
+          "invalid_microstructure_rows": 0
         }
       ]
     }
@@ -1951,7 +2191,7 @@
       "holdout": 1.0
     }
   },
-  "study_commit": "79841d472390f51609f25ce69ff8fb3ee55f0568",
-  "study_run": "48412027042",
-  "protocol_sha256": "2116949632a48a109f3af2fa22c2ce22310760c56930aea2a0eacb0deba818f1"
+  "study_commit": "dc877c0e93afa4ffefa43de60202ff9f346117ce",
+  "study_run": "48413558667",
+  "protocol_sha256": "6ae648df18add86ce72f0a96926b5c6bf035f9e67fee94e286950d88d0e1c5f4"
 }

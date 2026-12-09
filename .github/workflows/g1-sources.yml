@@ -1,0 +1,26 @@
+name: G1 primary source inventory
+on:
+  push:
+    branches: [ai-trading-lab]
+    paths: ['trading_lab/g1_cycle/sources.py', '.github/workflows/g1-sources.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+      - run: python -m trading_lab.g1_cycle.sources trading_lab/results/g1_cycle/sources.json
+      - name: Save availability evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add trading_lab/results/g1_cycle/sources.json
+          git commit -m "Archive public source inventory for ${GITHUB_SHA:0:7}"
+          git pull --rebase origin ai-trading-lab
+          git push origin HEAD:refs/heads/ai-trading-lab

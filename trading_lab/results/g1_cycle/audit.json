@@ -1,0 +1,6 @@
+{
+  "primary_windows": 135,
+  "independent_fomc_windows": 30,
+  "source_code_commit": "78828edfed743b48a048a9371d20e39496e79d6d",
+  "method": "Direct timestamp lookup in official monthly CSVs and independent signed cash-flow calculation at both latencies."
+}

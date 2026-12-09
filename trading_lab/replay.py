@@ -26,17 +26,22 @@ class Position:
     cost: float
     planned_loss: float
     entry_equity: float
+    fee: float
+    slippage: float
 
     @property
     def stop(self):
         return self.price * (1 - STOP)
 
     def proceeds(self, price):
-        return self.units * price * (1 - FEE)
+        return self.units * self.exit_fill(price) * (1 - self.fee)
+
+    def exit_fill(self, price):
+        return price * (1 - self.slippage)
 
 
 class Portfolio:
-    def __init__(self):
+    def __init__(self, *, fee=FEE, slippage=0.0, disable_underperformance=False):
         self.cash = INITIAL
         self.positions = {}
         self.trades = []
@@ -48,6 +53,10 @@ class Portfolio:
         self.worst_day = 0.0
         self.day_locked = False
         self.halted = False
+        self.fee = fee
+        self.slippage = slippage
+        self.disable_underperformance = disable_underperformance
+        self.disabled = None
 
     def equity(self, prices):
         return self.cash + sum(
@@ -65,10 +74,10 @@ class Portfolio:
         return max(self.day_start * (1 - DAY_LIMIT), self.peak * (1 - DRAWDOWN_LIMIT))
 
     def buy(self, pair, stamp, prices):
-        if self.day_locked or self.halted or pair in self.positions:
+        if self.day_locked or self.halted or self.disabled or pair in self.positions:
             return
 
-        price = prices[pair]
+        price = prices[pair] * (1 + self.slippage)
         equity = self.equity(prices)
         # Reserve risk for existing stops before committing cash to another position.
         floor = self.cash + sum(
@@ -76,25 +85,35 @@ class Portfolio:
             for symbol, pos in self.positions.items()
         )
         headroom = floor - self.risk_floor()
-        unit_loss = price * (1 + FEE) - price * (1 - STOP) * (1 - FEE)
+        unit_cost = price * (1 + self.fee)
+        unit_stop = price * (1 - STOP) * (1 - self.slippage) * (1 - self.fee)
+        unit_loss = unit_cost - unit_stop
         units = min(
             equity * TRADE_RISK / unit_loss,
             max(0, headroom) / unit_loss,
-            self.cash / (price * (1 + FEE)),
+            self.cash / unit_cost,
         )
         if units * price < MIN_NOTIONAL:
             return
 
-        cost = min(self.cash, units * price * (1 + FEE))
+        cost = min(self.cash, units * unit_cost)
         self.cash -= cost
         self.positions[pair] = Position(
-            stamp.isoformat(), price, units, cost, units * unit_loss, equity
+            stamp.isoformat(),
+            price,
+            units,
+            cost,
+            units * unit_loss,
+            equity,
+            self.fee,
+            self.slippage,
         )
 
     def sell(self, pair, stamp, price, reason):
         position = self.positions.pop(pair)
         proceeds = position.proceeds(price)
-        fees = position.units * (position.price + price) * FEE
+        exit_fill = position.exit_fill(price)
+        fees = position.units * (position.price + exit_fill) * self.fee
         self.cash += proceeds
         self.trades.append(
             {
@@ -102,7 +121,7 @@ class Portfolio:
                 "opened": position.opened,
                 "closed": stamp.isoformat(),
                 "entry": position.price,
-                "exit": price,
+                "exit": exit_fill,
                 "quantity": position.units,
                 "cost": position.cost,
                 "planned_loss": position.planned_loss,
@@ -112,6 +131,19 @@ class Portfolio:
                 "reason": reason,
             }
         )
+        if (
+            self.disable_underperformance
+            and self.disabled is None
+            and reason != "end_of_range"
+            and len(self.trades) >= 12
+        ):
+            recent = fsum(trade["pnl"] for trade in self.trades[-12:])
+            if recent <= -0.02 * INITIAL:
+                self.disabled = {
+                    "time": stamp.isoformat(),
+                    "net_pnl_last_12": recent,
+                    "closed_trades": len(self.trades),
+                }
 
     def flatten(self, stamp, prices, reason):
         for pair in list(self.positions):
@@ -170,14 +202,28 @@ class Portfolio:
         return self.check_limits(stamp, prices)
 
 
-def replay(frames, start, end):
-    portfolio = Portfolio()
+def replay(
+    frames,
+    start,
+    end,
+    *,
+    signals_by_pair=None,
+    fee=FEE,
+    slippage=0.0,
+    disable_underperformance=False,
+    entries_allowed=None,
+):
+    portfolio = Portfolio(
+        fee=fee, slippage=slippage, disable_underperformance=disable_underperformance
+    )
     close_equity = INITIAL
     equity_curve = []
     views = {}
     for pair in PAIRS:
         frame = frames[pair].copy()
-        enter, exit_ = signals(frame)
+        enter, exit_ = (
+            signals(frame) if signals_by_pair is None else signals_by_pair[pair]
+        )
         frame["enter"] = enter.shift(fill_value=False)
         frame["exit"] = exit_.shift(fill_value=False)
         views[pair] = frame.loc[(frame.date >= start) & (frame.date < end)].itertuples(
@@ -197,9 +243,10 @@ def replay(frames, start, end):
         for pair, bar in candles.items():
             if pair in portfolio.positions and bar.exit:
                 portfolio.sell(pair, stamp, bar.open, "model_exit")
-        for pair, bar in candles.items():
-            if bar.enter:
-                portfolio.buy(pair, stamp, opening)
+        if entries_allowed is None or entries_allowed(stamp):
+            for pair, bar in candles.items():
+                if bar.enter:
+                    portfolio.buy(pair, stamp, opening)
 
         lows = {pair: bar.low for pair, bar in candles.items()}
         adverse_equity = portfolio.stress_candle(stamp, opening, lows)
@@ -223,6 +270,7 @@ def replay(frames, start, end):
     return {
         "final_equity": close_equity,
         "total_fees": fsum(trade["fees"] for trade in portfolio.trades),
+        "strategy_disabled": portfolio.disabled,
         "max_drawdown": portfolio.max_drawdown,
         "worst_day": portfolio.worst_day,
         "trades": portfolio.trades,

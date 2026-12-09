@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Рейтинг стратегий · AI Trading Lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./research.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">∿</span>AI Trading Lab</div>
+    <div class="mode"><a href="./">Портфель</a></div>
+  </header>
+  <main>
+    <div class="page-heading">
+      <div><h1>Рейтинг стратегий</h1><p id="period">Сравнение на исторических данных</p></div>
+    </div>
+    <p id="status" role="status">Для просмотра рейтинга включите JavaScript или откройте <a href="./api/research">результаты в JSON</a>.</p>
+    <div id="research" hidden>
+      <section id="metrics" class="metrics" aria-label="Сравнение ИИ и фиксированного EMA"></section>
+      <section class="panel">
+        <h2>Контрольные прогоны</h2>
+        <p>Доходность с комиссиями и проскальзыванием. Каждый период начинает с 10 000 виртуальных USDT.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Место</th><th>Стратегия</th><th>Обучение 2025</th><th>Walk-forward</th><th>Стресс</th><th>Последнее окно</th><th>Просадка</th><th>Сделки</th><th>Отключения</th></tr>
+            </thead>
+            <tbody id="rankings"></tbody>
+          </table>
+        </div>
+        <p>Место присваивается стратегиям с 12 контрольными сделками или более.</p>
+      </section>
+      <section class="panel research-panel">
+        <h2>Автоматические отключения</h2>
+        <p>Если 12 последних сделок потеряли суммарно 2% начального капитала, новые входы блокируются до конца окна.</p>
+        <div class="table-wrap">
+          <table><thead><tr><th>UTC</th><th>Стратегия</th><th>Сделок к отключению</th><th>P&amp;L 12 сделок, USDT</th></tr></thead><tbody id="disabled"></tbody></table>
+        </div>
+      </section>
+      <section class="panel research-panel">
+        <h2>Журнал решений TradingAgents</h2>
+        <p id="model"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Снимок на дату UTC</th><th>Квант</th><th>Риск</th><th>Распределитель</th><th>Действие</th></tr></thead>
+            <tbody id="decisions"></tbody>
+          </table>
+        </div>
+      </section>
+      <footer><a href="./api/research">Все результаты в JSON</a> · <a href="./api/agent-decisions">Журнал JSONL</a></footer>
+    </div>
+  </main>
+</body>
+</html>

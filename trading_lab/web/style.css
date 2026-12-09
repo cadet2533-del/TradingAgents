@@ -220,7 +220,7 @@ dd {
 #error {
   color: var(--loss);
 }
-#script-fallback a {
+a {
   color: var(--mint);
 }
 #error,
@@ -285,4 +285,8 @@ footer {
   .plot {
     height: 230px;
   }
+}
+
+.research-panel {
+  margin: 14px 0;
 }

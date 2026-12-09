@@ -52,9 +52,11 @@ def _chunk(cache, pair, month):
     )
 
 
-def load_candles(cache: Path, start: pd.Timestamp, end: pd.Timestamp):
-    """Use a 50-hour warmup and require every hour before the exclusive end."""
-    warmup = start - pd.Timedelta(hours=50)
+def load_candles(
+    cache: Path, start: pd.Timestamp, end: pd.Timestamp, *, warmup_hours=50
+):
+    """Require every hour from the start of the warmup to the exclusive end."""
+    warmup = start - pd.Timedelta(hours=warmup_hours)
     first_month = warmup.normalize().replace(day=1)
     last_month = (end - pd.Timedelta(hours=1)).normalize().replace(day=1)
     months = pd.date_range(first_month, last_month, freq="MS")

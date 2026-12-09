@@ -6,10 +6,17 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 WEB = Path(__file__).parent / "web"
+RESULTS = WEB.parent / "results"
 ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
     "/style.css": ("style.css", "text/css; charset=utf-8"),
+    "/research.html": ("research.html", "text/html; charset=utf-8"),
+    "/research.js": ("research.js", "text/javascript; charset=utf-8"),
+}
+RESEARCH = {
+    "/api/research": ("stage2.json", "application/json"),
+    "/api/agent-decisions": ("agent-decisions.jsonl", "application/x-ndjson"),
 }
 
 
@@ -19,16 +26,24 @@ def handler_for(report):
             path = urlsplit(self.path).path
             if path == "/api/report":
                 self.send_report()
+            elif path in RESEARCH:
+                name, content_type = RESEARCH[path]
+                self.send_file(RESULTS / name, content_type)
             elif path in ASSETS:
                 name, content_type = ASSETS[path]
-                try:
-                    body = (WEB / name).read_bytes()
-                except OSError:
-                    self.send_error(503, "Monitor assets unavailable")
-                else:
-                    self.send_body(200, content_type, body)
+                self.send_file(WEB / name, content_type)
             else:
                 self.send_error(404)
+
+        def send_file(self, path, content_type):
+            try:
+                body = path.read_bytes()
+            except FileNotFoundError:
+                self.send_error(404, "Monitor asset unavailable")
+            except OSError:
+                self.send_error(503, "Monitor asset unreadable")
+            else:
+                self.send_body(200, content_type, body)
 
         def send_report(self):
             try:

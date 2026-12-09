@@ -156,6 +156,20 @@ async function main() {
     const api = await page.request.get(`${monitor.url}/api/report`);
     assert.equal(api.status(), 200);
     assert.equal(await api.text(), bytes);
+    await page.getByRole("link", { name: "Рейтинг стратегий" }).click();
+    await page.locator("#research").waitFor({ state: "visible" });
+    const researchResponse = await page.request.get(`${prefix}api/research`);
+    const research = await researchResponse.json();
+    assert.equal(await page.locator("#rankings tr").count(), research.strategies.length);
+    assert.equal(await page.locator("#decisions tr").count(), research.agent_model.checkpoints);
+    assert.equal(
+      await page.locator("#disabled tr").count(),
+      research.strategies.reduce((sum, strategy) => sum + strategy.disabled_folds, 0),
+    );
+    assert.equal(
+      await page.locator("#metrics .metric strong").nth(2).textContent(),
+      number.format(research.strategies.find((strategy) => strategy.id === "ai").control_trades),
+    );
     assert.deepEqual(errors, []);
     await page.close();
 

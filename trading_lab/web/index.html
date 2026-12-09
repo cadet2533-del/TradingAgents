@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Trading Lab</title>
-  <link rel="stylesheet" href="/style.css">
-  <script type="module" src="/app.js"></script>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -14,9 +14,11 @@
   </header>
   <main>
     <div class="page-heading">
-      <div><h1>Портфель</h1><p id="period">Загрузка отчёта…</p></div>
-      <button id="refresh" type="button">Обновить отчёт</button>
+      <div><h1>Портфель</h1><p id="period">Исторический портфель</p></div>
+      <button id="refresh" type="button" disabled>Обновить отчёт</button>
     </div>
+    <p id="script-fallback" role="status">Интерфейс не запущен. Обновите страницу или <a href="./api/report">откройте отчёт в JSON</a>.</p>
+    <p id="load-status" role="status" hidden></p>
     <p id="error" role="status" hidden></p>
     <div id="report" hidden>
       <section id="metrics" class="metrics" aria-label="Результаты портфеля"></section>
@@ -50,7 +52,7 @@
           </div>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Актив</th><th>Закрытие (UTC)</th><th>Риск, USDT</th><th>P&amp;L, USDT</th><th>Причина</th></tr></thead>
+              <thead><tr><th>Актив</th><th>Закрытие (UTC)</th><th>Риск, USDT</th><th>Комиссии, USDT</th><th>Чистый P&amp;L, USDT</th><th>Причина</th></tr></thead>
               <tbody id="trades"></tbody>
             </table>
           </div>

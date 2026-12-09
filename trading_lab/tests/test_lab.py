@@ -13,7 +13,14 @@ from freqtrade.enums import RunMode
 
 from trading_lab.monitor import handler_for
 from trading_lab.replay import Portfolio, replay
-from trading_lab.settings import DAY_LIMIT, DRAWDOWN_LIMIT, INITIAL, PAIRS, TRADE_RISK
+from trading_lab.settings import (
+    DAY_LIMIT,
+    DRAWDOWN_LIMIT,
+    FEE,
+    INITIAL,
+    PAIRS,
+    TRADE_RISK,
+)
 from trading_lab.signals import signals
 from trading_lab.strategies.LabStrategy import LabStrategy
 
@@ -45,6 +52,9 @@ class RiskTests(unittest.TestCase):
         for trade in self.book.trades:
             self.assertEqual(trade["reason"], "stop")
             self.assertAlmostEqual(trade["pnl"], -trade["planned_loss"])
+            gross = trade["quantity"] * (trade["exit"] - trade["entry"])
+            self.assertAlmostEqual(trade["fees"], gross - trade["pnl"])
+            self.assertAlmostEqual(trade["fees"], trade["quantity"] * 198 * FEE)
 
     def test_daily_boundary_flattens_and_resets_at_utc_midnight(self):
         self.book.buy(PAIRS[0], self.stamp, self.price)
@@ -112,6 +122,9 @@ class RiskTests(unittest.TestCase):
         self.assertGreater(report["max_drawdown"], DRAWDOWN_LIMIT)
         self.assertGreater(report["worst_day"], DAY_LIMIT)
         self.assertTrue(report["equity_curve"][-1]["drawdown_lock"])
+        self.assertAlmostEqual(
+            report["total_fees"], sum(t["fees"] for t in report["trades"])
+        )
 
     def test_signal_is_prefix_invariant(self):
         frame = pd.DataFrame({"close": [100 + i / 4 for i in range(75)], "volume": 1})
@@ -150,6 +163,24 @@ class MonitorTests(unittest.TestCase):
                         )
                     with urlopen(base) as response:
                         self.assertIn(b"AI Trading Lab", response.read())
+                    with patch("sys.stderr") as stderr:
+                        stderr.write.side_effect = BrokenPipeError
+                        with urlopen(base + "/api/report", timeout=2) as response:
+                            self.assertEqual(response.status, 200)
+                    for body in ("{broken", "[]"):
+                        path.write_text(body)
+                        with self.assertRaises(HTTPError) as malformed:
+                            urlopen(base + "/api/report")
+                        with malformed.exception as response:
+                            self.assertEqual(response.code, 422)
+                            self.assertIn("повреждён", json.load(response)["error"])
+                    path.unlink()
+                    path.mkdir()
+                    with self.assertRaises(HTTPError) as unreadable:
+                        urlopen(base + "/api/report")
+                    with unreadable.exception as response:
+                        self.assertEqual(response.code, 503)
+                        self.assertIn("прочитать", json.load(response)["error"])
                     for route, status, method in [
                         ("/../.git/config", 404, "GET"),
                         ("/api/report", 501, "POST"),

@@ -1,6 +1,7 @@
 """Cash-only portfolio replay; orders are arithmetic on historical candles."""
 
 from dataclasses import dataclass
+from math import fsum
 
 import pandas as pd
 
@@ -93,6 +94,7 @@ class Portfolio:
     def sell(self, pair, stamp, price, reason):
         position = self.positions.pop(pair)
         proceeds = position.proceeds(price)
+        fees = position.units * (position.price + price) * FEE
         self.cash += proceeds
         self.trades.append(
             {
@@ -106,6 +108,7 @@ class Portfolio:
                 "planned_loss": position.planned_loss,
                 "entry_equity": position.entry_equity,
                 "pnl": proceeds - position.cost,
+                "fees": fees,
                 "reason": reason,
             }
         )
@@ -219,6 +222,7 @@ def replay(frames, start, end):
 
     return {
         "final_equity": close_equity,
+        "total_fees": fsum(trade["fees"] for trade in portfolio.trades),
         "max_drawdown": portfolio.max_drawdown,
         "worst_day": portfolio.worst_day,
         "trades": portfolio.trades,

@@ -18,23 +18,48 @@ def handler_for(report):
         def do_GET(self):
             path = urlsplit(self.path).path
             if path == "/api/report":
-                try:
-                    self.send_body(200, "application/json", report.read_bytes())
-                except FileNotFoundError:
-                    self.send_body(
-                        404,
-                        "application/json",
-                        json.dumps(
-                            {
-                                "error": "Отчёт ещё не создан. Запустите исторический тест."
-                            }
-                        ).encode(),
-                    )
+                self.send_report()
             elif path in ASSETS:
                 name, content_type = ASSETS[path]
-                self.send_body(200, content_type, (WEB / name).read_bytes())
+                try:
+                    body = (WEB / name).read_bytes()
+                except OSError:
+                    self.send_error(503, "Monitor assets unavailable")
+                else:
+                    self.send_body(200, content_type, body)
             else:
                 self.send_error(404)
+
+        def send_report(self):
+            try:
+                body = report.read_bytes()
+                if not isinstance(json.loads(body), dict):
+                    raise TypeError("Expected a JSON object")
+            except FileNotFoundError:
+                self.report_error(
+                    404, "Отчёт ещё не создан. Запустите исторический тест."
+                )
+            except OSError:
+                self.report_error(503, "Сервер не смог прочитать файл отчёта.")
+            except (TypeError, ValueError):
+                self.report_error(
+                    422, "Файл отчёта повреждён. Повторите исторический тест."
+                )
+            else:
+                self.send_body(200, "application/json", body)
+
+        def report_error(self, status, message):
+            self.send_body(
+                status, "application/json", json.dumps({"error": message}).encode()
+            )
+
+        def log_message(self, format, *args):
+            try:
+                super().log_message(format, *args)
+            except (OSError, ValueError):
+                # BaseHTTPRequestHandler writes the access log before the response headers.
+                # The monitor must still reply if its launcher has closed stderr.
+                pass
 
         def send_body(self, status, content_type, body):
             self.send_response(status)

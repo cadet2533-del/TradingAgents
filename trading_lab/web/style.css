@@ -111,6 +111,10 @@ select {
 button {
   cursor: pointer;
 }
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
 button:hover,
 button[aria-pressed="true"] {
   border-color: #4b967b;
@@ -215,6 +219,13 @@ dd {
 .negative,
 #error {
   color: var(--loss);
+}
+#script-fallback a {
+  color: var(--mint);
+}
+#error,
+#load-status {
+  margin-bottom: 12px;
 }
 .table-wrap {
   overflow: auto;

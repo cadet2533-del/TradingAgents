@@ -4,3 +4,4 @@ coverage/
 *.log
 .env
 dist-bin/
+.venv-trading-lab/

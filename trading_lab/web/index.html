@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Trading Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">∿</span>AI Trading Lab</div>
+    <div class="mode"><span aria-hidden="true"></span> Историческая симуляция</div>
+  </header>
+  <main>
+    <div class="page-heading">
+      <div><h1>Портфель</h1><p id="period">Загрузка отчёта…</p></div>
+      <button id="refresh" type="button">Обновить отчёт</button>
+    </div>
+    <p id="error" role="status" hidden></p>
+    <div id="report" hidden>
+      <section id="metrics" class="metrics" aria-label="Результаты портфеля"></section>
+      <div class="overview">
+        <section class="panel chart-panel">
+          <div class="panel-heading">
+            <div><h2>Капитал</h2><p>Стоимость позиций с учётом комиссии выхода</p></div>
+            <fieldset class="ranges" aria-label="Период графика">
+              <button type="button" data-days="30">30 дней</button>
+              <button type="button" data-days="90">90 дней</button>
+              <button type="button" data-days="0" aria-pressed="true">Весь период</button>
+            </fieldset>
+          </div>
+          <div class="plot">
+            <canvas id="chart" role="img" aria-label="График капитала в USDT"></canvas>
+          </div>
+          <p id="chart-state" class="chart-state"></p>
+        </section>
+        <section class="panel risk-panel">
+          <h2>Лимиты риска</h2>
+          <div id="limits"></div>
+          <p id="risk-state" class="risk-state"></p>
+          <div id="events"></div>
+        </section>
+      </div>
+      <div class="overview details">
+        <section class="panel">
+          <div class="panel-heading">
+            <div><h2>Закрытые сделки</h2><p id="trade-count"></p></div>
+            <label>Пара <select id="pair"><option value="">Все пары</option></select></label>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Актив</th><th>Закрытие (UTC)</th><th>Риск, USDT</th><th>P&amp;L, USDT</th><th>Причина</th></tr></thead>
+              <tbody id="trades"></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="panel">
+          <h2>Контрольный прогон Freqtrade</h2>
+          <p>Те же свечи и сигналы. Прогон использует стопы на сделку.</p>
+          <dl id="baseline"></dl>
+          <p class="note">Дневной лимит и ограничение просадки применяются в симуляции портфеля выше.</p>
+        </section>
+      </div>
+      <footer id="source"></footer>
+    </div>
+  </main>
+</body>
+</html>

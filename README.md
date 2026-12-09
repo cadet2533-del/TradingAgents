@@ -120,6 +120,7 @@ and answers; it does not place trades.
 
 ## Documentation
 
+- [AI Trading Lab](trading_lab/README.md) runs local crypto portfolio simulations and Freqtrade backtests without API keys.
 - [Install](docs/install.md): the installer, npm, release files and updates.
 - [Usage](docs/usage.md): the terminal, one-off questions, sessions, agents and skills, sources, sync and limits.
 - [Models](docs/models.md): providers, keys, reasoning and OpenAI-compatible servers.

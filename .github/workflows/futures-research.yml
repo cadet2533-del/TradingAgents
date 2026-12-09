@@ -33,7 +33,14 @@ jobs:
           python -m unittest trading_lab.futures.test_futures -v
       - name: Load verified Binance data and execute research
         run: |
-          python -m trading_lab.futures.study --out "$RUNNER_TEMP/futures-results"
+          set +e
+          python -m trading_lab.futures.study --out "$RUNNER_TEMP/futures-results" 2>&1 | tee "$RUNNER_TEMP/futures.log"
+          status=${PIPESTATUS[0]}
+          set -e
+          if [ "$status" -ne 0 ]; then
+            printf '::error::%s\n' "$(tail -n 1 "$RUNNER_TEMP/futures.log" | cut -c1-300)"
+            exit "$status"
+          fi
           python -m trading_lab.futures.summary "$RUNNER_TEMP/futures-results"
           cat "$RUNNER_TEMP/futures-results/README.md" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

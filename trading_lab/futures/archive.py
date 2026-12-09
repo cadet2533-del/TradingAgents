@@ -143,7 +143,7 @@ def load(cache, start=START, end=END):
             o, h, l, c, volume, trades, taker = raw[:, 1:].T
             if (
                 len(raw) == 0
-                or not np.isfinite(raw).all()
+                or not np.isfinite(raw[:, :6]).all()
                 or np.any(timestamps % MINUTE_MS)
                 or np.any(np.diff(timestamps) <= 0)
                 or np.min(indices) < this - origin
@@ -152,16 +152,23 @@ def load(cache, start=START, end=END):
                 or np.any(h < np.maximum(o, c))
                 or np.any(l > np.minimum(o, c))
                 or np.any(volume < 0)
-                or np.any(trades < 0)
-                or np.any(trades != trades.astype(np.int64))
-                or np.any(taker < 0)
-                or np.any(taker > volume + 1e-8)
             ):
                 raise ValueError(f"Invalid kline data in {kline}")
             if len(raw) < 0.99 * (next_ - this):
                 raise ValueError(
                     f"Less than 99% minute coverage in {kline}: {len(raw)}/{next_ - this}"
                 )
+            # Keep valid minute prices when a supplemental exchange field fails
+            # its own invariants. Features requiring these fields are excluded.
+            bad_flow = (
+                ~np.isfinite(trades)
+                | ~np.isfinite(taker)
+                | (trades < 0)
+                | (trades % 1 != 0)
+                | (taker < 0)
+                | (taker > volume + 1e-8)
+            )
+            raw[bad_flow, 6:] = np.nan
             prices[symbol_id, indices] = raw[:, 1:]
             fund = read_archive(cache / funding, [0, 1, 2])
             if not np.isfinite(fund).all() or len(fund) < 20:
@@ -182,6 +189,7 @@ def load(cache, start=START, end=END):
                     "minutes": len(raw),
                     "expected": next_ - this,
                     "funding_rows": len(fund),
+                    "invalid_microstructure_rows": int(bad_flow.sum()),
                 }
             )
         actual_fund = sorted(
@@ -195,6 +203,9 @@ def load(cache, start=START, end=END):
             "minutes": int(np.isfinite(prices[symbol_id, :, 0]).sum()),
             "expected": finish - origin,
             "funding_events": len(actual_fund),
+            "invalid_microstructure_rows": sum(
+                row["invalid_microstructure_rows"] for row in breakdown
+            ),
             "max_funding_gap_minutes": int(maximum_funding_gap),
             "monthly": breakdown,
         }

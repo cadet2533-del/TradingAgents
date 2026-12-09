@@ -1,0 +1,25 @@
+name: Binance futures research
+on:
+  push:
+    branches: [ai-trading-lab]
+    paths: [".github/workflows/futures-research.yml", "trading_lab/futures/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify Binance USD-M archive access
+        shell: bash
+        run: |
+          set -euo pipefail
+          root=https://data.binance.vision/data/futures/um/monthly
+          for name in klines/BTCUSDT/1m/BTCUSDT-1m-2023-01 fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-01; do
+            curl -fsSL --max-time 40 --retry 1 "$root/$name.zip" -o sample.zip
+            curl -fsSL --max-time 40 --retry 1 "$root/$name.zip.CHECKSUM" -o sample.sha256
+            expected=$(cut -d' ' -f1 sample.sha256)
+            printf '%s  sample.zip\n' "$expected" | sha256sum --check
+            unzip -l sample.zip
+          done

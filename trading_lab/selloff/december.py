@@ -71,48 +71,53 @@ def read_prices(path, first, last):
 
 def load_funding(symbol, days):
     start, end = minute(START) * 60000, minute(days[-1] + pd.Timedelta(days=1)) * 60000
-    errors = []
-    url = "https://fapi.binance.com/fapi/v1/fundingRate?" + urlencode(
-        dict(symbol=symbol, startTime=start, endTime=end - 1, limit=1000)
-    )
+    # The current-month object may already contain the required prefix. Read only
+    # funding from December, never prices or any reserved-year object.
+    relative = f"fundingRate/{symbol}/{symbol}-fundingRate-2026-12.zip"
     try:
-        body = get(url, 1000000)
-        rows = json.loads(body)
-        if (
-            not isinstance(rows, list)
-            or not rows
-            or any(r["symbol"] != symbol for r in rows)
-        ):
-            raise ValueError("missing symbol data")
-        data = [(int(r["fundingTime"]), float(r["fundingRate"])) for r in rows]
-        evidence = {
-            "url": url,
-            "sha256": hashlib.sha256(body).hexdigest(),
-            "rows": data,
-        }
-    except (OSError, ValueError, KeyError, TypeError) as exc:
-        errors.append(str(exc))
-        data = []
-        archive_evidence = {}
+        sha = fetch_archive(CACHE, relative)
+        raw = read_archive(CACHE / relative, [0, 2])
+        data = [(int(t), float(rate)) for t, rate in raw if start <= t < end]
+        if not data or data[-1][0] < end - 8 * 3600000 - 60000:
+            raise ValueError("December monthly object has insufficient prefix")
+        evidence = {"monthly_url": f"{BASE}/{relative}", "sha256": sha, "rows": data}
+    except (OSError, ValueError) as monthly_error:
+        url = "https://fapi.binance.com/fapi/v1/fundingRate?" + urlencode(
+            dict(symbol=symbol, startTime=start, endTime=end - 1, limit=1000)
+        )
         try:
-            for day in days:
-                relative = (
-                    f"fundingRate/{symbol}/{symbol}-fundingRate-{day:%Y-%m-%d}.zip"
-                )
-                file, sha = daily(CACHE, relative)
-                archive_evidence[relative] = sha
-                raw = read_archive(file, [0, 2])
-                data.extend((int(t), float(rate)) for t, rate in raw)
-        except (OSError, ValueError) as e:
-            raise RuntimeError(
-                "No verified funding for "
-                + symbol
-                + "; official history: "
-                + ", ".join(errors)
-                + "; daily archive: "
-                + str(e)
-            ) from e
-        evidence = {"daily_sha256": archive_evidence, "rows": data}
+            body = get(url, 1000000)
+            rows = json.loads(body)
+            if (
+                not isinstance(rows, list)
+                or not rows
+                or any(r["symbol"] != symbol for r in rows)
+            ):
+                raise ValueError("missing symbol data")
+            data = [(int(r["fundingTime"]), float(r["fundingRate"])) for r in rows]
+            evidence = {
+                "url": url,
+                "sha256": hashlib.sha256(body).hexdigest(),
+                "rows": data,
+            }
+        except (OSError, ValueError, TypeError, KeyError) as api_error:
+            data = []
+            archives = {}
+            try:
+                for day in days:
+                    file, sha = daily(
+                        CACHE,
+                        f"fundingRate/{symbol}/{symbol}-fundingRate-{day:%Y-%m-%d}.zip",
+                    )
+                    archives[file.name] = sha
+                    data.extend(
+                        (int(t), float(r)) for t, r in read_archive(file, [0, 2])
+                    )
+                evidence = {"daily_sha256": archives, "rows": data}
+            except (OSError, ValueError) as daily_error:
+                raise RuntimeError(
+                    f"{symbol} funding: monthly {monthly_error}; official API {api_error}; daily {daily_error}"
+                ) from daily_error
     stamps = np.array([v[0] for v in data], np.int64)
     rates = np.array([v[1] for v in data])
     gap = np.diff(np.r_[start, stamps, end])

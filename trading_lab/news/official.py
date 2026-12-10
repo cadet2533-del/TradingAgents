@@ -65,6 +65,34 @@ def audit():
                 row["history_literals"] = sorted(
                     set(re.findall(r'/history[^\s"\'<>]{0,80}', text))
                 )[:25]
+                row["public_page_fields"] = sorted(
+                    set(re.findall(r"(?:data-[\w-]+|window\.[\w]+)(?==|\s*=)", text))
+                )[:160]
+                row["historic_literals"] = list(
+                    dict.fromkeys(
+                        re.findall(
+                            r"""["']([^"'\n]{0,50}(?:incident_history|incident-history|incidents_by|incident-history|unresolved_incidents|historical_incidents|history_api)[^"'\n]{0,60})["']""",
+                            text,
+                            re.I,
+                        )
+                    )
+                )[:15]
+                scripts = row["history_scripts"]
+                snippets = []
+                for src in scripts:
+                    try:
+                        js, _ = get(src, 9_000_000)
+                        src_text = js.decode(errors="replace")
+                        snippets.extend(
+                            m[0][:180]
+                            for m in re.finditer(
+                                r"""["'][^"'\n]{0,40}(?:/incidents|/history|incidents/history|incidents\.json)[^"'\n]{0,65}["']""",
+                                src_text,
+                            )
+                        )
+                    except OSError:
+                        pass
+                row["public_js_routes"] = sorted(set(snippets))[:60]
                 row["document_title"] = html.unescape(
                     " ".join(re.findall("<title[^>]*>(.*?)</title>", text, re.S))
                 )[:150]

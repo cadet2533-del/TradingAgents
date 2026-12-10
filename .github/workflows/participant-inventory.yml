@@ -28,6 +28,21 @@ jobs:
           if [ ! -f "$out/depth.json.gz" ]; then
             python -m trading_lab.intelligence.depth "$out"
           fi
+      - name: Verify the archived responses without network
+        run: |
+          out=trading_lab/results/intelligence
+          python -m trading_lab.intelligence.verify "$out" > "$RUNNER_TEMP/participant-summary.json"
+          diff -u "$out/summary.json" "$RUNNER_TEMP/participant-summary.json"
+      - name: Recompute the pinned CSV quality report
+        run: |
+          python - <<'PYTHON'
+          import json
+          from pathlib import Path
+          from trading_lab.intelligence.archive import audit
+          stored = json.loads(Path("trading_lab/results/intelligence/supplement.json").read_text())
+          if audit() != stored["historical"]:
+              raise SystemExit("Pinned CSV report mismatch")
+          PYTHON
       - name: Save audit snapshot
         run: |
           git config user.name 'github-actions[bot]'

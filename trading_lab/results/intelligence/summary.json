@@ -1,0 +1,341 @@
+{
+  "archive": {
+    "all_accounts": 32,
+    "by_account": null,
+    "bytes": 9618759,
+    "coins": [
+      "BTC",
+      "ETH"
+    ],
+    "columns": [
+      "Account",
+      "Coin",
+      "Execution Price",
+      "Size Tokens",
+      "Size USD",
+      "Side",
+      "Timestamp IST",
+      "Start Position",
+      "Direction",
+      "Closed PnL",
+      "Transaction Hash",
+      "Order ID",
+      "Crossed",
+      "Fee",
+      "Trade ID",
+      "Timestamp"
+    ],
+    "conflicting_keys": 0,
+    "duplicate_keys": 0,
+    "first_local_minute_utc": "2023-04-30T19:36+00:00",
+    "git_blob": "4e17fa32e07c6fe72de4df0fab39a1c15fc265fe",
+    "last_local_minute_utc": "2025-05-01T06:12+00:00",
+    "quality": {
+      "excluded_rows": 37222,
+      "inexact_timestamp": 37222,
+      "inexact_trade_id": 37209,
+      "target_rows": 37222
+    },
+    "rankable_with_protocol": false,
+    "raw_rows": 211224,
+    "sha256": "9813d5e2701eb3d5ce4f55b2ac8b3047962d9257d73f6843e75585f240d91ff0",
+    "signs": null,
+    "target_accounts": 27,
+    "unique_fills": 0,
+    "url": "https://raw.githubusercontent.com/hiralsarkar/Trader-Sentiment-Analysis/e4bad51cdda2867d41f04a67201ac7d720713b58/data/historical_data.csv.gz"
+  },
+  "dydx": {
+    "account_http": {
+      "fills": 403,
+      "historical-pnl": 403,
+      "perpetualPositions": 403,
+      "transfers": 403
+    },
+    "markets": {
+      "BTC-USD": {
+        "candles": 2,
+        "funding": 3
+      },
+      "ETH-USD": {
+        "candles": 2,
+        "funding": 3
+      }
+    }
+  },
+  "historical_depth": {
+    "pages": [
+      {
+        "account": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213",
+        "at_fill_limit": false,
+        "btc": 15,
+        "day": "2026-11-10",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "negative",
+        "returned": 57
+      },
+      {
+        "account": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213",
+        "at_fill_limit": false,
+        "btc": 311,
+        "day": "2026-12-03",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "negative",
+        "returned": 380
+      },
+      {
+        "account": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-11-10",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 0
+      },
+      {
+        "account": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-12-03",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 0
+      },
+      {
+        "account": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-11-10",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 0
+      },
+      {
+        "account": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-12-03",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 0
+      },
+      {
+        "account": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-11-10",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 0
+      },
+      {
+        "account": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235",
+        "at_fill_limit": false,
+        "btc": 319,
+        "day": "2026-12-03",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 478
+      },
+      {
+        "account": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-11-10",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 0
+      },
+      {
+        "account": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-12-03",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "positive",
+        "returned": 0
+      },
+      {
+        "account": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89",
+        "at_fill_limit": false,
+        "btc": 0,
+        "day": "2026-11-10",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "negative",
+        "returned": 867
+      },
+      {
+        "account": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89",
+        "at_fill_limit": true,
+        "btc": 1593,
+        "day": "2026-12-03",
+        "eth": 0,
+        "http": 200,
+        "label_on_dec10": "negative",
+        "returned": 2000
+      }
+    ],
+    "sha256": "65fa75337c7586f200fe4bcf9b7f554b852e5b31d702ef1cb83bfdc46c9054ab"
+  },
+  "hyperliquid": {
+    "accounts": [
+      {
+        "account": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213",
+        "btc": 91,
+        "fills": 91,
+        "first_pnl_ms": 1796844120029,
+        "funding": 7,
+        "last_pnl_ms": 1796932978441,
+        "ledger": 0,
+        "open_positions": 0,
+        "pnl_change": "-26527.439515",
+        "pnl_sign": "negative",
+        "sampled_all_time_days": 84.9
+      },
+      {
+        "account": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c",
+        "btc": 2,
+        "fills": 2,
+        "first_pnl_ms": 1796846400045,
+        "funding": 24,
+        "last_pnl_ms": 1796932981310,
+        "ledger": 0,
+        "open_positions": 1,
+        "pnl_change": "1125.530362",
+        "pnl_sign": "positive",
+        "sampled_all_time_days": 274.0
+      },
+      {
+        "account": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7",
+        "btc": 8,
+        "fills": 112,
+        "first_pnl_ms": 1796843223206,
+        "funding": 343,
+        "last_pnl_ms": 1796932984114,
+        "ledger": 54,
+        "open_positions": 9,
+        "pnl_change": "101881.579912",
+        "pnl_sign": "positive",
+        "sampled_all_time_days": 140.9
+      },
+      {
+        "account": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235",
+        "btc": 2,
+        "fills": 2,
+        "first_pnl_ms": 1796845680049,
+        "funding": 24,
+        "last_pnl_ms": 1796932986968,
+        "ledger": 0,
+        "open_positions": 1,
+        "pnl_change": "204773.911074",
+        "pnl_sign": "positive",
+        "sampled_all_time_days": 539.9
+      },
+      {
+        "account": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+        "btc": 122,
+        "fills": 654,
+        "first_pnl_ms": 1796846400045,
+        "funding": 500,
+        "last_pnl_ms": 1796932989790,
+        "ledger": 0,
+        "open_positions": 37,
+        "pnl_change": "24242.636892",
+        "pnl_sign": "positive",
+        "sampled_all_time_days": 357.9
+      },
+      {
+        "account": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89",
+        "btc": 1,
+        "fills": 83,
+        "first_pnl_ms": 1796843280022,
+        "funding": 49,
+        "last_pnl_ms": 1796932992608,
+        "ledger": 0,
+        "open_positions": 3,
+        "pnl_change": "-17817.105965",
+        "pnl_sign": "negative",
+        "sampled_all_time_days": 35.9
+      }
+    ],
+    "market_rows": 10,
+    "matched_distinct_market_trades": 5,
+    "matched_participant_sides": 10,
+    "observed_minus_newest_seconds": 2.617,
+    "signs": {
+      "negative": 2,
+      "positive": 4
+    }
+  },
+  "polymarket_v1": 410,
+  "polymarket_v2": {
+    "account_0_closed": {
+      "count": 2,
+      "realized_pnl": [
+        -0.1637,
+        -0.2611
+      ],
+      "same_wallet_rows": 2,
+      "status": 200
+    },
+    "account_0_fills": {
+      "count": 5,
+      "same_wallet_rows": 5,
+      "status": 200
+    },
+    "account_1_closed": {
+      "count": 1,
+      "realized_pnl": [
+        535.3274
+      ],
+      "same_wallet_rows": 1,
+      "status": 200
+    },
+    "account_1_fills": {
+      "count": 5,
+      "same_wallet_rows": 5,
+      "status": 200
+    },
+    "account_2_closed": {
+      "count": 1,
+      "realized_pnl": [
+        -0.044
+      ],
+      "same_wallet_rows": 1,
+      "status": 200
+    },
+    "account_2_fills": {
+      "count": 1,
+      "same_wallet_rows": 1,
+      "status": 200
+    },
+    "account_3_closed": {
+      "count": 1,
+      "realized_pnl": [
+        -0.0382
+      ],
+      "same_wallet_rows": 1,
+      "status": 200
+    },
+    "account_3_fills": {
+      "count": 1,
+      "same_wallet_rows": 1,
+      "status": 200
+    },
+    "market": {
+      "count": 8,
+      "status": 200
+    }
+  },
+  "supplement_sha256": "9f11e8d38b9abffd00659c4ccb14c2a1d2c179315d3e0b6c275c3d1a580ebba6"
+}

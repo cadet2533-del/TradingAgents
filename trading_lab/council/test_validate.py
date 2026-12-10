@@ -78,3 +78,95 @@ class CouncilTest(unittest.TestCase):
         r = fixture()
         del r["protocol_version"]
         self.assertEqual(evaluate(r)["status"], "BLOCKED")
+
+
+def runtime_fixture():
+    import json
+    legacy = fixture()
+    record = {key: legacy[key] for key in ("proposal", "proposal_sha256")}
+    record.update(protocol_version=3, runtime_evidence={"interface": "managed_collaboration", "batches": []})
+    for phase in ("initial", "final"):
+        rows = []
+        for batch, roles in enumerate(BATCHES, 1):
+            events = []
+            parsed = []
+            statuses = {}
+            for role in roles:
+                name = f"/root/fixture_{phase}_{role}"
+                events.append(dict(event="spawn_agent", role=role, agent_name=name, fork_turns="none"))
+                statuses[name] = "running"
+                ballot = dict(role=role, proposal_sha256=record["proposal_sha256"], vote="YES",
+                              rationale="synthetic test", evidence=[], objections=[])
+                if phase == "final":
+                    ballot["initial_round_sha256"] = record["initial_round_sha256"]
+                parsed.append(dict(event="FINAL_ANSWER", sender=name, payload=json.dumps(ballot)))
+                rows.append(dict(ballot, agent_name=name, batch=batch))
+            events += [dict(event="list_agents", statuses=statuses), *parsed,
+                       dict(event="list_agents", statuses=dict.fromkeys(statuses, "completed"))]
+            record["runtime_evidence"]["batches"].append(dict(phase=phase, batch=batch, events=events))
+        record[phase] = rows
+        if phase == "initial":
+            record["initial_round_sha256"] = ballot_digest(rows)
+    return record
+
+
+class RuntimeTest(unittest.TestCase):
+    def test_real_interface_shape_unanimous(self):
+        self.assertEqual(evaluate(runtime_fixture())["status"], "UNANIMOUS_RECORDED")
+
+    def test_dissent_and_abstention(self):
+        import json
+        for vote in ("NO", "ABSTAIN"):
+            record = runtime_fixture()
+            record["final"][0]["vote"] = vote
+            event = record["runtime_evidence"]["batches"][4]["events"][5]
+            ballot = json.loads(event["payload"])
+            ballot["vote"] = vote
+            event["payload"] = json.dumps(ballot)
+            self.assertEqual(evaluate(record)["dissent"], {"chair": vote})
+            self.assertEqual(evaluate(record)["status"], "OWNER_REVIEW")
+
+    def test_missing_ballot(self):
+        record = runtime_fixture()
+        record["final"].pop()
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+
+    def test_no_parallel_snapshot(self):
+        record = runtime_fixture()
+        record["runtime_evidence"]["batches"][0]["events"][4]["statuses"].pop("/root/fixture_initial_chair")
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+
+    def test_reused_name(self):
+        record = runtime_fixture()
+        record["runtime_evidence"]["batches"][4]["events"][0]["agent_name"] = "/root/fixture_initial_chair"
+        self.assertIn("reused canonical", evaluate(record)["reason"])
+
+    def test_inherited_context(self):
+        record = runtime_fixture()
+        record["runtime_evidence"]["batches"][0]["events"][0]["fork_turns"] = "all"
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+
+    def test_invalid_sender_or_modified_ballot(self):
+        record = runtime_fixture()
+        record["runtime_evidence"]["batches"][0]["events"][5]["sender"] = "/root/someone_else"
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+        record = runtime_fixture()
+        record["final"][0]["rationale"] = "replaced"
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+
+    def test_missing_completion_or_wrong_batch_order(self):
+        record = runtime_fixture()
+        record["runtime_evidence"]["batches"][0]["events"][-1]["statuses"].clear()
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+        record = runtime_fixture()
+        batches = record["runtime_evidence"]["batches"]
+        batches[0], batches[1] = batches[1], batches[0]
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+
+    def test_changed_initial_packet(self):
+        record = runtime_fixture()
+        record["initial_round_sha256"] = "unrelated"
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")
+        record = runtime_fixture()
+        record["final"][0]["initial_round_sha256"] = "unrelated"
+        self.assertEqual(evaluate(record)["status"], "BLOCKED")

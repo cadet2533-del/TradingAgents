@@ -1,0 +1,57 @@
+name: Matched historical news comparison
+on:
+  push:
+    branches: [ai-trading-lab]
+    paths: ['trading_lab/news/compare.py','trading_lab/news/chronology.py','.github/workflows/news-compare.yml']
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 pandas==2.3.3 scipy==1.15.3 scikit-learn==1.7.2
+      - run: python -m unittest trading_lab.news.test_news trading_lab.selloff.test_selloff -v
+      - name: Evaluate prices, news and public discussion on identical episodes
+        run: |
+          set -o pipefail
+          python -m trading_lab.news.compare --out "$RUNNER_TEMP/results" 2>&1 | tee "$RUNNER_TEMP/run.log" || { echo "::error::$(tail -1 "$RUNNER_TEMP/run.log")"; exit 1; }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: matched-news-result
+          path: ${{ runner.temp }}/results
+          retention-days: 7
+  publish:
+    needs: research
+    if: github.repository == 'cadet2533-del/TradingAgents' && github.ref == 'refs/heads/ai-trading-lab'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ai-trading-lab
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: matched-news-result
+          path: trading_lab/results/news
+      - run: |
+          git merge-base --is-ancestor "$GITHUB_SHA" HEAD
+          python -c 'import json,os;assert json.load(open("trading_lab/results/news/report.json"))["code"]==os.environ["GITHUB_SHA"]'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add trading_lab/results/news
+          git commit -m "Publish matched news comparison for ${GITHUB_SHA:0:7}"
+          git pull --rebase origin ai-trading-lab
+          git push origin HEAD:refs/heads/ai-trading-lab

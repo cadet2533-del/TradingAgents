@@ -1,0 +1,52 @@
+{
+  "meeting_id": "002-first-meeting",
+  "status": "BLOCKED",
+  "source_commit": "77acc6e",
+  "source_paths": [
+    "trading_lab/PROJECT_LOG.md",
+    "trading_lab/PROJECT_GATES.md",
+    "trading_lab/results/intelligence/README.md",
+    "trading_lab/intelligence/PROTOCOL.md"
+  ],
+  "proposal": "Одобряет ли совет выдачу поручения №002 на следующих условиях?\n\nCodex Sol, высокая глубина. Реализовать дешевый ограниченный пилот качества данных Hyperliquid в отдельном модуле, без торговли. До запросов заморозить протокол: отбор до P&L по заранее фиксированному правилу из публичной ленты, максимум 30 адресов, включить обе стороны и нулевых/неактивных, не заменять впоследствии проигравших. Оценивать смещение отбора по активности. Сохранять на момент наблюдения публичные исполнения, позиции, доступные капитал/переводы, комиссии, funding, рыночные bid/ask и время события/получения; дедупликация, лимиты API, пагинация, пропуски и неизвестные интервалы; сверка учета только там, где он полон. Проверить условия доступа/хранения; не публиковать массово адресные данные без проверки прав, хранить агрегаты и контрольные суммы, без секретов. Сделать воспроизводимый одноразовый запуск и тесты перезапуска, контрольные точки. Проверить возможность бесплатного перспективного сбора и оценить лимиты/покрытие, не заявлять непрерывный сбор без подтверждения. Для начала только ограниченный пробный запуск, без автоматического расписания до приемки, без моделей копирования, реальных ордеров или изменения gates. Выход: отчет, манифест, CI, ограничения, решение о пригодности и план следующего этапа. Бюджет 0 рублей.",
+  "proposal_sha256": "9462db4d46ffdf956bcdc705a68215a08bb21273fb577f2ee0d4124a7e640a89",
+  "runtime_evidence": "Preflight only. The native session exposed 7 concurrent agent slots, below the required 13. The installed read-only ephemeral Codex CLI did not load the untrusted project config. The ordinary launch failed app-server initialization (EROFS); the approved readiness-only retry failed the model transport (HTTP CONNECT 403). No voting thread or overlapping rounds exist.",
+  "preflight": {
+    "observed_at": "2026-12-10T20:23:39.564693+00:00",
+    "required_voting_threads": 13,
+    "available_native_slots": 7,
+    "living_agents_observed": [
+      "/root"
+    ],
+    "role_threads_started": 0,
+    "cli": "codex-cli 0.172.0-alpha.2",
+    "cli_command": "codex exec --strict-config --json --ephemeral --sandbox read-only 'Readiness check only. Do not start any agents. Reply READY.'",
+    "sandbox_error": "failed to initialize in-process app-server client: Read-only file system (os error 30)",
+    "project_trust": "Untrusted project-local configuration is disabled.",
+    "cli_transport_errors": [
+      "Reconnecting... 2/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)",
+      "Reconnecting... 3/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)",
+      "Reconnecting... 4/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)",
+      "Reconnecting... 5/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)"
+    ],
+    "config_files_sha256": {
+      ".codex/config.toml": "7c8461c492e7358ec208d9b92e7d5de30acec9565de8af2ecb20639855fff618",
+      ".codex/agents/council_architect.toml": "4c360c0800e459841bf93dd9692e3db8fc625ba2eb2a8d10329baf4c3355db13",
+      ".codex/agents/council_behavior.toml": "fba72ae717fbf0c0a8b9cc87c653e35d6f7e2c57d41b50460654a04a82c06e8f",
+      ".codex/agents/council_chair.toml": "ed680f04c691411b668ca4740a161249d438deec958da48c678fcf01f3e01e1b",
+      ".codex/agents/council_critic.toml": "283789e887f9735daf71eb6eaf9ac8e631ad7c953f0f77aafb9d28ceeaf66556",
+      ".codex/agents/council_data.toml": "51b9500b280b908b189cdc9c6b08d7e58dbad79887f31aaa44415c9e89574d68",
+      ".codex/agents/council_economist.toml": "5baf2960a649d844411952a1234d19e0e1672b83f180b9646086ef151103c10a",
+      ".codex/agents/council_finance.toml": "3748dd2a9ec105eaecfde2e79eecdacbd7ff75a3ca0d7590a2cfda01b034cc11",
+      ".codex/agents/council_intelligence.toml": "1b7743a375819bfee81bf5070f3ab15f1f1f3a3c4d77332376359eff077a6614",
+      ".codex/agents/council_microstructure.toml": "9663beaa7f71b4e2455a25cc65a492aacd5fd27056bd345a1b41c4c3c7ba9a1d",
+      ".codex/agents/council_news.toml": "78591c8f0774b76fe63422c1499d92a3f12bd9a1564e756c722eed3dd71b8728",
+      ".codex/agents/council_quant.toml": "0356e7bf5635a7329df5ae2c87fd5e01648c305e10889a6927996237853b28f1",
+      ".codex/agents/council_redteam.toml": "010cb0827e695365c9bd1717484fb6622573661e32a82d11a7250c8a9f42185e",
+      ".codex/agents/council_risk.toml": "37be48458ff0811ca93d1f5e8c6a2bad111980de6ea5118d9f83373700b23f15"
+    },
+    "unit_tests_passed": 7
+  },
+  "initial": [],
+  "final": []
+}

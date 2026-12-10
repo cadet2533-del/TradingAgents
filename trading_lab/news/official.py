@@ -15,6 +15,9 @@ def audit():
         site + "/api/v2/incidents.json?page=1",
         site + "/api/v2/incidents.json?page=2",
         site + "/history/2024-06-01.json",
+        site + "/history/2024-06.json",
+        site + "/history/2024-06-01",
+        site + "/incidents/rm9kg1y6lsk0.json",
         site + "/history?page=9",
         "https://status.kraken.com/history?page=9",
     ]
@@ -45,6 +48,23 @@ def audit():
                     )
             else:
                 text = body.decode(errors="replace")
+                row["history_attributes"] = sorted(
+                    set(
+                        re.findall(
+                            r'(?:data-[\w-]*(?:month|year|endpoint|history|url|path)[\w-]*)=["\'][^"\']{1,160}["\']',
+                            text,
+                            re.I,
+                        )
+                    )
+                )[:25]
+                row["history_scripts"] = [
+                    u
+                    for u in re.findall(r'<script[^>]+src=["\']([^"\']+)', text)
+                    if "status" in u or "history" in u
+                ][:5]
+                row["history_literals"] = sorted(
+                    set(re.findall(r'/history[^\s"\'<>]{0,80}', text))
+                )[:25]
                 row["document_title"] = html.unescape(
                     " ".join(re.findall("<title[^>]*>(.*?)</title>", text, re.S))
                 )[:150]

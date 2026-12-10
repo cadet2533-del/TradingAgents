@@ -68,6 +68,8 @@
     "modified": "Wed, 04 Jan 2023 08:00:05 GMT",
     "bytes": 21328,
     "sha256": "27ff3b86ae989186722b792c33d048fbe6df7262f45b93ff2a668a5f4474b4f4",
+    "has_open": true,
+    "has_close": true,
     "lines": 217
   },
   {
@@ -76,6 +78,8 @@
     "modified": "Fri, 02 May 2025 07:00:30 GMT",
     "bytes": 60161,
     "sha256": "822f34f63e829fbffa45927eab668fa4cd3a7c7f7035230375a46407d9480d74",
+    "has_open": true,
+    "has_close": true,
     "lines": 643
   },
   {
@@ -84,18 +88,65 @@
     "modified": "Fri, 06 Nov 2026 08:00:05 GMT",
     "bytes": 35407,
     "sha256": "72a7ab6e1b9d225db022bec5f4bbc1ccbbc45e6de18977bd4e2336ffaccfb073",
+    "has_open": true,
+    "has_close": true,
     "lines": 389
   },
   {
     "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Bitcoin&after=2024-01-01&before=2024-01-02&limit=2",
-    "error": "HTTP Error 422: Unprocessable Entity"
+    "http": 422,
+    "error": "HTTP Error 422: Unprocessable Entity",
+    "detail": "{\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}"
+  },
+  {
+    "url": "https://status.kraken.com/history?page=12",
+    "http": 200,
+    "modified": null,
+    "bytes": 679882,
+    "sha256": "6711d8270b4c0f0335cdd8d4fff773adc64305685271600064c67d5df3c1e01f",
+    "incident_ids": [],
+    "date_headings": [
+      "Components"
+    ]
+  },
+  {
+    "url": "https://data.sec.gov/submissions/CIK0001679788.json",
+    "http": 200,
+    "modified": null,
+    "bytes": 159118,
+    "sha256": "898386d92ce5b0d8ceefa32e1fa75f7ec9d2b5da449b8704003ade9ab9760ad5",
+    "keys": [
+      "cik",
+      "entityType",
+      "sic",
+      "sicDescription",
+      "ownerOrg",
+      "insiderTransactionForOwnerExists",
+      "insiderTransactionForIssuerExists",
+      "name",
+      "tickers",
+      "exchanges",
+      "ein",
+      "lei"
+    ],
+    "item_keys": []
+  },
+  {
+    "url": "https://arctic-shift.photon-reddit.com/api/posts/search?sort=asc&after=1704067200&before=1704153600&subreddit=Bitcoin&limit=10&fields=id,created_utc,title",
+    "http": 422,
+    "error": "HTTP Error 422: Unprocessable Entity",
+    "detail": "{\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}"
   },
   {
     "url": "https://status.kraken.com/history?page=1",
     "http": 200,
     "modified": null,
     "bytes": 708106,
-    "sha256": "4dd7360cf4cc41221692022c8c7559331fa4e61479338444f36411f0d93f63de"
+    "sha256": "1d4fc294e850707869f7f90066b4f6750e08c6c258d3b4d0c171422f63e6cecc",
+    "incident_ids": [],
+    "date_headings": [
+      "Components"
+    ]
   },
   {
     "url": "https://status.exchange.coinbase.com/api/v2/incidents.json",
@@ -106,22 +157,27 @@
     "keys": [
       "page",
       "incidents"
-    ]
+    ],
+    "item_keys": []
   },
   {
     "url": "https://www.sec.gov/newsroom/press-releases",
-    "error": "HTTP Error 403: Forbidden"
+    "http": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "detail": null
   },
   {
     "url": "https://www.coindesk.com/arc/outboundfeeds/rss",
     "http": 200,
     "modified": null,
-    "bytes": 30998,
-    "sha256": "ec2c77bfcfc688c38dc3f5b5f058bc7ea1359468c2468a85f0c288aaf9acb5ad"
+    "bytes": 30926,
+    "sha256": "9fcd076eccf6794e69372b3f439ef10ac29c54c7a9aa762d2beff9890dc47693"
   },
   {
     "url": "https://x.com/SECGov",
-    "error": "HTTP Error 403: Forbidden"
+    "http": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "detail": null
   },
   {
     "url": "https://www.erisian.com.au/bitcoin-core-dev/log-2025-05-01.html",
@@ -129,6 +185,8 @@
     "modified": "Thu, 10 Dec 2026 11:10:20 GMT",
     "bytes": 179630,
     "sha256": "2f7ddf45791c00dae35426743b943c1c14510871c6d438c082b7a30b9119d03e",
+    "has_open": false,
+    "has_close": false,
     "lines": 756
   }
 ]

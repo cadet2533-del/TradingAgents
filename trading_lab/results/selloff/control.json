@@ -1,8 +1,1036 @@
 {
-  "commit": "aff15bae380c81c390d965aa9f8ad8ee96996150",
-  "ci": "48484527255",
+  "commit": "3da4ce9fbb84560d13b336f03ca675b97d6511a4",
+  "ci": "48484891081",
   "start": "2026-12-01",
   "end_exclusive": "2026-12-10",
-  "status": "BLOCKED",
-  "reason": "BTCUSDT funding: monthly HTTP Error 404: Not Found; official API HTTP Error 451: ; daily HTTP Error 404: Not Found"
+  "status": "PARTIAL",
+  "sources": {
+    "warmup_archive_sha256": {
+      "klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip": "601a5e0db52ffa41f6738fce8e43c55bf9f2f7dc27b23f2ecc30f49a106c2aba",
+      "fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-11.zip": "984610400ab023b5f275c6cb8fcc748270d56738524f70809111349d462fe6d2",
+      "klines/ETHUSDT/1m/ETHUSDT-1m-2026-11.zip": "5eb887fc976aefa7bdffbe2696e31529287ec06e0cf73ea15472c10cac4ea075",
+      "fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-11.zip": "6ae184c75e02e5f3e58daa7d540d83a1dcbd56cc029d89070dc03830b2bc51bd"
+    },
+    "days": [
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-01.zip": "6ba8499ddaae539e72e75a21d1b9598d5aff5f6cea5f3ceda640ba7c000e23d4",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-01.zip": "20821642d4b67a6d077aeef3d01dc52d302973d5753ceb4556ed6ee45237e6b5"
+      },
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-02.zip": "2ac6b316d1609b8d0a0c6a0f5737980439bfd661a83129505a18e08ca3086c5f",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-02.zip": "e90b68abc2f58e8f2f832f8109e1c238bccd965d896aa2afb340cf67a383fcf1"
+      },
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-03.zip": "003f81bac0919478179573905ee629cb8562a64ad12fb6170dddb56b2943effa",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-03.zip": "62f570e0c0c22399c5d581bbacdfabd179f756f2ff4a4e692d02ff99c2dc3154"
+      },
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-04.zip": "bde913e67a3ba5c6a78b58db20c4832e7e300fa4d2578f2046fae94fa4eff205",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-04.zip": "f231326f3886dd71ea775a53a17d478cf78bf4bbd1696ffb3d4736c9b6b31a06"
+      },
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-05.zip": "6e3a61de0ea16628d60c2278d36963f2900bdf5bd0b385fa6e67241a950fee6a",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-05.zip": "44ae56d02447b4fe4939f5cbf2a38272f23bf65b1e72554c309b637e09dd105f"
+      },
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-06.zip": "9c00dd3daca5f7ae1160904cb3b445f0f866a49cc04ff3c5752417554c63cff3",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-06.zip": "da14027e75c74b1b240683c424de61c02eb363861bbed4648c04fc6322125016"
+      },
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-07.zip": "dce2ca64388e5019ea6ad61dc1437f769948b69c29ededd49280b45c032a8593",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-07.zip": "edde975103760b62b9ad064513c440cab1f2086bac36ecc3633d63a0e02220ec"
+      },
+      {
+        "klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-08.zip": "9eb1014e67da97ce047a0a64b7e035a5c19c21ef987e77561f9f71cc93e7b201",
+        "klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-08.zip": "4624984338a63b59934950fba513eaa1504c549a40d0ade513770116a5772a0e"
+      }
+    ],
+    "funding": {
+      "BTCUSDT": {
+        "missing": true,
+        "detail": "BTCUSDT funding: monthly HTTP Error 404: Not Found; official API HTTP Error 451: ; daily HTTP Error 404: Not Found; Coin Metrics: HTTP Error 403: Forbidden"
+      },
+      "ETHUSDT": {
+        "missing": true,
+        "detail": "ETHUSDT funding: monthly HTTP Error 404: Not Found; official API HTTP Error 451: ; daily HTTP Error 404: Not Found; Coin Metrics: HTTP Error 403: Forbidden"
+      }
+    },
+    "first_unavailable_day": "2026-12-09",
+    "end_exclusive": "2026-12-09"
+  },
+  "partial": {
+    "certified_episode_count": 1,
+    "possible_extra_timestamps": 21,
+    "episodes": [
+      {
+        "utc": "2026-12-03T05:00:00+00:00",
+        "t": 46380,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 2.8728915972428344,
+        "volume_btc": 2.5881133257557147,
+        "volume_eth": 3.157669868729954,
+        "imbalance": -0.23093404879030938,
+        "flow_btc": -0.14421029684264075,
+        "flow_eth": -0.317657800737978,
+        "volume": "2_to_4",
+        "flow": "sellers",
+        "cross_btc": 4,
+        "cross_eth": 3,
+        "leader": "ETH_first",
+        "basket_bp": -173.83199668116688,
+        "btc_bp": -179.43730699015447,
+        "eth_bp": -168.2266863721793,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      }
+    ],
+    "possible_extra_rows": [
+      {
+        "utc": "2026-12-01T14:00:00+00:00",
+        "t": 44040,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.0586162161843253,
+        "volume_btc": 1.15237459456908,
+        "volume_eth": 0.9648578377995705,
+        "imbalance": -0.3466284436116791,
+        "flow_btc": -0.29570420996785574,
+        "flow_eth": -0.3975526772555025,
+        "volume": "under2",
+        "flow": "sellers",
+        "cross_btc": 6,
+        "cross_eth": 7,
+        "leader": "BTC_first",
+        "basket_bp": -35.09245303897235,
+        "btc_bp": -28.687216744737178,
+        "eth_bp": -41.49768933320752,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-02T09:30:00+00:00",
+        "t": 45210,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.7016741910798017,
+        "volume_btc": 1.473384355028,
+        "volume_eth": 1.9299640271316034,
+        "imbalance": -0.28139467584632477,
+        "flow_btc": -0.2810486662833135,
+        "flow_eth": -0.28174068540933606,
+        "volume": "under2",
+        "flow": "sellers",
+        "cross_btc": 8,
+        "cross_eth": 26,
+        "leader": "BTC_first",
+        "basket_bp": -36.84723330339756,
+        "btc_bp": -33.10384011229517,
+        "eth_bp": -40.59062649449996,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-03T17:30:00+00:00",
+        "t": 47130,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.5640623251321588,
+        "volume_btc": 1.6292668650740463,
+        "volume_eth": 1.4988577851902716,
+        "imbalance": -0.046152489301970745,
+        "flow_btc": -0.12644054608063449,
+        "flow_eth": 0.034135567476692996,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 24,
+        "cross_eth": 30,
+        "leader": "BTC_first",
+        "basket_bp": -87.77072034414802,
+        "btc_bp": -128.09436721382573,
+        "eth_bp": -47.4470734744703,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-03T18:00:00+00:00",
+        "t": 47160,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.169087058868718,
+        "volume_btc": 1.376625668851952,
+        "volume_eth": 0.9615484488854842,
+        "imbalance": -0.13126619546144114,
+        "flow_btc": -0.1300027689042449,
+        "flow_eth": -0.13252962201863738,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 17,
+        "cross_eth": null,
+        "leader": "only_BTC",
+        "basket_bp": -151.80982070192027,
+        "btc_bp": -172.7371228538077,
+        "eth_bp": -130.88251855003284,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-04T06:00:00+00:00",
+        "t": 47880,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 2.485510629818407,
+        "volume_btc": 1.0004227268634167,
+        "volume_eth": 3.9705985327733972,
+        "imbalance": -0.1525393679806552,
+        "flow_btc": -0.09120291233249134,
+        "flow_eth": -0.21387582362881907,
+        "volume": "2_to_4",
+        "flow": "mixed",
+        "cross_btc": 6,
+        "cross_eth": 5,
+        "leader": "ETH_first",
+        "basket_bp": 66.34675134338241,
+        "btc_bp": 76.99651497628635,
+        "eth_bp": 55.69698771047848,
+        "label": "bounce",
+        "btc_label": "bounce",
+        "eth_label": "bounce"
+      },
+      {
+        "utc": "2026-12-04T14:00:00+00:00",
+        "t": 48360,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 2.1355773079450326,
+        "volume_btc": 1.816889833566549,
+        "volume_eth": 2.4542647823235164,
+        "imbalance": -0.1365597104832233,
+        "flow_btc": -0.1689646402307614,
+        "flow_eth": -0.10415478073568518,
+        "volume": "2_to_4",
+        "flow": "mixed",
+        "cross_btc": null,
+        "cross_eth": null,
+        "leader": "neither",
+        "basket_bp": 0.9099649051585992,
+        "btc_bp": -36.50660467407696,
+        "eth_bp": 38.32653448439416,
+        "label": "quiet",
+        "btc_label": "fall",
+        "eth_label": "bounce"
+      },
+      {
+        "utc": "2026-12-04T15:30:00+00:00",
+        "t": 48450,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.3270811409628118,
+        "volume_btc": 1.367419425310804,
+        "volume_eth": 1.2867428566148196,
+        "imbalance": -0.060851938983960574,
+        "flow_btc": -0.026927423006767315,
+        "flow_eth": -0.09477645496115383,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 12,
+        "cross_eth": 25,
+        "leader": "BTC_first",
+        "basket_bp": 33.27414624372027,
+        "btc_bp": 50.70798340823801,
+        "eth_bp": 15.84030907920253,
+        "label": "bounce",
+        "btc_label": "bounce",
+        "eth_label": "quiet"
+      },
+      {
+        "utc": "2026-12-04T19:00:00+00:00",
+        "t": 48660,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 3.5756126151967833,
+        "volume_btc": 5.0463132107973205,
+        "volume_eth": 2.104912019596246,
+        "imbalance": -0.1075695491759206,
+        "flow_btc": -0.16440098209264775,
+        "flow_eth": -0.050738116259193444,
+        "volume": "2_to_4",
+        "flow": "mixed",
+        "cross_btc": 24,
+        "cross_eth": 24,
+        "leader": "same_minute",
+        "basket_bp": 76.98570687960427,
+        "btc_bp": 74.05126908624604,
+        "eth_bp": 79.9201446729625,
+        "label": "bounce",
+        "btc_label": "bounce",
+        "eth_label": "bounce"
+      },
+      {
+        "utc": "2026-12-05T09:30:00+00:00",
+        "t": 49530,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.0876224004142472,
+        "volume_btc": 1.0173905899239548,
+        "volume_eth": 1.1578542109045395,
+        "imbalance": 0.07116830929413909,
+        "flow_btc": 0.10381165418694849,
+        "flow_eth": 0.03852496440132969,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 16,
+        "cross_eth": 16,
+        "leader": "same_minute",
+        "basket_bp": -13.028326937749025,
+        "btc_bp": -26.632205865827487,
+        "eth_bp": 0.575551990329437,
+        "label": "quiet",
+        "btc_label": "fall",
+        "eth_label": "quiet"
+      },
+      {
+        "utc": "2026-12-05T10:00:00+00:00",
+        "t": 49560,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 0.9420448026121209,
+        "volume_btc": 1.0684482705393272,
+        "volume_eth": 0.8156413346849144,
+        "imbalance": -0.10496570853875437,
+        "flow_btc": -0.13657300184653776,
+        "flow_eth": -0.07335841523097097,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 29,
+        "cross_eth": null,
+        "leader": "only_BTC",
+        "basket_bp": -160.67158776133462,
+        "btc_bp": -274.5822676416576,
+        "eth_bp": -46.76090788101162,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-05T12:00:00+00:00",
+        "t": 49680,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 0.9739816249431964,
+        "volume_btc": 0.933895981175491,
+        "volume_eth": 1.0140672687109018,
+        "imbalance": 0.06266250178080213,
+        "flow_btc": 0.009836871914119305,
+        "flow_eth": 0.11548813164748495,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 21,
+        "cross_eth": 19,
+        "leader": "ETH_first",
+        "basket_bp": -320.7074722739578,
+        "btc_bp": -306.1836640516846,
+        "eth_bp": -335.23128049623097,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-05T12:30:00+00:00",
+        "t": 49710,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 3.629271623480018,
+        "volume_btc": 2.7635963218473107,
+        "volume_eth": 4.494946925112726,
+        "imbalance": -0.06345930080471718,
+        "flow_btc": -0.0884563855939432,
+        "flow_eth": -0.03846221601549116,
+        "volume": "2_to_4",
+        "flow": "mixed",
+        "cross_btc": 8,
+        "cross_eth": 13,
+        "leader": "BTC_first",
+        "basket_bp": -298.18770177867884,
+        "btc_bp": -165.4725918168176,
+        "eth_bp": -430.90281174054,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-05T19:30:00+00:00",
+        "t": 50130,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 0.30665276498869426,
+        "volume_btc": 0.20350743424939793,
+        "volume_eth": 0.4097980957279906,
+        "imbalance": 0.030675993480117625,
+        "flow_btc": 0.028180103833595815,
+        "flow_eth": 0.033171883126639434,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 20,
+        "cross_eth": 20,
+        "leader": "same_minute",
+        "basket_bp": -8.462840797278659,
+        "btc_bp": -5.381845395517892,
+        "eth_bp": -11.543836199039426,
+        "label": "quiet",
+        "btc_label": "quiet",
+        "eth_label": "quiet"
+      },
+      {
+        "utc": "2026-12-05T23:00:00+00:00",
+        "t": 50340,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 0.7959626671516933,
+        "volume_btc": 0.8916805253021592,
+        "volume_eth": 0.7002448090012274,
+        "imbalance": -0.26146170642190597,
+        "flow_btc": -0.18582339429820804,
+        "flow_eth": -0.3371000185456039,
+        "volume": "under2",
+        "flow": "sellers",
+        "cross_btc": 4,
+        "cross_eth": 4,
+        "leader": "same_minute",
+        "basket_bp": -19.824059808291054,
+        "btc_bp": -41.99956158147833,
+        "eth_bp": 2.351441964896228,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "quiet"
+      },
+      {
+        "utc": "2026-12-06T18:30:00+00:00",
+        "t": 51510,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.6025726185169455,
+        "volume_btc": 1.8137580861834732,
+        "volume_eth": 1.3913871508504176,
+        "imbalance": 0.14391443728953968,
+        "flow_btc": 0.059770443290387165,
+        "flow_eth": 0.2280584312886922,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 19,
+        "cross_eth": null,
+        "leader": "only_BTC",
+        "basket_bp": 35.62845470011955,
+        "btc_bp": 23.31427380595885,
+        "eth_bp": 47.94263559428025,
+        "label": "bounce",
+        "btc_label": "bounce",
+        "eth_label": "bounce"
+      },
+      {
+        "utc": "2026-12-06T22:30:00+00:00",
+        "t": 51750,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 0.8990460610583517,
+        "volume_btc": 1.089927533190947,
+        "volume_eth": 0.7081645889257563,
+        "imbalance": -0.2168325677310705,
+        "flow_btc": -0.14168006654852483,
+        "flow_eth": -0.2919850689136162,
+        "volume": "under2",
+        "flow": "sellers",
+        "cross_btc": 1,
+        "cross_eth": 1,
+        "leader": "same_minute",
+        "basket_bp": -34.31781068727824,
+        "btc_bp": -33.745977318705435,
+        "eth_bp": -34.88964405585104,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-07T11:00:00+00:00",
+        "t": 52500,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 0.6949975286857539,
+        "volume_btc": 0.6506350480624286,
+        "volume_eth": 0.7393600093090792,
+        "imbalance": -0.13849859923533142,
+        "flow_btc": -0.09542622763121555,
+        "flow_eth": -0.1815709708394473,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 5,
+        "cross_eth": 4,
+        "leader": "ETH_first",
+        "basket_bp": 38.11826113844785,
+        "btc_bp": 53.23868677906019,
+        "eth_bp": 22.997835497835517,
+        "label": "bounce",
+        "btc_label": "bounce",
+        "eth_label": "bounce"
+      },
+      {
+        "utc": "2026-12-07T12:30:00+00:00",
+        "t": 52590,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 3.466404591459809,
+        "volume_btc": 3.0036620297500036,
+        "volume_eth": 3.9291471531696147,
+        "imbalance": -0.14416690932037918,
+        "flow_btc": -0.08812678142537644,
+        "flow_eth": -0.2002070372153819,
+        "volume": "2_to_4",
+        "flow": "mixed",
+        "cross_btc": 3,
+        "cross_eth": 3,
+        "leader": "same_minute",
+        "basket_bp": -39.19463271353895,
+        "btc_bp": -65.36931968821213,
+        "eth_bp": -13.019945738865779,
+        "label": "fall",
+        "btc_label": "fall",
+        "eth_label": "quiet"
+      },
+      {
+        "utc": "2026-12-07T19:00:00+00:00",
+        "t": 52980,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 1.0319019780424765,
+        "volume_btc": 0.9928193255878429,
+        "volume_eth": 1.07098463049711,
+        "imbalance": -0.2023960633693631,
+        "flow_btc": -0.1595864766317452,
+        "flow_eth": -0.24520565010698103,
+        "volume": "under2",
+        "flow": "sellers",
+        "cross_btc": 10,
+        "cross_eth": 20,
+        "leader": "BTC_first",
+        "basket_bp": -9.797821875771051,
+        "btc_bp": 0.2525757464133527,
+        "eth_bp": -19.848219497955455,
+        "label": "quiet",
+        "btc_label": "quiet",
+        "eth_label": "fall"
+      },
+      {
+        "utc": "2026-12-08T10:00:00+00:00",
+        "t": 53880,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 0.9806310599358038,
+        "volume_btc": 1.2708415711614396,
+        "volume_eth": 0.690420548710168,
+        "imbalance": -0.1042590911246064,
+        "flow_btc": -0.13386731065489643,
+        "flow_eth": -0.07465087159431638,
+        "volume": "under2",
+        "flow": "mixed",
+        "cross_btc": 19,
+        "cross_eth": 20,
+        "leader": "BTC_first",
+        "basket_bp": 11.973959191416972,
+        "btc_bp": 6.887095857002201,
+        "eth_bp": 17.060822525831743,
+        "label": "quiet",
+        "btc_label": "quiet",
+        "eth_label": "bounce"
+      },
+      {
+        "utc": "2026-12-08T15:00:00+00:00",
+        "t": 54180,
+        "state_btc": null,
+        "state_eth": null,
+        "volume_ratio": 3.8893928843594914,
+        "volume_btc": 3.786743728553274,
+        "volume_eth": 3.992042040165709,
+        "imbalance": -0.04353027162402484,
+        "flow_btc": -0.006997008108632241,
+        "flow_eth": -0.08006353513941744,
+        "volume": "2_to_4",
+        "flow": "mixed",
+        "cross_btc": 3,
+        "cross_eth": 4,
+        "leader": "BTC_first",
+        "basket_bp": 3.080816159838906,
+        "btc_bp": 6.86670674028278,
+        "eth_bp": -0.7050744206049675,
+        "label": "quiet",
+        "btc_label": "quiet",
+        "eth_label": "quiet"
+      }
+    ],
+    "summary": {
+      "n": 1,
+      "occupied_weeks": 1,
+      "base": {
+        "bounce": {
+          "n": 0,
+          "probability": 0.0
+        },
+        "fall": {
+          "n": 1,
+          "probability": 1.0
+        },
+        "quiet": {
+          "n": 0,
+          "probability": 0.0
+        }
+      },
+      "assets": {
+        "btc": {
+          "bounce": 0,
+          "fall": 1,
+          "quiet": 0
+        },
+        "eth": {
+          "bounce": 0,
+          "fall": 1,
+          "quiet": 0
+        }
+      },
+      "levels": {
+        "volume": {
+          "under2": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "2_to_4": {
+            "n": 1,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": 0.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 1,
+                "probability": 1.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": 0.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "at_least4": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          }
+        },
+        "flow": {
+          "sellers": {
+            "n": 1,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": 0.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 1,
+                "probability": 1.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": 0.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "mixed": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "buyers": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          }
+        },
+        "leader": {
+          "BTC_first": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "ETH_first": {
+            "n": 1,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": 0.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 1,
+                "probability": 1.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": 0.0,
+                "delta": 0.0,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "same_minute": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "only_BTC": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "only_ETH": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          },
+          "neither": {
+            "n": 0,
+            "classes": {
+              "bounce": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "fall": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              },
+              "quiet": {
+                "n": 0,
+                "probability": null,
+                "delta": null,
+                "ci95": null,
+                "p": 1.0,
+                "holm_p": 1.0,
+                "bh_q": 1.0,
+                "by_q": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "source_of_funding": "Unavailable. December membership proven for all clipped funding values in [-5,+5]. No carry-forward used in certification.",
+    "full_funding_adjusted_portfolio": null
+  },
+  "reason": "Funding coverage unavailable. Full-window portfolio cannot be reconciled."
 }

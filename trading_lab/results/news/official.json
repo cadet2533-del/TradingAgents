@@ -1,0 +1,506 @@
+{
+  "https://status.exchange.coinbase.com/api/v2/incidents.json?page=1": {
+    "url": "https://status.exchange.coinbase.com/api/v2/incidents.json?page=1",
+    "sha256": "371fbdb6d799a0b88df31b5ab3201d7fa2ce0ba5eb0720ea4023714f4dee72a1",
+    "status": "retrieved",
+    "keys": [
+      "page",
+      "incidents"
+    ],
+    "count": 50,
+    "first_last_created": [
+      "2026-12-08T16:26:56.151-08:00",
+      "2026-10-11T23:05:27.830-07:00"
+    ],
+    "sample_id": "rm9kg1y6lsk0",
+    "keys_one": [
+      "id",
+      "name",
+      "status",
+      "created_at",
+      "updated_at",
+      "monitoring_at",
+      "resolved_at",
+      "impact",
+      "shortlink",
+      "started_at",
+      "page_id",
+      "incident_updates",
+      "components",
+      "reminder_intervals"
+    ],
+    "update_keys": [
+      "id",
+      "status",
+      "body",
+      "incident_id",
+      "created_at",
+      "updated_at",
+      "display_at",
+      "affected_components",
+      "deliver_notifications",
+      "custom_tweet",
+      "tweet_id"
+    ],
+    "month_candidates": null
+  },
+  "https://status.exchange.coinbase.com/api/v2/incidents.json?page=2": {
+    "url": "https://status.exchange.coinbase.com/api/v2/incidents.json?page=2",
+    "sha256": "371fbdb6d799a0b88df31b5ab3201d7fa2ce0ba5eb0720ea4023714f4dee72a1",
+    "status": "retrieved",
+    "keys": [
+      "page",
+      "incidents"
+    ],
+    "count": 50,
+    "first_last_created": [
+      "2026-12-08T16:26:56.151-08:00",
+      "2026-10-11T23:05:27.830-07:00"
+    ],
+    "sample_id": "rm9kg1y6lsk0",
+    "keys_one": [
+      "id",
+      "name",
+      "status",
+      "created_at",
+      "updated_at",
+      "monitoring_at",
+      "resolved_at",
+      "impact",
+      "shortlink",
+      "started_at",
+      "page_id",
+      "incident_updates",
+      "components",
+      "reminder_intervals"
+    ],
+    "update_keys": [
+      "id",
+      "status",
+      "body",
+      "incident_id",
+      "created_at",
+      "updated_at",
+      "display_at",
+      "affected_components",
+      "deliver_notifications",
+      "custom_tweet",
+      "tweet_id"
+    ],
+    "month_candidates": null
+  },
+  "https://status.exchange.coinbase.com/history/2024-06-01.json": {
+    "url": "https://status.exchange.coinbase.com/history/2024-06-01.json",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://status.exchange.coinbase.com/history?page=9": {
+    "url": "https://status.exchange.coinbase.com/history?page=9",
+    "sha256": "37409f2b6d95ae9016830ed6b4316b0d40dd07c8d5feabfe3e20e521699a2b28",
+    "status": "retrieved",
+    "document_title": "Coinbase Exchange Status - Incident History",
+    "example_paths": []
+  },
+  "https://status.kraken.com/history?page=9": {
+    "url": "https://status.kraken.com/history?page=9",
+    "sha256": "b999c54493826d1653db40041831c8e620ec8b8dcf239fdb42030a567740b2ac",
+    "status": "retrieved",
+    "document_title": "Kraken Status - Incident History",
+    "example_paths": []
+  },
+  "sec_coinbase": {
+    "url": "https://data.sec.gov/submissions/CIK0001679788.json",
+    "series": [
+      {
+        "url": "https://data.sec.gov/submissions/CIK0001679788.json",
+        "sha256": "898386d92ce5b0d8ceefa32e1fa75f7ec9d2b5da449b8704003ade9ab9760ad5"
+      }
+    ],
+    "observations": [
+      {
+        "accept": "2023-01-10T11:36:17.000Z",
+        "day": "2023-01-10",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000003/coin-20230110.htm"
+      },
+      {
+        "accept": "2023-02-01T21:40:21.000Z",
+        "day": "2023-02-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000011/coin-20230201.htm"
+      },
+      {
+        "accept": "2023-02-21T21:05:57.000Z",
+        "day": "2023-02-21",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000029/coin-20230221.htm"
+      },
+      {
+        "accept": "2023-02-21T21:37:42.000Z",
+        "day": "2023-02-21",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000031/coin-20221231.htm"
+      },
+      {
+        "accept": "2023-03-22T21:21:09.000Z",
+        "day": "2023-03-22",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000051/coin-20230322.htm"
+      },
+      {
+        "accept": "2023-05-04T20:05:52.000Z",
+        "day": "2023-05-04",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000071/coin-20230504.htm"
+      },
+      {
+        "accept": "2023-05-04T20:18:08.000Z",
+        "day": "2023-05-04",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000073/coin-20230331.htm"
+      },
+      {
+        "accept": "2023-06-21T20:05:45.000Z",
+        "day": "2023-06-21",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000092/coin-20230616.htm"
+      },
+      {
+        "accept": "2023-08-03T20:08:07.000Z",
+        "day": "2023-08-03",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000105/coin-20230803.htm"
+      },
+      {
+        "accept": "2023-08-03T20:13:52.000Z",
+        "day": "2023-08-03",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000106/coin-20230630.htm"
+      },
+      {
+        "accept": "2023-08-07T20:32:57.000Z",
+        "day": "2023-08-07",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312523205028/d647454d8k.htm"
+      },
+      {
+        "accept": "2023-08-21T13:07:03.000Z",
+        "day": "2023-08-21",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312523216646/d529546d8k.htm"
+      },
+      {
+        "accept": "2023-09-05T12:36:54.000Z",
+        "day": "2023-09-05",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312523228132/d437254d8k.htm"
+      },
+      {
+        "accept": "2023-09-19T12:34:29.000Z",
+        "day": "2023-09-19",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312523237309/d512791d8k.htm"
+      },
+      {
+        "accept": "2023-11-02T20:05:49.000Z",
+        "day": "2023-11-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000112/coin-20231102.htm"
+      },
+      {
+        "accept": "2023-11-02T20:17:17.000Z",
+        "day": "2023-11-02",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978823000113/coin-20230930.htm"
+      },
+      {
+        "accept": "2024-02-15T21:06:47.000Z",
+        "day": "2024-02-15",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000019/coin-20240215.htm"
+      },
+      {
+        "accept": "2024-02-15T21:34:25.000Z",
+        "day": "2024-02-15",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm"
+      },
+      {
+        "accept": "2024-02-16T12:30:33.000Z",
+        "day": "2024-02-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312524038074/d765831d8k.htm"
+      },
+      {
+        "accept": "2024-03-12T20:30:40.000Z",
+        "day": "2024-03-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312524065927/d584901d8k.htm"
+      },
+      {
+        "accept": "2024-03-14T10:05:29.000Z",
+        "day": "2024-03-14",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312524067329/d759753d8k.htm"
+      },
+      {
+        "accept": "2024-03-18T20:51:55.000Z",
+        "day": "2024-03-18",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312524070209/d771279d8k.htm"
+      },
+      {
+        "accept": "2024-04-19T20:52:08.000Z",
+        "day": "2024-04-19",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000072/coin-20240418.htm"
+      },
+      {
+        "accept": "2024-05-02T20:02:51.000Z",
+        "day": "2024-05-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000087/coin-20240502.htm"
+      },
+      {
+        "accept": "2024-05-02T20:11:54.000Z",
+        "day": "2024-05-02",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm"
+      },
+      {
+        "accept": "2024-06-20T20:05:57.000Z",
+        "day": "2024-06-20",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000124/coin-20240614.htm"
+      },
+      {
+        "accept": "2024-07-25T20:03:30.000Z",
+        "day": "2024-07-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000133/coin-20240724.htm"
+      },
+      {
+        "accept": "2024-08-01T20:12:12.000Z",
+        "day": "2024-08-01",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000148/coin-20240801.htm"
+      },
+      {
+        "accept": "2024-08-01T20:15:55.000Z",
+        "day": "2024-08-01",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000149/coin-20240630.htm"
+      },
+      {
+        "accept": "2024-10-30T20:10:05.000Z",
+        "day": "2024-10-30",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000186/coin-20241030.htm"
+      },
+      {
+        "accept": "2024-10-30T20:15:11.000Z",
+        "day": "2024-10-30",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000187/coin-20240930.htm"
+      },
+      {
+        "accept": "2025-02-13T21:10:21.000Z",
+        "day": "2025-02-13",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000021/coin-20250213.htm"
+      },
+      {
+        "accept": "2025-02-13T21:16:43.000Z",
+        "day": "2025-02-13",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm"
+      },
+      {
+        "accept": "2025-02-21T13:15:25.000Z",
+        "day": "2025-02-21",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312525031346/d857645d8k.htm"
+      },
+      {
+        "accept": "2025-05-08T20:02:33.000Z",
+        "day": "2025-05-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000086/coin-20250508.htm"
+      },
+      {
+        "accept": "2025-05-08T20:15:55.000Z",
+        "day": "2025-05-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000088/coin-20250508.htm"
+      },
+      {
+        "accept": "2025-05-08T20:17:45.000Z",
+        "day": "2025-05-08",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000089/coin-20250331.htm"
+      },
+      {
+        "accept": "2025-05-15T10:52:12.000Z",
+        "day": "2025-05-15",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm"
+      },
+      {
+        "accept": "2025-06-25T20:06:55.000Z",
+        "day": "2025-06-25",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000138/coin-20250618.htm"
+      },
+      {
+        "accept": "2025-07-31T20:07:07.000Z",
+        "day": "2025-07-31",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000153/coin-20250731.htm"
+      },
+      {
+        "accept": "2025-07-31T20:16:44.000Z",
+        "day": "2025-07-31",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm"
+      },
+      {
+        "accept": "2025-08-05T11:10:34.000Z",
+        "day": "2025-08-05",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000163/coin-20250805.htm"
+      },
+      {
+        "accept": "2025-08-06T01:52:33.000Z",
+        "day": "2025-08-06",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000167/coin-20250805.htm"
+      },
+      {
+        "accept": "2025-08-08T20:40:18.000Z",
+        "day": "2025-08-08",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000171/coin-20250808.htm"
+      },
+      {
+        "accept": "2025-08-15T20:40:21.000Z",
+        "day": "2025-08-15",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000182/coin-20250815.htm"
+      },
+      {
+        "accept": "2025-10-30T20:06:41.000Z",
+        "day": "2025-10-30",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000207/coin-20251030.htm"
+      },
+      {
+        "accept": "2025-10-30T20:12:04.000Z",
+        "day": "2025-10-30",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm"
+      },
+      {
+        "accept": "2025-12-15T22:50:36.000Z",
+        "day": "2025-12-16",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000247/coin-20251215.htm"
+      },
+      {
+        "accept": "2026-02-12T21:06:44.000Z",
+        "day": "2026-02-12",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000011/coin-20260212.htm"
+      },
+      {
+        "accept": "2026-02-12T21:29:17.000Z",
+        "day": "2026-02-12",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm"
+      },
+      {
+        "accept": "2026-04-10T20:08:57.000Z",
+        "day": "2026-04-10",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000035/coin-20260407.htm"
+      },
+      {
+        "accept": "2026-05-05T10:57:33.000Z",
+        "day": "2026-05-05",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000049/coin-20260505.htm"
+      },
+      {
+        "accept": "2026-05-07T20:11:02.000Z",
+        "day": "2026-05-07",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000053/coin-20260507.htm"
+      },
+      {
+        "accept": "2026-05-07T20:20:01.000Z",
+        "day": "2026-05-07",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm"
+      },
+      {
+        "accept": "2026-06-18T21:11:03.000Z",
+        "day": "2026-06-18",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000075/coin-20260616.htm"
+      },
+      {
+        "accept": "2026-07-09T20:01:16.000Z",
+        "day": "2026-07-09",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000119312526299667/d74758d8k.htm"
+      },
+      {
+        "accept": "2026-07-23T20:04:30.000Z",
+        "day": "2026-07-23",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000080/coin-20260722.htm"
+      },
+      {
+        "accept": "2026-07-30T20:06:18.000Z",
+        "day": "2026-07-30",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000087/coin-20260730.htm"
+      },
+      {
+        "accept": "2026-07-30T20:15:28.000Z",
+        "day": "2026-07-30",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm"
+      },
+      {
+        "accept": "2026-09-02T20:10:28.000Z",
+        "day": "2026-09-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000101/coin-20260901.htm"
+      },
+      {
+        "accept": "2026-10-02T20:04:24.000Z",
+        "day": "2026-10-02",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000113/coin-20260929.htm"
+      },
+      {
+        "accept": "2026-10-29T20:09:03.000Z",
+        "day": "2026-10-29",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/coin-20261029.htm"
+      },
+      {
+        "accept": "2026-10-29T20:12:37.000Z",
+        "day": "2026-10-29",
+        "form": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm"
+      },
+      {
+        "accept": "2026-11-30T21:46:33.000Z",
+        "day": "2026-11-30",
+        "form": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm"
+      }
+    ],
+    "status": "Acceptance times and immutable accessions, first public dissemination time unverified."
+  }
+}

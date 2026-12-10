@@ -1,0 +1,8 @@
+{
+  "commit": "fd2a477a2c012cb9f73679a32e88e0e8e4f8a714",
+  "ci": "48484110630",
+  "start": "2026-12-01",
+  "end_exclusive": "2026-12-10",
+  "status": "BLOCKED",
+  "reason": "No verified funding for BTCUSDT; official history: HTTP Error 451: ; daily archive: HTTP Error 404: Not Found"
+}

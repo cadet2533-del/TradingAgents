@@ -123,7 +123,7 @@
   },
   "https://status.exchange.coinbase.com/history?page=9": {
     "url": "https://status.exchange.coinbase.com/history?page=9",
-    "sha256": "9a27acee08f64cc2f5d7e0b2d1534ba01e64bd5dd41af96cc1745641f35049f3",
+    "sha256": "2f5157b6c2bb363779df916fb061683d6275bbe9f56fd9621e9393936d9b4307",
     "status": "retrieved",
     "history_attributes": [],
     "history_scripts": [
@@ -136,12 +136,27 @@
       "/history.atom",
       "/history.rss"
     ],
+    "public_page_fields": [
+      "data-callback",
+      "data-disabled-text",
+      "data-error-callback",
+      "data-js-hook",
+      "data-otp-enabled",
+      "data-react-class",
+      "data-react-props",
+      "data-remote",
+      "data-sitekey",
+      "data-var",
+      "window.pageColorData"
+    ],
+    "historic_literals": [],
+    "public_js_routes": [],
     "document_title": "Coinbase Exchange Status - Incident History",
     "example_paths": []
   },
   "https://status.kraken.com/history?page=9": {
     "url": "https://status.kraken.com/history?page=9",
-    "sha256": "b74ed7518f56392fa1a08ec72c3a2ae1ecfcddfc89f299f508cb56f6ff45d4aa",
+    "sha256": "5b261c55cc83f7840a61bf499a84149c38dd55ec1d645f926acda81d35c76dc6",
     "status": "retrieved",
     "history_attributes": [],
     "history_scripts": [
@@ -154,6 +169,23 @@
       "/history.atom",
       "/history.rss"
     ],
+    "public_page_fields": [
+      "data-callback",
+      "data-disabled-text",
+      "data-error-callback",
+      "data-js-hook",
+      "data-otp-enabled",
+      "data-react-class",
+      "data-react-props",
+      "data-remote",
+      "data-revert-on-success",
+      "data-sitekey",
+      "data-var",
+      "window.dataLayer",
+      "window.pageColorData"
+    ],
+    "historic_literals": [],
+    "public_js_routes": [],
     "document_title": "Kraken Status - Incident History",
     "example_paths": []
   },

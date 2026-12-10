@@ -1,0 +1,70 @@
+{
+  "meeting_id": "002-first-meeting-v2",
+  "protocol_version": 2,
+  "status": "BLOCKED",
+  "source_commit": "2545e3620158e65d57131e5a02d5bc64d92ae085",
+  "source_paths": [
+    "trading_lab/PROJECT_LOG.md",
+    "trading_lab/PROJECT_GATES.md",
+    "trading_lab/results/intelligence/README.md",
+    "trading_lab/intelligence/PROTOCOL.md"
+  ],
+  "previous_record": "trading_lab/results/council/002-first-meeting.json",
+  "proposal": "Одобряет ли совет выдачу поручения №002 на следующих условиях?\n\nCodex Sol, высокая глубина. Реализовать дешевый ограниченный пилот качества данных Hyperliquid в отдельном модуле, без торговли. До запросов заморозить протокол: отбор до P&L по заранее фиксированному правилу из публичной ленты, максимум 30 адресов, включить обе стороны и нулевых/неактивных, не заменять впоследствии проигравших. Оценивать смещение отбора по активности. Сохранять на момент наблюдения публичные исполнения, позиции, доступные капитал/переводы, комиссии, funding, рыночные bid/ask и время события/получения; дедупликация, лимиты API, пагинация, пропуски и неизвестные интервалы; сверка учета только там, где он полон. Проверить условия доступа/хранения; не публиковать массово адресные данные без проверки прав, хранить агрегаты и контрольные суммы, без секретов. Сделать воспроизводимый одноразовый запуск и тесты перезапуска, контрольные точки. Проверить возможность бесплатного перспективного сбора и оценить лимиты/покрытие, не заявлять непрерывный сбор без подтверждения. Для начала только ограниченный пробный запуск, без автоматического расписания до приемки, без моделей копирования, реальных ордеров или изменения gates. Выход: отчет, манифест, CI, ограничения, решение о пригодности и план следующего этапа. Бюджет 0 рублей.",
+  "proposal_sha256": "9462db4d46ffdf956bcdc705a68215a08bb21273fb577f2ee0d4124a7e640a89",
+  "batches": [
+    [
+      "chair",
+      "finance",
+      "quant",
+      "intelligence"
+    ],
+    [
+      "redteam",
+      "microstructure",
+      "behavior"
+    ],
+    [
+      "news",
+      "architect",
+      "critic"
+    ],
+    [
+      "risk",
+      "data",
+      "economist"
+    ]
+  ],
+  "completed_batches": {
+    "initial": [],
+    "final": []
+  },
+  "initial": [],
+  "final": [],
+  "runtime_evidence": "Readiness only. Managed collaboration spawn_agent cannot select a project custom agent and exposes no thread-close operation or timestamped audit of both activation and completion. CLI reported that project-local config was disabled. The ephemeral nonvoting preflight then hit HTTP CONNECT 403 on model transport. No voting agent was launched.",
+  "preflight": {
+    "observed_at": "2026-12-10T20:34:00.266799+00:00",
+    "project_roles_validated": 13,
+    "configured_max_open_threads": 4,
+    "cli_events": [
+      "thread.started",
+      "turn.started"
+    ],
+    "cli_proxy_errors": [
+      "Reconnecting... 2/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)",
+      "Reconnecting... 3/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)",
+      "Reconnecting... 4/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)",
+      "Reconnecting... 5/5 (stream disconnected before completion: URL error: Proxy connection failed: HTTP CONNECT failed with status 403)"
+    ],
+    "cli_project_config": "Untrusted project-local configuration is disabled.",
+    "unit_tests_passed": 12,
+    "voting_agents_launched": 0
+  },
+  "owner_handoff": {
+    "status": "TECHNICAL_BLOCKER",
+    "options": [
+      "Use a trusted native Codex client that can load all 13 custom roles, close batches, and export UTC execution events.",
+      "Hold assignment 002 until a suitable client is available."
+    ]
+  }
+}

@@ -25,6 +25,9 @@ jobs:
           if [ ! -f "$out/supplement.json" ]; then
             python -m trading_lab.intelligence.supplement "$out"
           fi
+          if [ ! -f "$out/depth.json.gz" ]; then
+            python -m trading_lab.intelligence.depth "$out"
+          fi
       - name: Save audit snapshot
         run: |
           git config user.name 'github-actions[bot]'

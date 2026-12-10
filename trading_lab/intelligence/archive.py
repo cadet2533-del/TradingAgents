@@ -3,7 +3,9 @@ import csv
 import gzip
 import hashlib
 import io
+import re
 from collections import Counter
+from datetime import datetime, timezone, timedelta
 from decimal import Decimal
 from urllib.request import Request, urlopen
 
@@ -22,7 +24,11 @@ def audit():
     seen = {}
     accounts = {}
     all_accounts = set()
+    target_accounts = set()
+    quality = Counter()
     duplicates = conflicts = total = 0
+    ist = timezone(timedelta(hours=5, minutes=30))
+    first_min = last_min = None
     with gzip.open(io.BytesIO(data), "rt", encoding="utf-8-sig", newline="") as stream:
         rows = csv.DictReader(stream)
         for row in rows:
@@ -30,6 +36,22 @@ def audit():
             account = row["Account"].lower()
             all_accounts.add(account)
             if row["Coin"] not in COINS:
+                continue
+            quality["target_rows"] += 1
+            target_accounts.add(account)
+            try:
+                minute = datetime.strptime(row["Timestamp IST"], "%d-%m-%Y %H:%M").replace(tzinfo=ist)
+                utc = minute.astimezone(timezone.utc).isoformat(timespec="minutes")
+                first_min = min(first_min or utc, utc)
+                last_min = max(last_min or utc, utc)
+            except ValueError:
+                quality["unreadable_local_minute"] += 1
+            exact_stamp = re.fullmatch(r"[0-9]{13}", row["Timestamp"].strip())
+            exact_id = re.fullmatch(r"[0-9]+", row["Trade ID"].strip())
+            quality["inexact_timestamp"] += int(not exact_stamp)
+            quality["inexact_trade_id"] += int(not exact_id)
+            if not (exact_stamp and exact_id):
+                quality["excluded_rows"] += 1
                 continue
             stamp = int(row["Timestamp"])
             key = (account, row["Coin"], stamp, row["Trade ID"])
@@ -49,8 +71,7 @@ def audit():
             item["first_ms"] = min(item["first_ms"], stamp)
             item["last_ms"] = max(item["last_ms"], stamp)
         columns = rows.fieldnames
-    if conflicts:
-        raise ValueError(f"{conflicts} conflicting trade keys")
+    usable = not conflicts and not quality["excluded_rows"] and bool(seen)
     signs = Counter()
     for item in accounts.values():
         proxy = item["gross"] - item["fee"]
@@ -60,4 +81,7 @@ def audit():
     return dict(url=URL, git_blob=git_sha, bytes=len(data), sha256=hashlib.sha256(data).hexdigest(),
                 columns=columns, raw_rows=total, all_accounts=len(all_accounts), coins=sorted(COINS),
                 unique_fills=len(seen), duplicate_keys=duplicates, conflicting_keys=conflicts,
-                signs=dict(signs), by_account=accounts)
+                target_accounts=len(target_accounts), quality=dict(quality),
+                first_local_minute_utc=first_min, last_local_minute_utc=last_min,
+                rankable_with_protocol=usable, signs=dict(signs) if usable else None,
+                by_account=accounts if usable else None)

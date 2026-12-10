@@ -2,7 +2,7 @@ name: Public participant history inventory
 on:
   push:
     branches: [ai-trading-lab]
-    paths: ['trading_lab/intelligence/probe.py', '.github/workflows/participant-inventory.yml']
+    paths: ['trading_lab/intelligence/*.py', '.github/workflows/participant-inventory.yml']
 permissions:
   contents: read
 jobs:
@@ -16,12 +16,21 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ github.sha }}
-      - run: python -m trading_lab.intelligence.probe trading_lab/results/intelligence
+      - name: Complete only missing parts of the dated pilot
+        run: |
+          out=trading_lab/results/intelligence
+          if [ ! -f "$out/manifest.json" ]; then
+            python -m trading_lab.intelligence.probe "$out"
+          fi
+          if [ ! -f "$out/supplement.json" ]; then
+            python -m trading_lab.intelligence.supplement "$out"
+          fi
       - name: Save audit snapshot
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add trading_lab/results/intelligence/{manifest.json,historical.json,responses.json.gz}
+          git add trading_lab/results/intelligence
+          git diff --cached --quiet && exit 0
           git commit -m "Archive participant and market source probes for ${GITHUB_SHA:0:7}"
           git pull --rebase origin ai-trading-lab
           git push origin HEAD:refs/heads/ai-trading-lab

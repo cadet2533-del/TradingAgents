@@ -93,17 +93,67 @@
     "url": "https://status.exchange.coinbase.com/history/2024-06-01.json",
     "error": "HTTP Error 404: Not Found"
   },
+  "https://status.exchange.coinbase.com/history/2024-06.json": {
+    "url": "https://status.exchange.coinbase.com/history/2024-06.json",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://status.exchange.coinbase.com/history/2024-06-01": {
+    "url": "https://status.exchange.coinbase.com/history/2024-06-01",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://status.exchange.coinbase.com/incidents/rm9kg1y6lsk0.json": {
+    "url": "https://status.exchange.coinbase.com/incidents/rm9kg1y6lsk0.json",
+    "sha256": "e935f5fb71838e9624b7b35184eecb684a950c78c36805588eef0173c32443e0",
+    "status": "retrieved",
+    "keys": [
+      "name",
+      "status",
+      "created_at",
+      "updated_at",
+      "monitoring_at",
+      "resolved_at",
+      "impact",
+      "shortlink",
+      "scheduled_for",
+      "scheduled_until",
+      "scheduled_remind_prior",
+      "scheduled_reminded_at"
+    ],
+    "count": 0
+  },
   "https://status.exchange.coinbase.com/history?page=9": {
     "url": "https://status.exchange.coinbase.com/history?page=9",
-    "sha256": "37409f2b6d95ae9016830ed6b4316b0d40dd07c8d5feabfe3e20e521699a2b28",
+    "sha256": "9a27acee08f64cc2f5d7e0b2d1534ba01e64bd5dd41af96cc1745641f35049f3",
     "status": "retrieved",
+    "history_attributes": [],
+    "history_scripts": [
+      "https://dka575ofm4ao0.cloudfront.net/assets/status_manifest-0ddabc761054e716d215b9415c9d42b1ead053242843c000e34c3670e41ef795.js",
+      "https://dka575ofm4ao0.cloudfront.net/assets/status_common-36e1f93264b3b3c01ece0f57482daed320c8c89a71ce969a9b85f0a483eb2cfc.js",
+      "https://dka575ofm4ao0.cloudfront.net/packs/status-78ea7a27ceed88442a8b.chunk.js"
+    ],
+    "history_literals": [
+      "/history",
+      "/history.atom",
+      "/history.rss"
+    ],
     "document_title": "Coinbase Exchange Status - Incident History",
     "example_paths": []
   },
   "https://status.kraken.com/history?page=9": {
     "url": "https://status.kraken.com/history?page=9",
-    "sha256": "b999c54493826d1653db40041831c8e620ec8b8dcf239fdb42030a567740b2ac",
+    "sha256": "b74ed7518f56392fa1a08ec72c3a2ae1ecfcddfc89f299f508cb56f6ff45d4aa",
     "status": "retrieved",
+    "history_attributes": [],
+    "history_scripts": [
+      "https://dka575ofm4ao0.cloudfront.net/assets/status_manifest-0ddabc761054e716d215b9415c9d42b1ead053242843c000e34c3670e41ef795.js",
+      "https://dka575ofm4ao0.cloudfront.net/assets/status_common-36e1f93264b3b3c01ece0f57482daed320c8c89a71ce969a9b85f0a483eb2cfc.js",
+      "https://dka575ofm4ao0.cloudfront.net/packs/status-78ea7a27ceed88442a8b.chunk.js"
+    ],
+    "history_literals": [
+      "/history",
+      "/history.atom",
+      "/history.rss"
+    ],
     "document_title": "Kraken Status - Incident History",
     "example_paths": []
   },

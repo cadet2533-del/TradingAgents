@@ -134,6 +134,71 @@ def load_funding(symbol, days):
     return stamps, rates, evidence
 
 
+def market_data_mirror(symbol, days, november):
+    # Independently published data accepted only if it reconciles with archived
+    # Binance settlements in a known three-day overlap, at the exact millisecond.
+    first = pd.Timestamp(START, tz="UTC")
+    last = days[-1].tz_localize("UTC") + pd.Timedelta(days=1)
+    overlap = first - pd.Timedelta(days=3)
+    params = dict(
+        markets=f"binance-{symbol}-future",
+        start_time=overlap.isoformat(),
+        end_time=(last - pd.Timedelta(milliseconds=1)).isoformat(),
+        page_size=1000,
+    )
+    url = (
+        "https://community-api.coinmetrics.io/v4/timeseries/market-funding-rates?"
+        + urlencode(params)
+    )
+    body = get(url, 2_000_000)
+    response = json.loads(body)
+    raw = response["data"]
+    if response.get("next_page_token") or not isinstance(raw, list) or not raw:
+        raise ValueError("missing or truncated Binance observations")
+    data = [
+        (int(pd.Timestamp(r["time"]).timestamp() * 1000 + 0.5), float(r["rate"]))
+        for r in raw
+        if r["market"] == params["markets"]
+    ]
+    begin = int(first.timestamp() * 1000)
+    end = int(last.timestamp() * 1000)
+    ref = [
+        (int(t), float(rate)) for t, rate in november if t >= overlap.timestamp() * 1000
+    ]
+    seen = [r for r in data if r[0] < begin]
+    if (
+        len(ref) < 6
+        or len(ref) != len(seen)
+        or not np.array_equal(np.array(ref)[:, 0], np.array(seen)[:, 0])
+        or not np.allclose(
+            np.array(ref)[:, 1], np.array(seen)[:, 1], rtol=0, atol=1e-12
+        )
+    ):
+        raise ValueError("independent source fails Binance overlap reconciliation")
+    used = [r for r in data if begin <= r[0] < end]
+    stamps = np.array([r[0] for r in used], np.int64)
+    rates = np.array([r[1] for r in used])
+    gap = np.diff(np.r_[begin, stamps, end])
+    if (
+        not used
+        or not np.isfinite(rates).all()
+        or np.any(abs(rates) >= 1)
+        or np.any(np.diff(stamps) <= 0)
+        or gap.max() > 8 * 3600000 + 60000
+    ):
+        raise ValueError("incomplete independent funding series")
+    return (
+        stamps,
+        rates,
+        dict(
+            url=url,
+            sha256=hashlib.sha256(body).hexdigest(),
+            matched_november=len(ref),
+            rows=used,
+        ),
+    )
+
+
 def load():
     cache = CACHE
     g0 = json.loads(PRIOR.read_text())["archive_sha256"]
@@ -173,7 +238,17 @@ def load():
         raise RuntimeError("No verified December OHLCV prefix for both markets")
     markets = []
     for i, symbol in enumerate(SYMBOLS):
-        stamps, rates, evidence = load_funding(symbol, days)
+        try:
+            stamps, rates, evidence = load_funding(symbol, days)
+        except (OSError, ValueError, RuntimeError) as direct:
+            try:
+                stamps, rates, evidence = market_data_mirror(symbol, days, history[i])
+            except (OSError, ValueError, KeyError, TypeError) as mirror:
+                evidence = {
+                    "missing": True,
+                    "detail": f"{direct}; Coin Metrics: {mirror}",
+                }
+                stamps, rates = np.array([], np.int64), np.array([], float)
         manifest["funding"][symbol] = evidence
         markets.append(
             Market.from_arrays(
@@ -198,6 +273,21 @@ def run(folder):
         markets, manifest = load()
     except (OSError, ValueError, RuntimeError) as exc:
         dump(folder / "control.json", dict(meta, status="BLOCKED", reason=str(exc)))
+        return
+    if any(v.get("missing") for v in manifest["funding"].values()):
+        from .bounded import certified
+
+        partial = certified(markets, ORIGIN, minute(START) - ORIGIN)
+        dump(
+            folder / "control.json",
+            dict(
+                meta,
+                status="PARTIAL",
+                sources=manifest,
+                partial=partial,
+                reason="Funding coverage unavailable. Full-window portfolio cannot be reconciled.",
+            ),
+        )
         return
     rows, funnel = reconstruct(
         markets, ORIGIN, [len(markets[0].data)], minute(START) - ORIGIN

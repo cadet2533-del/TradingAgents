@@ -89,6 +89,15 @@ def reconstruct(markets, origin_min, boundaries, first_scored):
     starts = raw_ids[np.diff(t[raw_ids], prepend=-(10**9)) >= 360]
     joint_mask = masks[0] & masks[1] & (t >= first_scored)
     eligible = starts[joint_mask[starts]]
+    rows = describe(markets, origin_min, frames, t, eligible, states)
+    return rows, dict(
+        original_state0_rows=raw_state,
+        joint_half_hours=int((raw_joint & joint_mask).sum()),
+        episode_starts=len(rows),
+    )
+
+
+def describe(markets, origin_min, frames, t, eligible, states=None):
     rows = []
     for j in eligible:
         d = int(t[j])
@@ -104,8 +113,8 @@ def reconstruct(markets, origin_min, boundaries, first_scored):
             dict(
                 utc=pd.Timestamp((d + origin_min) * 60, unit="s", tz="UTC").isoformat(),
                 t=d,
-                state_btc=int(states[0][j]),
-                state_eth=int(states[1][j]),
+                state_btc=int(states[0][j]) if states is not None else None,
+                state_eth=int(states[1][j]) if states is not None else None,
                 volume_ratio=vr,
                 volume_btc=float(f[0].volume_ratio),
                 volume_eth=float(f[1].volume_ratio),
@@ -129,8 +138,4 @@ def reconstruct(markets, origin_min, boundaries, first_scored):
                 eth_label=classify(ret[1]),
             )
         )
-    return rows, dict(
-        original_state0_rows=raw_state,
-        joint_half_hours=int((raw_joint & joint_mask).sum()),
-        episode_starts=len(rows),
-    )
+    return rows

@@ -1,0 +1,3582 @@
+{
+  "date": "2026-12-11",
+  "method": "GitHub connector search; up to 50 results per query, sorted by stars as requested; connector does not expose star counts, push dates or license. Discovery only, not validation. No exhaustive claim.",
+  "queries": [
+    {
+      "query": "topic:trading-bot stars:>1000",
+      "returned": 50,
+      "error": null
+    },
+    {
+      "query": "topic:algorithmic-trading stars:>1000",
+      "returned": 50,
+      "error": null
+    },
+    {
+      "query": "topic:backtesting stars:>1000",
+      "returned": 36,
+      "error": null
+    },
+    {
+      "query": "topic:quantitative-finance stars:>1000",
+      "returned": 50,
+      "error": null
+    },
+    {
+      "query": "topic:market-making stars:>100",
+      "returned": 29,
+      "error": null
+    },
+    {
+      "query": "topic:arbitrage stars:>100",
+      "returned": 50,
+      "error": null
+    },
+    {
+      "query": "topic:orderbook stars:>100",
+      "returned": 47,
+      "error": null
+    },
+    {
+      "query": "topic:financial-machine-learning stars:>100",
+      "returned": 7,
+      "error": null
+    },
+    {
+      "query": "topic:crypto-trading stars:>100",
+      "returned": 38,
+      "error": null
+    },
+    {
+      "query": "topic:stock-prediction stars:>100",
+      "returned": 30,
+      "error": null
+    },
+    {
+      "query": "topic:trading-strategies stars:>100",
+      "returned": 50,
+      "error": null
+    },
+    {
+      "query": "topic:portfolio-optimization stars:>100",
+      "returned": 38,
+      "error": null
+    },
+    {
+      "query": "topic:financial-news stars:>30",
+      "returned": 5,
+      "error": null
+    },
+    {
+      "query": "topic:reinforcement-learning trading stars:>100",
+      "returned": 32,
+      "error": null
+    }
+  ],
+  "candidates": [
+    {
+      "repository": "0b01/tectonicdb",
+      "url": "https://github.com/0b01/tectonicdb",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "0xArchiveIO/0xarchive-quant",
+      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "0xethanq/astra-quant-agent",
+      "url": "https://github.com/0xethanq/astra-quant-agent",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "0xfnzero/sol-trade-sdk",
+      "url": "https://github.com/0xfnzero/sol-trade-sdk",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "0xNineteen/solana-arbitrage-bot",
+      "url": "https://github.com/0xNineteen/solana-arbitrage-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "51bitquant/ai-hedge-fund-crypto",
+      "url": "https://github.com/51bitquant/ai-hedge-fund-crypto",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "6eer/uniswap-sushiswap-arbitrage-bot",
+      "url": "https://github.com/6eer/uniswap-sushiswap-arbitrage-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "abcabhishek/PyLimitOrderBook",
+      "url": "https://github.com/abcabhishek/PyLimitOrderBook",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "achannarasappa/ticker",
+      "url": "https://github.com/achannarasappa/ticker",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "achillesrasquinha/bulbea",
+      "url": "https://github.com/achillesrasquinha/bulbea",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000",
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "Adamant-im/adamant-tradebot",
+      "url": "https://github.com/Adamant-im/adamant-tradebot",
+      "default_branch": "dev",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100",
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "Agenord/crypto-ai-trading-bot",
+      "url": "https://github.com/Agenord/crypto-ai-trading-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "AI4Finance-Foundation/Financial-News-for-Stock-Prediction-using-DP-LSTM-NIPS-2019",
+      "url": "https://github.com/AI4Finance-Foundation/Financial-News-for-Stock-Prediction-using-DP-LSTM-NIPS-2019",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:financial-news stars:>30"
+      ]
+    },
+    {
+      "repository": "AI4Finance-Foundation/FinRL",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "aitradingbotspro/cryto-trading-ai-assistant",
+      "url": "https://github.com/aitradingbotspro/cryto-trading-ai-assistant",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Akagi201/cryptotrader",
+      "url": "https://github.com/Akagi201/cryptotrader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "AkatsukiYamisora/stock-prediction-with-DL",
+      "url": "https://github.com/AkatsukiYamisora/stock-prediction-with-DL",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "alexey-ernest/go-hft-orderbook",
+      "url": "https://github.com/alexey-ernest/go-hft-orderbook",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "AlexWan/OsEngine",
+      "url": "https://github.com/AlexWan/OsEngine",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "AlgoTraders/stock-analysis-engine",
+      "url": "https://github.com/AlgoTraders/stock-analysis-engine",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "algotrading-lab/coinbase-market-making-bot",
+      "url": "https://github.com/algotrading-lab/coinbase-market-making-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "alkalescent/hyperdrive",
+      "url": "https://github.com/alkalescent/hyperdrive",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:financial-machine-learning stars:>100"
+      ]
+    },
+    {
+      "repository": "alpacahq/example-hftish",
+      "url": "https://github.com/alpacahq/example-hftish",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "alsk1992/CloddsBot",
+      "url": "https://github.com/alsk1992/CloddsBot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "alvarobartt/twitter-stock-recommendation",
+      "url": "https://github.com/alvarobartt/twitter-stock-recommendation",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "AminHP/gym-anytrading",
+      "url": "https://github.com/AminHP/gym-anytrading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "AminHP/gym-mtsim",
+      "url": "https://github.com/AminHP/gym-mtsim",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "andrei-zgirvaci/Arbitrage-Bot",
+      "url": "https://github.com/andrei-zgirvaci/Arbitrage-Bot",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "Anish-Agnihotri/goblinmode",
+      "url": "https://github.com/Anish-Agnihotri/goblinmode",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "aoki-h-jp/funding-rate-arbitrage",
+      "url": "https://github.com/aoki-h-jp/funding-rate-arbitrage",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "ARBProtocol/solana-jupiter-bot",
+      "url": "https://github.com/ARBProtocol/solana-jupiter-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "ArjunVachhani/order-matcher",
+      "url": "https://github.com/ArjunVachhani/order-matcher",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "ArturSepp/OptimalPortfolios",
+      "url": "https://github.com/ArturSepp/OptimalPortfolios",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "asavinov/intelligent-trading-bot",
+      "url": "https://github.com/asavinov/intelligent-trading-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "ashishkumar30/Stock_Market_Live_Trading_using_AI",
+      "url": "https://github.com/ashishkumar30/Stock_Market_Live_Trading_using_AI",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "askmike/gekko",
+      "url": "https://github.com/askmike/gekko",
+      "default_branch": "develop",
+      "archived": true,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "atilaahmettaner/tradingmcp",
+      "url": "https://github.com/atilaahmettaner/tradingmcp",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "austin-starks/NextTrade",
+      "url": "https://github.com/austin-starks/NextTrade",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "barter-rs/barter-rs",
+      "url": "https://github.com/barter-rs/barter-rs",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:market-making stars:>100",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "bbfamily/abu",
+      "url": "https://github.com/bbfamily/abu",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "beijingcao/binance-deribit-btc",
+      "url": "https://github.com/beijingcao/binance-deribit-btc",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "BichengWang/RL-pricing",
+      "url": "https://github.com/BichengWang/RL-pricing",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "binance/binance-websocket-examples",
+      "url": "https://github.com/binance/binance-websocket-examples",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "Bitget-AI/agent_hub",
+      "url": "https://github.com/Bitget-AI/agent_hub",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Bitvested/ta.js",
+      "url": "https://github.com/Bitvested/ta.js",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "blankly-finance/blankly",
+      "url": "https://github.com/blankly-finance/blankly",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "bmino/binance-triangle-arbitrage",
+      "url": "https://github.com/bmino/binance-triangle-arbitrage",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "bmoscon/orderbook",
+      "url": "https://github.com/bmoscon/orderbook",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "Bonasa-Tech/manifest",
+      "url": "https://github.com/Bonasa-Tech/manifest",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "BowTiedDevil/degenbot",
+      "url": "https://github.com/BowTiedDevil/degenbot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "braedonsaunders/homerun",
+      "url": "https://github.com/braedonsaunders/homerun",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "brndnmtthws/thetagang",
+      "url": "https://github.com/brndnmtthws/thetagang",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "brookswoolf/Trading-Algorithms",
+      "url": "https://github.com/brookswoolf/Trading-Algorithms",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "brprojects/Limit-Order-Book",
+      "url": "https://github.com/brprojects/Limit-Order-Book",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "Bruce848647703/Atlas-MultiAsset-Advisor",
+      "url": "https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "bshaw2019/Crypto_Trader",
+      "url": "https://github.com/bshaw2019/Crypto_Trader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "BYTEX-TRADE/bytex",
+      "url": "https://github.com/BYTEX-TRADE/bytex",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "c9s/bbgo",
+      "url": "https://github.com/c9s/bbgo",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "cantaro86/Financial-Models-Numerical-Methods",
+      "url": "https://github.com/cantaro86/Financial-Models-Numerical-Methods",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "carlos8f/bot18",
+      "url": "https://github.com/carlos8f/bot18",
+      "default_branch": "with-gui",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "CarlosIbCu/polymarket-kalshi-btc-arbitrage-bot",
+      "url": "https://github.com/CarlosIbCu/polymarket-kalshi-btc-arbitrage-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "cassandre-tech/cassandre-trading-bot",
+      "url": "https://github.com/cassandre-tech/cassandre-trading-bot",
+      "default_branch": "development",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "cbailes/awesome-deep-trading",
+      "url": "https://github.com/cbailes/awesome-deep-trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "ccxt-rest/ccxt-rest",
+      "url": "https://github.com/ccxt-rest/ccxt-rest",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "ccxt/ccxt",
+      "url": "https://github.com/ccxt/ccxt",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "ccyanxyz/uniswap-arbitrage-analysis",
+      "url": "https://github.com/ccyanxyz/uniswap-arbitrage-analysis",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "Ceruleanacg/Personae",
+      "url": "https://github.com/Ceruleanacg/Personae",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Cetipoo/solana-onchain-arbitrage-bot",
+      "url": "https://github.com/Cetipoo/solana-onchain-arbitrage-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "ceyyy427/finathink",
+      "url": "https://github.com/ceyyy427/finathink",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "ChangeYourself0613/Solana-Arbitrage-Bot",
+      "url": "https://github.com/ChangeYourself0613/Solana-Arbitrage-Bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "charliedream1/ai_quant_trade",
+      "url": "https://github.com/charliedream1/ai_quant_trade",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "chrisleekr/binance-trading-bot",
+      "url": "https://github.com/chrisleekr/binance-trading-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "chronoxor/CppTrader",
+      "url": "https://github.com/chronoxor/CppTrader",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "Chudleyj/AlgoBot",
+      "url": "https://github.com/Chudleyj/AlgoBot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "ClementPerroud/Gym-Trading-Env",
+      "url": "https://github.com/ClementPerroud/Gym-Trading-Env",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "coding-kitties/investing-algorithm-framework",
+      "url": "https://github.com/coding-kitties/investing-algorithm-framework",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "CodonoTeam/cryptocurrency-exchange-script",
+      "url": "https://github.com/CodonoTeam/cryptocurrency-exchange-script",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "coinbase/coinbase-pro-node",
+      "url": "https://github.com/coinbase/coinbase-pro-node",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "convexfi/riskparity.py",
+      "url": "https://github.com/convexfi/riskparity.py",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "crypto-chassis/ccapi",
+      "url": "https://github.com/crypto-chassis/ccapi",
+      "default_branch": "develop",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "Crypto-toolbox/HFT-Orderbook",
+      "url": "https://github.com/Crypto-toolbox/HFT-Orderbook",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "CryptoSignal/Crypto-Signal",
+      "url": "https://github.com/CryptoSignal/Crypto-Signal",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "ctubio/Krypto-trading-bot",
+      "url": "https://github.com/ctubio/Krypto-trading-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "cuemacro/finmarketpy",
+      "url": "https://github.com/cuemacro/finmarketpy",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "cvxgrp/cvxportfolio",
+      "url": "https://github.com/cvxgrp/cvxportfolio",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "cybergeekgyan/Quant-Developers-Resources",
+      "url": "https://github.com/cybergeekgyan/Quant-Developers-Resources",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "CyberPunkMetalHead/Binance-News-Sentiment-Bot",
+      "url": "https://github.com/CyberPunkMetalHead/Binance-News-Sentiment-Bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "danpaquin/coinbasepro-python",
+      "url": "https://github.com/danpaquin/coinbasepro-python",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "DaviddTech/ai-trading-agent",
+      "url": "https://github.com/DaviddTech/ai-trading-agent",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "dcajasn/Riskfolio-Lib",
+      "url": "https://github.com/dcajasn/Riskfolio-Lib",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "DeepNeuralAI/RL-DeepQLearning-Trading",
+      "url": "https://github.com/DeepNeuralAI/RL-DeepQLearning-Trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "DegenSugarBoo/OpenBook",
+      "url": "https://github.com/DegenSugarBoo/OpenBook",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "Devilla/eth-arbitrage",
+      "url": "https://github.com/Devilla/eth-arbitrage",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "dexorynlabs/polymarket-trading-bots",
+      "url": "https://github.com/dexorynlabs/polymarket-trading-bots",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "dgtony/orderbook-rs",
+      "url": "https://github.com/dgtony/orderbook-rs",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "diogomatoschaves/MyCryptoBot",
+      "url": "https://github.com/diogomatoschaves/MyCryptoBot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "doncat99/StockRecommendSystem",
+      "url": "https://github.com/doncat99/StockRecommendSystem",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "Drakkar-Software/OctoBot",
+      "url": "https://github.com/Drakkar-Software/OctoBot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "dream-faster/fold",
+      "url": "https://github.com/dream-faster/fold",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:financial-machine-learning stars:>100"
+      ]
+    },
+    {
+      "repository": "druce/rl",
+      "url": "https://github.com/druce/rl",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "EA31337/EA31337",
+      "url": "https://github.com/EA31337/EA31337",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "edtechre/pybroker",
+      "url": "https://github.com/edtechre/pybroker",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "Elenchev/order-book-heatmap",
+      "url": "https://github.com/Elenchev/order-book-heatmap",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "EliteQuant/EliteQuant",
+      "url": "https://github.com/EliteQuant/EliteQuant",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "enarjord/passivbot",
+      "url": "https://github.com/enarjord/passivbot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "enzoampil/fastquant",
+      "url": "https://github.com/enzoampil/fastquant",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "erhardtconsulting/tensortrade-ng",
+      "url": "https://github.com/erhardtconsulting/tensortrade-ng",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "eugenioclrc/binance-crypto-triangular-arbitrage",
+      "url": "https://github.com/eugenioclrc/binance-crypto-triangular-arbitrage",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "evan-kolberg/prediction-market-backtesting",
+      "url": "https://github.com/evan-kolberg/prediction-market-backtesting",
+      "default_branch": "v4.1-alpha",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "evgps/a3c_trading",
+      "url": "https://github.com/evgps/a3c_trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "facioquo/stock-indicators-dotnet",
+      "url": "https://github.com/facioquo/stock-indicators-dotnet",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "fasenderos/nodejs-order-book",
+      "url": "https://github.com/fasenderos/nodejs-order-book",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "fasiondog/hikyuu",
+      "url": "https://github.com/fasiondog/hikyuu",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "fbertram/TuringTrader",
+      "url": "https://github.com/fbertram/TuringTrader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "featherenvy/botvana",
+      "url": "https://github.com/featherenvy/botvana",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "fendouai/ArbitrageBot",
+      "url": "https://github.com/fendouai/ArbitrageBot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "financial-data-science/CFDS",
+      "url": "https://github.com/financial-data-science/CFDS",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:financial-machine-learning stars:>100"
+      ]
+    },
+    {
+      "repository": "Fincept-Corporation/FinceptTerminal",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "firmai/financial-machine-learning",
+      "url": "https://github.com/firmai/financial-machine-learning",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "firmai/machine-learning-asset-management",
+      "url": "https://github.com/firmai/machine-learning-asset-management",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-strategies stars:>100",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "flashbots/mev-inspect-rs",
+      "url": "https://github.com/flashbots/mev-inspect-rs",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "fortitudo-tech/fortitudo.tech",
+      "url": "https://github.com/fortitudo-tech/fortitudo.tech",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "fortitudo-tech/pcrm-book",
+      "url": "https://github.com/fortitudo-tech/pcrm-book",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "fremantle-industries/tai",
+      "url": "https://github.com/fremantle-industries/tai",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "fremantle-industries/workbench",
+      "url": "https://github.com/fremantle-industries/workbench",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "freqtrade/freqtrade",
+      "url": "https://github.com/freqtrade/freqtrade",
+      "default_branch": "develop",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "freqtrade/freqtrade-strategies",
+      "url": "https://github.com/freqtrade/freqtrade-strategies",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "gavincyi/LightMatchingEngine",
+      "url": "https://github.com/gavincyi/LightMatchingEngine",
+      "default_branch": "develop",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "gazbert/bxbot",
+      "url": "https://github.com/gazbert/bxbot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "georgezouq/awesome-ai-in-finance",
+      "url": "https://github.com/georgezouq/awesome-ai-in-finance",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "gitbitex/gitbitex-spot",
+      "url": "https://github.com/gitbitex/gitbitex-spot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "gnzsnz/ib-gateway-docker",
+      "url": "https://github.com/gnzsnz/ib-gateway-docker",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "godzilla-foundation/godzilla-community",
+      "url": "https://github.com/godzilla-foundation/godzilla-community",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "goldmansachs/gs-quant",
+      "url": "https://github.com/goldmansachs/gs-quant",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "goldspanlabs/optopsy",
+      "url": "https://github.com/goldspanlabs/optopsy",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "golsun/deep-RL-trading",
+      "url": "https://github.com/golsun/deep-RL-trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "google/tf-quant-finance",
+      "url": "https://github.com/google/tf-quant-finance",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "grananqvist/Awesome-Quant-Machine-Learning-Trading",
+      "url": "https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:financial-machine-learning stars:>100",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "guzus/dr-manhattan",
+      "url": "https://github.com/guzus/dr-manhattan",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "Haehnchen/crypto-trading-bot",
+      "url": "https://github.com/Haehnchen/crypto-trading-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "HammerGPT/Hyper-Alpha-Arena",
+      "url": "https://github.com/HammerGPT/Hyper-Alpha-Arena",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "happynoom/DeepTrade",
+      "url": "https://github.com/happynoom/DeepTrade",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "harveybc/gym-fx",
+      "url": "https://github.com/harveybc/gym-fx",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "hello245m/free-stockdb",
+      "url": "https://github.com/hello245m/free-stockdb",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "herve76/node-binance-trader",
+      "url": "https://github.com/herve76/node-binance-trader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "Hithink-Tech-Org/Financial-API",
+      "url": "https://github.com/Hithink-Tech-Org/Financial-API",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "holypolyfoundation/bs-p",
+      "url": "https://github.com/holypolyfoundation/bs-p",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "hosseinmoein/DataFrame",
+      "url": "https://github.com/hosseinmoein/DataFrame",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "hudson-and-thames/mlfinlab",
+      "url": "https://github.com/hudson-and-thames/mlfinlab",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:financial-machine-learning stars:>100",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "hudson-and-thames/portfoliolab",
+      "url": "https://github.com/hudson-and-thames/portfoliolab",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "hugo2046/QuantsPlaybook",
+      "url": "https://github.com/hugo2046/QuantsPlaybook",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "hugocen/freqtrade-gym",
+      "url": "https://github.com/hugocen/freqtrade-gym",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "hugoguerrap/crypto-claude-desk",
+      "url": "https://github.com/hugoguerrap/crypto-claude-desk",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "hummingbot/hummingbot",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:market-making stars:>100",
+        "topic:arbitrage stars:>100",
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "hungchun-lin/Stock-price-prediction-using-GAN",
+      "url": "https://github.com/hungchun-lin/Stock-price-prediction-using-GAN",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "huseinzol05/Stock-Prediction-Models",
+      "url": "https://github.com/huseinzol05/Stock-Prediction-Models",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "huweihua123/stock-mcp",
+      "url": "https://github.com/huweihua123/stock-mcp",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Hvass-Labs/Finance-Research",
+      "url": "https://github.com/Hvass-Labs/Finance-Research",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "i25959341/orderbook",
+      "url": "https://github.com/i25959341/orderbook",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "imbue-bit/AlphaGPT",
+      "url": "https://github.com/imbue-bit/AlphaGPT",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "imhgchoi/ARIMA-LSTM-hybrid-corrcoef-predict",
+      "url": "https://github.com/imhgchoi/ARIMA-LSTM-hybrid-corrcoef-predict",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "initial-d/ml-quant-trading",
+      "url": "https://github.com/initial-d/ml-quant-trading",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "ivopetiz/algotrading",
+      "url": "https://github.com/ivopetiz/algotrading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "jackieD14/Graph-models-in-finance-application",
+      "url": "https://github.com/jackieD14/Graph-models-in-finance-application",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "jackson-cmd/risk-aware-trading-agents",
+      "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:financial-news stars:>30"
+      ]
+    },
+    {
+      "repository": "jackson-cmd/zeus-options-terminal",
+      "url": "https://github.com/jackson-cmd/zeus-options-terminal",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:financial-news stars:>30"
+      ]
+    },
+    {
+      "repository": "jaimindp/Twitter_Activated_Crypto_Trading_Bot",
+      "url": "https://github.com/jaimindp/Twitter_Activated_Crypto_Trading_Bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Jakeschincariol/day-trader-skill",
+      "url": "https://github.com/Jakeschincariol/day-trader-skill",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "jankrepl/deepdow",
+      "url": "https://github.com/jankrepl/deepdow",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "janlukasschroeder/tipranks-api-v2",
+      "url": "https://github.com/janlukasschroeder/tipranks-api-v2",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "javifalces/HFTFramework",
+      "url": "https://github.com/javifalces/HFTFramework",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100",
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "jcrichard/pyrb",
+      "url": "https://github.com/jcrichard/pyrb",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "je-suis-tm/quant-trading",
+      "url": "https://github.com/je-suis-tm/quant-trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "JerBouma/AlgorithmicTrading",
+      "url": "https://github.com/JerBouma/AlgorithmicTrading",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "JerBouma/FinanceToolkit",
+      "url": "https://github.com/JerBouma/FinanceToolkit",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "jesse-ai/jesse",
+      "url": "https://github.com/jesse-ai/jesse",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "jialuechen/windtunnel",
+      "url": "https://github.com/jialuechen/windtunnel",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "jkbrzt/cointrol",
+      "url": "https://github.com/jkbrzt/cointrol",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "joaquinbejar/market-maker-rs",
+      "url": "https://github.com/joaquinbejar/market-maker-rs",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100",
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "joaquinbejar/OrderBook-rs",
+      "url": "https://github.com/joaquinbejar/OrderBook-rs",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "jordantete/grid_trading_bot",
+      "url": "https://github.com/jordantete/grid_trading_bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "JordiCorbilla/stock-prediction-deep-neural-learning",
+      "url": "https://github.com/JordiCorbilla/stock-prediction-deep-neural-learning",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "jrothschild33/learn_backtrader",
+      "url": "https://github.com/jrothschild33/learn_backtrader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "kachence/polymm",
+      "url": "https://github.com/kachence/polymm",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "kaka-lin/stock-price-predict",
+      "url": "https://github.com/kaka-lin/stock-price-predict",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "Karlheinzniebuhr/LiquidityMapperFast",
+      "url": "https://github.com/Karlheinzniebuhr/LiquidityMapperFast",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "katlogic/solana-arbitrage-bot",
+      "url": "https://github.com/katlogic/solana-arbitrage-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "keanekwa/Optiver-Ready-Trader-Go",
+      "url": "https://github.com/keanekwa/Optiver-Ready-Trader-Go",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "kelvinau/crypto-arbitrage",
+      "url": "https://github.com/kelvinau/crypto-arbitrage",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "kernc/backtesting.py",
+      "url": "https://github.com/kernc/backtesting.py",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "khscience/OSkhQuant",
+      "url": "https://github.com/khscience/OSkhQuant",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "kieran-mackle/AutoTrader",
+      "url": "https://github.com/kieran-mackle/AutoTrader",
+      "default_branch": "main",
+      "archived": true,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "kkuette/TradzQAI",
+      "url": "https://github.com/kkuette/TradzQAI",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "KodAgge/Reinforcement-Learning-for-Market-Making",
+      "url": "https://github.com/KodAgge/Reinforcement-Learning-for-Market-Making",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "KonishchevDmitry/investments",
+      "url": "https://github.com/KonishchevDmitry/investments",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "krish567366/submicro-execution-engine",
+      "url": "https://github.com/krish567366/submicro-execution-engine",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "Kumar-laxmi/Stock-Prediction-System-Application",
+      "url": "https://github.com/Kumar-laxmi/Stock-Prediction-System-Application",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "lakshmiDRIP/DROP",
+      "url": "https://github.com/lakshmiDRIP/DROP",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "LastAncientOne/Deep_Learning_Machine_Learning_Stock",
+      "url": "https://github.com/LastAncientOne/Deep_Learning_Machine_Learning_Stock",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "LastAncientOne/Stock_Analysis_For_Quant",
+      "url": "https://github.com/LastAncientOne/Stock_Analysis_For_Quant",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "lballabio/QuantLib",
+      "url": "https://github.com/lballabio/QuantLib",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "Leo4815162342/dukascopy-node",
+      "url": "https://github.com/Leo4815162342/dukascopy-node",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "lequant40/portfolio_allocation_js",
+      "url": "https://github.com/lequant40/portfolio_allocation_js",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "letianzj/QuantResearch",
+      "url": "https://github.com/letianzj/QuantResearch",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "LiamConnell/deep-algotrading",
+      "url": "https://github.com/LiamConnell/deep-algotrading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Limex-com/ziplime",
+      "url": "https://github.com/Limex-com/ziplime",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "LLMQuant/quant-mind",
+      "url": "https://github.com/LLMQuant/quant-mind",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "LLMQuant/quant-wiki",
+      "url": "https://github.com/LLMQuant/quant-wiki",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "LongOnly/Quantitative-Notebooks",
+      "url": "https://github.com/LongOnly/Quantitative-Notebooks",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "ltnguyen14/Quant_stock",
+      "url": "https://github.com/ltnguyen14/Quant_stock",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "Lumiwealth/lumibot",
+      "url": "https://github.com/Lumiwealth/lumibot",
+      "default_branch": "dev",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "LuxAlgo/PineTS",
+      "url": "https://github.com/LuxAlgo/PineTS",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "majoudeh/Portfolio-Pulse-Blogger-Templates",
+      "url": "https://github.com/majoudeh/Portfolio-Pulse-Blogger-Templates",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "makeev/alphai-tui",
+      "url": "https://github.com/makeev/alphai-tui",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:financial-news stars:>30"
+      ]
+    },
+    {
+      "repository": "man-group/ArcticDB",
+      "url": "https://github.com/man-group/ArcticDB",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "manu354/cryptocurrency-arbitrage",
+      "url": "https://github.com/manu354/cryptocurrency-arbitrage",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "manujajay/portfolio-optimize",
+      "url": "https://github.com/manujajay/portfolio-optimize",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "marcuswang6/stock-top-papers",
+      "url": "https://github.com/marcuswang6/stock-top-papers",
+      "default_branch": "waterking",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "marketcalls/openalgo",
+      "url": "https://github.com/marketcalls/openalgo",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "massive-com/client-go",
+      "url": "https://github.com/massive-com/client-go",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Mathieu2301/TickWire",
+      "url": "https://github.com/Mathieu2301/TickWire",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "matlab-deep-learning/reinforcement_learning_financial_trading",
+      "url": "https://github.com/matlab-deep-learning/reinforcement_learning_financial_trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "mbk-dev/okama",
+      "url": "https://github.com/mbk-dev/okama",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "MehranTaghian/DQN-Trading",
+      "url": "https://github.com/MehranTaghian/DQN-Trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "mementum/backtrader",
+      "url": "https://github.com/mementum/backtrader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "michaelgrosner/tribeca",
+      "url": "https://github.com/michaelgrosner/tribeca",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "microsoft/qlib",
+      "url": "https://github.com/microsoft/qlib",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "mihailgaberov/orderbook",
+      "url": "https://github.com/mihailgaberov/orderbook",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "mileswangs/pm-hftbacktest",
+      "url": "https://github.com/mileswangs/pm-hftbacktest",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "mirkovicdev/HFTENGINE",
+      "url": "https://github.com/mirkovicdev/HFTENGINE",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "Miya-Su/Quantitative-Trading",
+      "url": "https://github.com/Miya-Su/Quantitative-Trading",
+      "default_branch": "miya",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "mkipnis/DistributedATS",
+      "url": "https://github.com/mkipnis/DistributedATS",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "mmssss/hft-market-making",
+      "url": "https://github.com/mmssss/hft-market-making",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "mortdeus/solana-copy-sniper-mev-trading-bot",
+      "url": "https://github.com/mortdeus/solana-copy-sniper-mev-trading-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "moss-site/moss-trade-bot-skills",
+      "url": "https://github.com/moss-site/moss-trade-bot-skills",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "mourarthur/awesome-credit-modeling",
+      "url": "https://github.com/mourarthur/awesome-credit-modeling",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:financial-machine-learning stars:>100"
+      ]
+    },
+    {
+      "repository": "myhhub/stock",
+      "url": "https://github.com/myhhub/stock",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "default_branch": "develop",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "nkaz001/algotrading-example",
+      "url": "https://github.com/nkaz001/algotrading-example",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "nkaz001/hftbacktest",
+      "url": "https://github.com/nkaz001/hftbacktest",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:market-making stars:>100",
+        "topic:orderbook stars:>100",
+        "topic:crypto-trading stars:>100",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "NoFxAiOS/nofx",
+      "url": "https://github.com/NoFxAiOS/nofx",
+      "default_branch": "dev",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "NVIDIA-AI-Blueprints/portfolio-optimization",
+      "url": "https://github.com/NVIDIA-AI-Blueprints/portfolio-optimization",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "OctopusTakopi/binance_l3_est",
+      "url": "https://github.com/OctopusTakopi/binance_l3_est",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "okx/agent-trade-kit",
+      "url": "https://github.com/okx/agent-trade-kit",
+      "default_branch": "github-main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Omar-Karimov/ChartScanAI",
+      "url": "https://github.com/Omar-Karimov/ChartScanAI",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "OnePunchMonk/AgentQuant",
+      "url": "https://github.com/OnePunchMonk/AgentQuant",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "Open-Trader/opentrader",
+      "url": "https://github.com/Open-Trader/opentrader",
+      "default_branch": "dev",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "openbq-org/OpenBB",
+      "url": "https://github.com/openbq-org/OpenBB",
+      "default_branch": "develop",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "osqp/osqp",
+      "url": "https://github.com/osqp/osqp",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "paco0x/amm-arbitrageur",
+      "url": "https://github.com/paco0x/amm-arbitrageur",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "panyisheng095-ux/VisionQuant-Pro",
+      "url": "https://github.com/panyisheng095-ux/VisionQuant-Pro",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "paperswithbacktest/awesome-systematic-trading",
+      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "pAulseperformance/awesome-pinescript",
+      "url": "https://github.com/pAulseperformance/awesome-pinescript",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "peerchemist/finta",
+      "url": "https://github.com/peerchemist/finta",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "PierreRochard/coinbase-exchange-order-book",
+      "url": "https://github.com/PierreRochard/coinbase-exchange-order-book",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "pmxt-dev/pmxt",
+      "url": "https://github.com/pmxt-dev/pmxt",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "polakowo/vectorbt",
+      "url": "https://github.com/polakowo/vectorbt",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "Polytutor-AI-Labs/predictfun-market-maker-trading-bot",
+      "url": "https://github.com/Polytutor-AI-Labs/predictfun-market-maker-trading-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "pretrehr/Sports-betting",
+      "url": "https://github.com/pretrehr/Sports-betting",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "ProofSuite/amp-matching-engine",
+      "url": "https://github.com/ProofSuite/amp-matching-engine",
+      "default_branch": "develop",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "pskrunner14/trading-bot",
+      "url": "https://github.com/pskrunner14/trading-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "purefinance/mmb",
+      "url": "https://github.com/purefinance/mmb",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "purvasingh96/AI-for-Trading",
+      "url": "https://github.com/purvasingh96/AI-for-Trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "PyPortfolio/PyPortfolioOpt",
+      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "QuantConnect/Lean",
+      "url": "https://github.com/QuantConnect/Lean",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "QuantiaAI/grid-pilot",
+      "url": "https://github.com/QuantiaAI/grid-pilot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100",
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "quantopian/alphalens",
+      "url": "https://github.com/quantopian/alphalens",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "quantopian/zipline",
+      "url": "https://github.com/quantopian/zipline",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "questdb/questdb",
+      "url": "https://github.com/questdb/questdb",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "ranaroussi/qtpylib",
+      "url": "https://github.com/ranaroussi/qtpylib",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "ranaroussi/quantstats",
+      "url": "https://github.com/ranaroussi/quantstats",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "razorbladekisses/Tradingview-Indicators",
+      "url": "https://github.com/razorbladekisses/Tradingview-Indicators",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "reunios2024/cortex-sentinel-trading-nexus",
+      "url": "https://github.com/reunios2024/cortex-sentinel-trading-nexus",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "rexonelo/barbotine-arbitrage-bot",
+      "url": "https://github.com/rexonelo/barbotine-arbitrage-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100",
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "robaho/go-trader",
+      "url": "https://github.com/robaho/go-trader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "robertmartin8/MachineLearningStocks",
+      "url": "https://github.com/robertmartin8/MachineLearningStocks",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "rodrigo-brito/ninjabot",
+      "url": "https://github.com/rodrigo-brito/ninjabot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "Roibal/Cryptocurrency-Trading-Bots-Python-Beginner-Advance",
+      "url": "https://github.com/Roibal/Cryptocurrency-Trading-Bots-Python-Beginner-Advance",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "Ronak-59/Stock-Prediction",
+      "url": "https://github.com/Ronak-59/Stock-Prediction",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "rootSunc/CNEquity",
+      "url": "https://github.com/rootSunc/CNEquity",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "roq-trading/roq-api",
+      "url": "https://github.com/roq-trading/roq-api",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "rorysroes/SGX-Full-OrderBook-Tick-Data-Trading-Strategy",
+      "url": "https://github.com/rorysroes/SGX-Full-OrderBook-Tick-Data-Trading-Strategy",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:market-making stars:>100",
+        "topic:orderbook stars:>100",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "rubik/lobster",
+      "url": "https://github.com/rubik/lobster",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "ryanfrigo/kalshi-ai-trading-bot",
+      "url": "https://github.com/ryanfrigo/kalshi-ai-trading-bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "sadighian/crypto-rl",
+      "url": "https://github.com/sadighian/crypto-rl",
+      "default_branch": "arctic-streaming-ticks-full",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "samre12/gym-cryptotrading",
+      "url": "https://github.com/samre12/gym-cryptotrading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "sanko/Robinhood",
+      "url": "https://github.com/sanko/Robinhood",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "santoshlite/EigenLedger",
+      "url": "https://github.com/santoshlite/EigenLedger",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "sanzol-tech/ai-trader",
+      "url": "https://github.com/sanzol-tech/ai-trader",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100",
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "SC4RECOIN/NeuroEvolution-BTC-Trader",
+      "url": "https://github.com/SC4RECOIN/NeuroEvolution-BTC-Trader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "ScottfreeLLC/AlphaPy",
+      "url": "https://github.com/ScottfreeLLC/AlphaPy",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "scrtlabs/catalyst",
+      "url": "https://github.com/scrtlabs/catalyst",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "Senpi-ai/senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "shashankvemuri/Finance",
+      "url": "https://github.com/shashankvemuri/Finance",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "shirosaidev/stockbot",
+      "url": "https://github.com/shirosaidev/stockbot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "shirosaidev/stocksight",
+      "url": "https://github.com/shirosaidev/stocksight",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "shobrook/BitVision",
+      "url": "https://github.com/shobrook/BitVision",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "shreejitverma/The-Quant-Prep",
+      "url": "https://github.com/shreejitverma/The-Quant-Prep",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "shrimpy-dev/shrimpy-python",
+      "url": "https://github.com/shrimpy-dev/shrimpy-python",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "shy3130/tick-stock-panel",
+      "url": "https://github.com/shy3130/tick-stock-panel",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "sieblyio/binance",
+      "url": "https://github.com/sieblyio/binance",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "sieblyio/bybit-api",
+      "url": "https://github.com/sieblyio/bybit-api",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "sieblyio/okx-api",
+      "url": "https://github.com/sieblyio/okx-api",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "sieblyio/orderbooks",
+      "url": "https://github.com/sieblyio/orderbooks",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "simonlin1212/a-stock-data",
+      "url": "https://github.com/simonlin1212/a-stock-data",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "simonlin1212/TradingAgents-astock",
+      "url": "https://github.com/simonlin1212/TradingAgents-astock",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "SJTU-DMTai/DoubleAdapt",
+      "url": "https://github.com/SJTU-DMTai/DoubleAdapt",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "SLMolenaar/orderbook-simulator-cpp",
+      "url": "https://github.com/SLMolenaar/orderbook-simulator-cpp",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "Soham-Deshpande/Stock-TFT",
+      "url": "https://github.com/Soham-Deshpande/Stock-TFT",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "solidquant/cex-dex-arb-research",
+      "url": "https://github.com/solidquant/cex-dex-arb-research",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "solidquant/mev-templates",
+      "url": "https://github.com/solidquant/mev-templates",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "solidquant/whack-a-mole",
+      "url": "https://github.com/solidquant/whack-a-mole",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "sorasuzukidev/ethereum-bnb-mev-bot",
+      "url": "https://github.com/sorasuzukidev/ethereum-bnb-mev-bot",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "SpiralDevelopment/Awesome-Crypto-Trading",
+      "url": "https://github.com/SpiralDevelopment/Awesome-Crypto-Trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "SpiralDevelopment/RSI-divergence-detector",
+      "url": "https://github.com/SpiralDevelopment/RSI-divergence-detector",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "stefan-jansen/machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100",
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "stefmolin/stock-analysis",
+      "url": "https://github.com/stefmolin/stock-analysis",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "stellar-deprecated/kelp",
+      "url": "https://github.com/stellar-deprecated/kelp",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "StockSharp/StockSharp",
+      "url": "https://github.com/StockSharp/StockSharp",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "suoha888/Trader-Archives",
+      "url": "https://github.com/suoha888/Trader-Archives",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100",
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Superalgos/Superalgos",
+      "url": "https://github.com/Superalgos/Superalgos",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:crypto-trading stars:>100",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "TA-Lib/ta-lib",
+      "url": "https://github.com/TA-Lib/ta-lib",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "TA-Lib/ta-lib-python",
+      "url": "https://github.com/TA-Lib/ta-lib-python",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "ta4j/ta4j",
+      "url": "https://github.com/ta4j/ta4j",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "tardis-dev/tardis-machine",
+      "url": "https://github.com/tardis-dev/tardis-machine",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100",
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "tardis-dev/tardis-node",
+      "url": "https://github.com/tardis-dev/tardis-node",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100",
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "tardis-dev/tardis-python",
+      "url": "https://github.com/tardis-dev/tardis-python",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "tarpboi/Prediction-Markets-Trading-Bot-Toolkits",
+      "url": "https://github.com/tarpboi/Prediction-Markets-Trading-Bot-Toolkits",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100",
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "terbed/finmlkit",
+      "url": "https://github.com/terbed/finmlkit",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:financial-machine-learning stars:>100"
+      ]
+    },
+    {
+      "repository": "The-Swarm-Corporation/AutoHedge",
+      "url": "https://github.com/The-Swarm-Corporation/AutoHedge",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "thrasher-corp/gocryptotrader",
+      "url": "https://github.com/thrasher-corp/gocryptotrader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000"
+      ]
+    },
+    {
+      "repository": "TNT-Likely/PanWatch",
+      "url": "https://github.com/TNT-Likely/PanWatch",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "TorchTrade/torchtrade",
+      "url": "https://github.com/TorchTrade/torchtrade",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "TradeMaster-NTU/TradeMaster",
+      "url": "https://github.com/TradeMaster-NTU/TradeMaster",
+      "default_branch": "1.0.0",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "tradoor-terminal/tradoor",
+      "url": "https://github.com/tradoor-terminal/tradoor",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:crypto-trading stars:>100"
+      ]
+    },
+    {
+      "repository": "tradytics/eiten",
+      "url": "https://github.com/tradytics/eiten",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:trading-strategies stars:>100",
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "TreborNamor/strategy-workbench-ml",
+      "url": "https://github.com/TreborNamor/strategy-workbench-ml",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:backtesting stars:>1000"
+      ]
+    },
+    {
+      "repository": "ucaiado/QLearning_Trading",
+      "url": "https://github.com/ucaiado/QLearning_Trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "ucaiado/rl_trading",
+      "url": "https://github.com/ucaiado/rl_trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "UFund-Me/Qbot",
+      "url": "https://github.com/UFund-Me/Qbot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "uniswap-python/uniswap-python",
+      "url": "https://github.com/uniswap-python/uniswap-python",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "urani-trade/solana-mev-agent-py",
+      "url": "https://github.com/urani-trade/solana-mev-agent-py",
+      "default_branch": "main",
+      "archived": true,
+      "topics": [
+        "topic:arbitrage stars:>100",
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "urani-trade/urani-orderbook-mvp-ts",
+      "url": "https://github.com/urani-trade/urani-orderbook-mvp-ts",
+      "default_branch": "main",
+      "archived": true,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    },
+    {
+      "repository": "VivekPa/AIAlpha",
+      "url": "https://github.com/VivekPa/AIAlpha",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:algorithmic-trading stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "VivekPa/OptimalPortfolio",
+      "url": "https://github.com/VivekPa/OptimalPortfolio",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "vybenetwork/solana-swap-api",
+      "url": "https://github.com/vybenetwork/solana-swap-api",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "wangzhe3224/awesome-systematic-trading",
+      "url": "https://github.com/wangzhe3224/awesome-systematic-trading",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "wardbradt/peregrine",
+      "url": "https://github.com/wardbradt/peregrine",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "whittlem/pycryptobot",
+      "url": "https://github.com/whittlem/pycryptobot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "WLM1ke/poptimizer",
+      "url": "https://github.com/WLM1ke/poptimizer",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:portfolio-optimization stars:>100"
+      ]
+    },
+    {
+      "repository": "wquguru/nof0",
+      "url": "https://github.com/wquguru/nof0",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000"
+      ]
+    },
+    {
+      "repository": "WSOL12/Solana-Arbitrage-Bot",
+      "url": "https://github.com/WSOL12/Solana-Arbitrage-Bot",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "wywongbd/pairstrade-fyp-2019",
+      "url": "https://github.com/wywongbd/pairstrade-fyp-2019",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "x7jeon8gi/FactorVAE",
+      "url": "https://github.com/x7jeon8gi/FactorVAE",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "xFFFFF/Gekko-Strategies",
+      "url": "https://github.com/xFFFFF/Gekko-Strategies",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "YangLinyi/FinNLP-Progress",
+      "url": "https://github.com/YangLinyi/FinNLP-Progress",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:financial-news stars:>30"
+      ]
+    },
+    {
+      "repository": "yasinkuyu/binance-trader",
+      "url": "https://github.com/yasinkuyu/binance-trader",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "YichengYang-Ethan/oracle3-prediction-market-agent",
+      "url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "yumoxu/stocknet-code",
+      "url": "https://github.com/yumoxu/stocknet-code",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "yumoxu/stocknet-dataset",
+      "url": "https://github.com/yumoxu/stocknet-dataset",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "yuriak/RLQuant",
+      "url": "https://github.com/yuriak/RLQuant",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "Yvictor/TradingGym",
+      "url": "https://github.com/Yvictor/TradingGym",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:trading-strategies stars:>100",
+        "topic:reinforcement-learning trading stars:>100"
+      ]
+    },
+    {
+      "repository": "zbarge/stocklook",
+      "url": "https://github.com/zbarge/stocklook",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:market-making stars:>100"
+      ]
+    },
+    {
+      "repository": "Zhihan1996/TradeTheEvent",
+      "url": "https://github.com/Zhihan1996/TradeTheEvent",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:stock-prediction stars:>100"
+      ]
+    },
+    {
+      "repository": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:quantitative-finance stars:>1000"
+      ]
+    },
+    {
+      "repository": "zlq4863947/triangular-arbitrage",
+      "url": "https://github.com/zlq4863947/triangular-arbitrage",
+      "default_branch": "master",
+      "archived": true,
+      "topics": [
+        "topic:arbitrage stars:>100"
+      ]
+    },
+    {
+      "repository": "zvtvz/zvt",
+      "url": "https://github.com/zvtvz/zvt",
+      "default_branch": "master",
+      "archived": false,
+      "topics": [
+        "topic:trading-bot stars:>1000",
+        "topic:algorithmic-trading stars:>1000",
+        "topic:backtesting stars:>1000",
+        "topic:quantitative-finance stars:>1000",
+        "topic:trading-strategies stars:>100"
+      ]
+    },
+    {
+      "repository": "zzhahn/a_stock_level2_data",
+      "url": "https://github.com/zzhahn/a_stock_level2_data",
+      "default_branch": "main",
+      "archived": false,
+      "topics": [
+        "topic:orderbook stars:>100"
+      ]
+    }
+  ]
+}

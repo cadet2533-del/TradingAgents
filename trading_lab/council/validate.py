@@ -1,0 +1,83 @@
+"""Fail-closed structural validator for council records; not runtime attestation."""
+import argparse
+import hashlib
+import json
+from datetime import datetime
+from pathlib import Path
+
+ROLES = {r["id"] for r in json.loads(Path(__file__).with_name("roles.json").read_text(encoding="utf-8"))}
+
+def timestamp(value):
+    dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if dt.tzinfo is None:
+        raise ValueError("timezone required")
+    return dt
+
+def evaluate(record):
+    try:
+        proposal = record["proposal"]
+        if not isinstance(proposal, str) or not proposal.strip():
+            raise ValueError("missing proposal")
+        digest = hashlib.sha256(proposal.encode("utf-8")).hexdigest()
+        if record["proposal_sha256"] != digest:
+            raise ValueError("proposal hash mismatch")
+        if not isinstance(record["runtime_evidence"], str) or not record["runtime_evidence"].strip():
+            raise ValueError("missing runtime trace reference")
+        round_maps = []
+        for phase in ("initial", "final"):
+            rows = record[phase]
+            if not isinstance(rows, list) or len(rows) != len(ROLES):
+                raise ValueError(f"{phase}: need exactly 13 ballots")
+            by_role = {}
+            threads = set()
+            starts, ends = [], []
+            for row in rows:
+                role, thread = row["role"], row["thread_id"]
+                if role not in ROLES or role in by_role:
+                    raise ValueError(f"{phase}: unknown or duplicate role")
+                if not isinstance(thread, str) or not thread.strip() or thread in threads:
+                    raise ValueError(f"{phase}: missing or duplicate thread")
+                if row["proposal_sha256"] != digest or row["vote"] not in ("YES", "NO", "ABSTAIN"):
+                    raise ValueError(f"{phase}: invalid proposal or vote")
+                if not isinstance(row["rationale"], str) or not row["rationale"].strip():
+                    raise ValueError(f"{phase}: missing rationale")
+                for key in ("evidence", "objections"):
+                    if not isinstance(row[key], list) or not all(isinstance(x, str) and x.strip() for x in row[key]):
+                        raise ValueError(f"{phase}: invalid {key}")
+                if row["vote"] == "YES" and row["objections"]:
+                    raise ValueError(f"{phase}: YES with unresolved objections")
+                start, end = timestamp(row["started_at"]), timestamp(row["finished_at"])
+                if start >= end:
+                    raise ValueError(f"{phase}: invalid time interval")
+                starts.append(start)
+                ends.append(end)
+                threads.add(thread)
+                by_role[role] = row
+            if max(starts) >= min(ends):
+                raise ValueError(f"{phase}: no overlap of all 13 runtime intervals")
+            round_maps.append((by_role, max(ends), min(starts)))
+        initial, initial_end, _ = round_maps[0]
+        final, _, final_start = round_maps[1]
+        if final_start < initial_end:
+            raise ValueError("final round began before initial round completed")
+        if any(initial[r]["thread_id"] != final[r]["thread_id"] for r in ROLES):
+            raise ValueError("role/thread identity changed")
+        dissent = {r:final[r]["vote"] for r in sorted(ROLES) if final[r]["vote"] != "YES"}
+        return {"status": "OWNER_REVIEW" if dissent else "UNANIMOUS_RECORDED", "dissent": dissent,
+                "note": "Structural validation only; runtime evidence must be verified separately."}
+    except (KeyError, TypeError, ValueError, AttributeError) as error:
+        return {"status": "BLOCKED", "reason": str(error)}
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("record", type=Path)
+    args = parser.parse_args()
+    try:
+        result = evaluate(json.loads(args.record.read_text(encoding="utf-8")))
+    except (OSError, ValueError) as error:
+        result = {"status": "BLOCKED", "reason": str(error)}
+    print(json.dumps(result, ensure_ascii=False))
+    return 0 if result["status"] == "UNANIMOUS_RECORDED" else 2
+
+if __name__ == "__main__":
+    raise SystemExit(main())

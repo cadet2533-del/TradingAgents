@@ -1,0 +1,150 @@
+[
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20230103120000.gkg.csv.zip",
+    "http": 200,
+    "modified": "Tue, 03 Jan 2023 11:50:10 GMT",
+    "bytes": 3573519,
+    "sha256": "d411bb0d4e40df4643224b3890ac163cf29845f2b257232b907f4bcc5a856fcd",
+    "lines": 904,
+    "tags": [
+      "PAGE_ALTURL_AMP",
+      "PAGE_ALTURL_MOBILE",
+      "PAGE_AUTHORS",
+      "PAGE_LINKS",
+      "PAGE_PRECISEPUBTIMESTAMP",
+      "PAGE_TITLE"
+    ],
+    "example": [
+      "https://www.adgully.com/recode-studios-announces-inr-15-crore-sales-for-the-year-2022-126859.html",
+      "https://www.theunion.com/news/nevada-county-captures-goldancers-square-dance-club/article_f39126be-8896-11ed-bb80-9fb9fbb259a0.html"
+    ],
+    "publishers": []
+  },
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20250501120000.gkg.csv.zip",
+    "http": 200,
+    "modified": "Thu, 01 May 2025 11:49:07 GMT",
+    "bytes": 6583631,
+    "sha256": "aff38a30e3ee548bfe3286f82df4b0c6596d5e2f74bdbe8fe6be9ded9cd780ba",
+    "lines": 1528,
+    "tags": [
+      "PAGE_ALTURL_AMP",
+      "PAGE_ALTURL_MOBILE",
+      "PAGE_AUTHORS",
+      "PAGE_LINKS",
+      "PAGE_PRECISEPUBTIMESTAMP",
+      "PAGE_TITLE"
+    ],
+    "example": [
+      "https://digitalproduction.com/2025/04/29/plasticity-104-watch-modeling-pt4-import-into-cinema-4d/",
+      "https://www.dailymail.co.uk/health/article-14667733/Man-loses-weight-one-year-simple-switch.html"
+    ],
+    "publishers": []
+  },
+  {
+    "url": "https://data.gdeltproject.org/gdeltv2/20261105120000.gkg.csv.zip",
+    "http": 200,
+    "modified": "Thu, 05 Nov 2026 11:50:18 GMT",
+    "bytes": 5097548,
+    "sha256": "c022c8feff7dbfe44ac13e946c2d0cbbc1d7934d1c5c73a84e44eabfbccce586",
+    "lines": 1138,
+    "tags": [
+      "PAGE_ALTURL_AMP",
+      "PAGE_ALTURL_MOBILE",
+      "PAGE_AUTHORS",
+      "PAGE_LINKS",
+      "PAGE_PRECISEPUBTIMESTAMP",
+      "PAGE_TITLE"
+    ],
+    "example": [
+      "https://www.theguardian.com/world/2026/nov/05/tell-us-have-you-been-affected-by-the-bomb-threats-to-flights-in-europe",
+      "https://www.dailyexcelsior.com/india-announces-extension-of-usd-500-million-line-of-credit-for-guyana/"
+    ],
+    "publishers": []
+  },
+  {
+    "url": "https://gnusha.org/bitcoin-core-dev/2023-01-03.log",
+    "http": 200,
+    "modified": "Wed, 04 Jan 2023 08:00:05 GMT",
+    "bytes": 21328,
+    "sha256": "27ff3b86ae989186722b792c33d048fbe6df7262f45b93ff2a668a5f4474b4f4",
+    "edges": [
+      "--- Log opened Tue Jan 03 00:00:04 2023\n00:01 -!- as2333 [~as2333@host170.181-12-230.telecom.net.ar] has quit [Quit: as2333]\n00:26 -!- SpellChecker [~SpellChec@user/SpellChecker] has quit [Remote host",
+      "04:14d:5281:8ae2:8154:1e21:9600:cb7a] has quit [Ping timeout: 246 seconds]\n23:56 -!- as2333 [~as2333@host170.181-12-230.telecom.net.ar] has quit [Quit: as2333]\n--- Log closed Wed Jan 04 00:00:05 2023\n"
+    ],
+    "lines": 217
+  },
+  {
+    "url": "https://gnusha.org/bitcoin-core-dev/2025-05-01.log",
+    "http": 200,
+    "modified": "Fri, 02 May 2025 07:00:30 GMT",
+    "bytes": 60161,
+    "sha256": "822f34f63e829fbffa45927eab668fa4cd3a7c7f7035230375a46407d9480d74",
+    "edges": [
+      "--- Log opened Thu May 01 00:00:30 2025\n00:00 -!- pseudoramdom [~pseudoram@2601:640:8b00:2d59:8062:3489:c56d:f6e8] has joined #bitcoin-core-dev\n00:05 -!- pseudoramdom [~pseudoram@2601:640:8b00:2d59:80",
+      "- neutrino777 [~neutrino7@user/neutrino777] has joined #bitcoin-core-dev\n23:51 -!- neutrino1 [~neutrino7@user/neutrino777] has quit [Ping timeout: 252 seconds]\n--- Log closed Fri May 02 00:00:30 2025\n"
+    ],
+    "lines": 643
+  },
+  {
+    "url": "https://gnusha.org/bitcoin-core-dev/2026-11-05.log",
+    "http": 200,
+    "modified": "Fri, 06 Nov 2026 08:00:05 GMT",
+    "bytes": 35407,
+    "sha256": "72a7ab6e1b9d225db022bec5f4bbc1ccbbc45e6de18977bd4e2336ffaccfb073",
+    "edges": [
+      "--- Log opened Thu Nov 05 00:00:04 2026\n00:34 -!- afiore [~afiore@user/afiore] has quit [Remote host closed the connection]\n00:35 -!- afiore [~afiore@user/afiore] has joined #bitcoin-core-dev\n00:35 -!",
+      "joined #bitcoin-core-dev\n23:44 -!- Guest36 [~Guest36@102.88.115.240] has quit [Client Quit]\n23:46 -!- l0rinc [~l0rinc@user/l0rinc] has joined #bitcoin-core-dev\n--- Log closed Fri Nov 06 00:00:05 2026\n"
+    ],
+    "lines": 389
+  },
+  {
+    "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Bitcoin&after=2024-01-01&before=2024-01-02&limit=2",
+    "error": "HTTP Error 422: Unprocessable Entity"
+  },
+  {
+    "url": "https://status.kraken.com/history?page=1",
+    "http": 200,
+    "modified": null,
+    "bytes": 708106,
+    "sha256": "4dd7360cf4cc41221692022c8c7559331fa4e61479338444f36411f0d93f63de"
+  },
+  {
+    "url": "https://status.exchange.coinbase.com/api/v2/incidents.json",
+    "http": 200,
+    "modified": null,
+    "bytes": 127929,
+    "sha256": "371fbdb6d799a0b88df31b5ab3201d7fa2ce0ba5eb0720ea4023714f4dee72a1",
+    "keys": [
+      "page",
+      "incidents"
+    ]
+  },
+  {
+    "url": "https://www.sec.gov/newsroom/press-releases",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "http": 200,
+    "modified": null,
+    "bytes": 30998,
+    "sha256": "ec2c77bfcfc688c38dc3f5b5f058bc7ea1359468c2468a85f0c288aaf9acb5ad"
+  },
+  {
+    "url": "https://x.com/SECGov",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.erisian.com.au/bitcoin-core-dev/log-2025-05-01.html",
+    "http": 200,
+    "modified": "Thu, 10 Dec 2026 11:10:20 GMT",
+    "bytes": 179630,
+    "sha256": "2f7ddf45791c00dae35426743b943c1c14510871c6d438c082b7a30b9119d03e",
+    "edges": [
+      "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\n   \"http://www.w3.org/TR/html4/strict.dtd\">\n<!--\ngenerated by Pygments <https://pygments.org/>\nCopyright 2006-2024 by the Pygments team.\nLicensed unde",
+      "5-05-01T23:54:09  </span><span class=\"nt\">&lt;badkat&gt; </span>can anybody guide me to get into bitcoin network again? my last interaction to this blockchain was in 2013\n</pre></div>\n</body>\n</html>\n"
+    ],
+    "lines": 756
+  }
+]

@@ -3,7 +3,7 @@
 import numpy as np
 
 
-def simulate(markets, rows, origin, mult=1):
+def simulate(markets, rows, origin, mult=1, *, before_funding=False):
     equity = peak = day_open = 10_000.0
     dd = 0.0
     last_day = None
@@ -105,7 +105,7 @@ def simulate(markets, rows, origin, mult=1):
                     m.funding_ms, t * 60000, side="right" if t == entry else "left"
                 )
                 right = np.searchsorted(m.funding_ms, (t + 1) * 60000, side="left")
-                for j in range(left, right):
+                for j in range(left, left if before_funding else right):
                     cost = side * unit[i] * (m.cum_funding[j + 1] - m.cum_funding[j])
                     at_boundary = m.funding_ms[j] == t * 60000
                     if at_boundary or (not at_open and (not hit or cost > 0)):
@@ -130,6 +130,20 @@ def simulate(markets, rows, origin, mult=1):
             )
         )
     assert np.isclose(equity, 10_000 + gross - sum(charges.values()))
+    if before_funding:
+        return dict(
+            initial=10_000.0,
+            balance_before_funding=equity,
+            pnl_before_funding=equity - 10_000.0,
+            drawdown_before_funding_pct=dd * 100,
+            price_pnl=gross,
+            fees=charges["fees"],
+            spread=charges["spread"],
+            slippage=charges["slippage"],
+            funding=None,
+            baskets=len(ledger),
+            executions=ledger,
+        )
     return dict(
         initial=10_000.0,
         final=equity,

@@ -7,6 +7,16 @@ from pathlib import Path
 
 ROLES = {r["id"] for r in json.loads(Path(__file__).with_name("roles.json").read_text(encoding="utf-8"))}
 
+BATCHES = json.loads(Path(__file__).with_name("batches.json").read_text(encoding="utf-8"))
+assert [len(batch) for batch in BATCHES] == [4, 3, 3, 3]
+assert len({r for batch in BATCHES for r in batch}) == sum(map(len, BATCHES)) == len(ROLES)
+assert {r for batch in BATCHES for r in batch} == ROLES
+
+def ballot_digest(rows):
+    ordered = sorted(rows, key=lambda row: row["role"])
+    payload = json.dumps(ordered, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
 def timestamp(value):
     dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
     if dt.tzinfo is None:
@@ -23,7 +33,11 @@ def evaluate(record):
             raise ValueError("proposal hash mismatch")
         if not isinstance(record["runtime_evidence"], str) or not record["runtime_evidence"].strip():
             raise ValueError("missing runtime trace reference")
+        if record.get("protocol_version") != 2:
+            raise ValueError("batch protocol version 2 required")
         round_maps = []
+        initial_digest = None
+        all_threads = set()
         for phase in ("initial", "final"):
             rows = record[phase]
             if not isinstance(rows, list) or len(rows) != len(ROLES):
@@ -35,7 +49,7 @@ def evaluate(record):
                 role, thread = row["role"], row["thread_id"]
                 if role not in ROLES or role in by_role:
                     raise ValueError(f"{phase}: unknown or duplicate role")
-                if not isinstance(thread, str) or not thread.strip() or thread in threads:
+                if not isinstance(thread, str) or not thread.strip() or thread in all_threads:
                     raise ValueError(f"{phase}: missing or duplicate thread")
                 if row["proposal_sha256"] != digest or row["vote"] not in ("YES", "NO", "ABSTAIN"):
                     raise ValueError(f"{phase}: invalid proposal or vote")
@@ -49,19 +63,34 @@ def evaluate(record):
                 start, end = timestamp(row["started_at"]), timestamp(row["finished_at"])
                 if start >= end:
                     raise ValueError(f"{phase}: invalid time interval")
+                expected_batch = next(i for i, batch in enumerate(BATCHES, 1) if role in batch)
+                if type(row.get("batch")) is not int or row["batch"] != expected_batch:
+                    raise ValueError(f"{phase}: wrong batch for {role}")
+                if phase == "final" and row.get("initial_round_sha256") != initial_digest:
+                    raise ValueError("final ballot refers to different initial packet")
+                if phase == "initial" and "initial_round_sha256" in row:
+                    raise ValueError("initial ballot must not reference initial packet")
                 starts.append(start)
                 ends.append(end)
                 threads.add(thread)
+                all_threads.add(thread)
                 by_role[role] = row
-            if max(starts) >= min(ends):
-                raise ValueError(f"{phase}: no overlap of all 13 runtime intervals")
+            previous_end = None
+            for i, batch in enumerate(BATCHES, 1):
+                begin = [timestamp(by_role[r]["started_at"]) for r in batch]
+                finish = [timestamp(by_role[r]["finished_at"]) for r in batch]
+                if max(begin) >= min(finish):
+                    raise ValueError(f"{phase}: batch {i} has no common activity interval")
+                if previous_end is not None and min(begin) < previous_end:
+                    raise ValueError(f"{phase}: batch {i} began before preceding batch finished")
+                previous_end = max(finish)
+            if phase == "initial":
+                initial_digest = ballot_digest(rows)
             round_maps.append((by_role, max(ends), min(starts)))
         initial, initial_end, _ = round_maps[0]
         final, _, final_start = round_maps[1]
         if final_start < initial_end:
             raise ValueError("final round began before initial round completed")
-        if any(initial[r]["thread_id"] != final[r]["thread_id"] for r in ROLES):
-            raise ValueError("role/thread identity changed")
         dissent = {r:final[r]["vote"] for r in sorted(ROLES) if final[r]["vote"] != "YES"}
         return {"status": "OWNER_REVIEW" if dissent else "UNANIMOUS_RECORDED", "dissent": dissent,
                 "note": "Structural validation only; runtime evidence must be verified separately."}

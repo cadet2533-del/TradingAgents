@@ -1,0 +1,80 @@
+{
+  "ci": "48532468859",
+  "code": "6a8d15afe7112fb9367d7bca657c3e5c1a46bc1e",
+  "source_sha256": "ca6e2055a07988cd818274ad61a80a42916170b33df90bd1482b4b15a3f02d9c",
+  "scope": "Each certified event separately, with 10000 USDT fresh capital. Funding unverified. Full-window net and drawdown unavailable.",
+  "events": [
+    {
+      "utc": "2026-12-03T05:00:00+00:00",
+      "flow": "sellers",
+      "base": {
+        "initial": 10000.0,
+        "balance_before_funding": 10047.391326505996,
+        "pnl_before_funding": 47.3913265059964,
+        "drawdown_before_funding_pct": 0.12379521390222248,
+        "price_pnl": 52.14959900435012,
+        "fees": 2.973917378057974,
+        "spread": 0.594785040099565,
+        "slippage": 1.18957008019913,
+        "funding": null,
+        "baskets": 1,
+        "executions": [
+          {
+            "utc": "2026-12-03T05:00:00+00:00",
+            "side": -1,
+            "pnl": 47.3913265059964,
+            "equity": 10047.391326505996,
+            "legs": [
+              {
+                "asset": "BTC",
+                "minute": 30,
+                "reason": "time",
+                "exit": 57559.3
+              },
+              {
+                "asset": "ETH",
+                "minute": 30,
+                "reason": "time",
+                "exit": 1616.55
+              }
+            ]
+          }
+        ]
+      },
+      "stress": {
+        "initial": 10000.0,
+        "balance_before_funding": 10032.458498245258,
+        "pnl_before_funding": 32.45849824525794,
+        "drawdown_before_funding_pct": 0.1508051551815548,
+        "price_pnl": 41.99128699130104,
+        "fees": 5.957983518236504,
+        "spread": 1.1916017426017398,
+        "slippage": 2.3832034852034796,
+        "funding": null,
+        "baskets": 1,
+        "executions": [
+          {
+            "utc": "2026-12-03T05:00:00+00:00",
+            "side": -1,
+            "pnl": 32.45849824525794,
+            "equity": 10032.458498245258,
+            "legs": [
+              {
+                "asset": "BTC",
+                "minute": 30,
+                "reason": "time",
+                "exit": 57800.0
+              },
+              {
+                "asset": "ETH",
+                "minute": 30,
+                "reason": "time",
+                "exit": 1621.97
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

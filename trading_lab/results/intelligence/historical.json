@@ -1,0 +1,4 @@
+{
+  "error": "invalid literal for int() with base 10: '1.74E+12'",
+  "url": "https://raw.githubusercontent.com/hiralsarkar/Trader-Sentiment-Analysis/e4bad51cdda2867d41f04a67201ac7d720713b58/data/historical_data.csv.gz"
+}

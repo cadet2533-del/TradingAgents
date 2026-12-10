@@ -1,0 +1,542 @@
+{
+  "bundle_sha256": "ee1b746d87ca329866eed657e6549b10e0b922295a9ee8700ee70b35b3d974c2",
+  "captured_utc": "2026-12-10T20:03:23.741252+00:00",
+  "historical_report_sha256": "e86e4d5692aca03e1b8f5a46744f623b7e7b152167096c23ea9832843c6ceab9",
+  "requests": {
+    "dy_fills": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:19.830293+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:19 GMT",
+      "sha256": "48ea32d894e486996d9646467192496ec5f4fef0adb72942a70e2216b01c177f",
+      "started_utc": "2026-12-10T20:03:19.378239+00:00",
+      "status": 403,
+      "url": "https://indexer.dydx.trade/v4/fills?address=dydx1m9hg73dtn5ku8ulmj8rjmdqh0hk7uuhawc69cn&subaccountNumber=0&limit=3"
+    },
+    "dy_funding_BTC-USD": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:16.098474+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:16 GMT",
+      "sha256": "096d097813d34e6b4931bea96642db60499808f3ed37fc44a5acbd44cf9db5a5",
+      "started_utc": "2026-12-10T20:03:14.877375+00:00",
+      "status": 200,
+      "url": "https://indexer.dydx.trade/v4/historicalFunding/BTC-USD?limit=3&effectiveBeforeOrAt=2025-01-15T12%3A00%3A00.000Z"
+    },
+    "dy_funding_ETH-USD": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:18.176352+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:18 GMT",
+      "sha256": "607ac54f6c53fddc11cc6e16bd03b7ccaa40e1c2532b1f91c6f29543cc072b92",
+      "started_utc": "2026-12-10T20:03:17.268078+00:00",
+      "status": 200,
+      "url": "https://indexer.dydx.trade/v4/historicalFunding/ETH-USD?limit=3&effectiveBeforeOrAt=2025-01-15T12%3A00%3A00.000Z"
+    },
+    "dy_historical-pnl": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:22.330529+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:22 GMT",
+      "sha256": "48ea32d894e486996d9646467192496ec5f4fef0adb72942a70e2216b01c177f",
+      "started_utc": "2026-12-10T20:03:21.823895+00:00",
+      "status": 403,
+      "url": "https://indexer.dydx.trade/v4/historical-pnl?address=dydx1m9hg73dtn5ku8ulmj8rjmdqh0hk7uuhawc69cn&subaccountNumber=0&limit=3"
+    },
+    "dy_perpetualPositions": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:21.473755+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:21 GMT",
+      "sha256": "48ea32d894e486996d9646467192496ec5f4fef0adb72942a70e2216b01c177f",
+      "started_utc": "2026-12-10T20:03:21.002335+00:00",
+      "status": 403,
+      "url": "https://indexer.dydx.trade/v4/perpetualPositions?address=dydx1m9hg73dtn5ku8ulmj8rjmdqh0hk7uuhawc69cn&subaccountNumber=0&limit=3"
+    },
+    "dy_price_BTC-USD": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:16.917866+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:16 GMT",
+      "sha256": "f8ed2815aa008ac98a5dc50b10d0faeb98a2a1cd65b0344ce257199da77aa050",
+      "started_utc": "2026-12-10T20:03:16.448719+00:00",
+      "status": 200,
+      "url": "https://indexer.dydx.trade/v4/candles/perpetualMarkets/BTC-USD?resolution=1MIN&limit=3&fromISO=2025-01-15T11%3A58%3A00.000Z&toISO=2025-01-15T12%3A00%3A00.000Z"
+    },
+    "dy_price_ETH-USD": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:19.028069+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:19 GMT",
+      "sha256": "c728b18f939259fd494a3ff89f237ae4c546948f3461c5d3bd6f64b05db99f87",
+      "started_utc": "2026-12-10T20:03:18.526579+00:00",
+      "status": 200,
+      "url": "https://indexer.dydx.trade/v4/candles/perpetualMarkets/ETH-USD?resolution=1MIN&limit=3&fromISO=2025-01-15T11%3A58%3A00.000Z&toISO=2025-01-15T12%3A00%3A00.000Z"
+    },
+    "dy_transfers": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:20.652166+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:20 GMT",
+      "sha256": "48ea32d894e486996d9646467192496ec5f4fef0adb72942a70e2216b01c177f",
+      "started_utc": "2026-12-10T20:03:20.180484+00:00",
+      "status": 403,
+      "url": "https://indexer.dydx.trade/v4/transfers?address=dydx1m9hg73dtn5ku8ulmj8rjmdqh0hk7uuhawc69cn&subaccountNumber=0&limit=3"
+    },
+    "hl_0_fills": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:02:58.198086+00:00",
+      "request": {
+        "aggregateByTime": false,
+        "endTime": 1796932975036,
+        "startTime": 1796932675036,
+        "type": "userFillsByTime",
+        "user": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:02:58 GMT",
+      "sha256": "726b5a18ee3d2469be5666de36566ac4c1da78fd72b22bd8509aff27062e317e",
+      "started_utc": "2026-12-10T20:02:58.003614+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_0_funding": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:02:59.898747+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userFunding",
+        "user": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:02:59 GMT",
+      "sha256": "6bf725222255dd44baf56ba149967216f51893464a8df2884cd375304087b908",
+      "started_utc": "2026-12-10T20:02:59.724511+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_0_ledger": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:00.432334+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userNonFundingLedgerUpdates",
+        "user": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:00 GMT",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "started_utc": "2026-12-10T20:03:00.248958+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_0_portfolio": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:02:58.804554+00:00",
+      "request": {
+        "type": "portfolio",
+        "user": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:02:58 GMT",
+      "sha256": "be84e32d5c4bb8d265454079c30b760a91778a53160c1a2f9ad8327a15c03115",
+      "started_utc": "2026-12-10T20:02:58.548321+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_0_state": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:02:59.374327+00:00",
+      "request": {
+        "type": "clearinghouseState",
+        "user": "0x4d688c1bb485b3dabd765e3dd1110a0a489ca213"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:02:59 GMT",
+      "sha256": "b0145b3bb7fa500e1635b6fe8dd7234099c70cadbe3c9b580afca4be47427424",
+      "started_utc": "2026-12-10T20:02:59.154823+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_1_fills": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:01.015495+00:00",
+      "request": {
+        "aggregateByTime": false,
+        "endTime": 1796932975036,
+        "startTime": 1796932675036,
+        "type": "userFillsByTime",
+        "user": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:00 GMT",
+      "sha256": "fd24b81a2808b09ff92662064ea7c1dc0b0640ec5eb03dceaeb37fd5a70aa0e6",
+      "started_utc": "2026-12-10T20:03:00.782489+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_1_funding": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:02.648660+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userFunding",
+        "user": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:02 GMT",
+      "sha256": "dc9648b32ce6986b5a601a77dd7b244ddc7e71921255ed04698c38731e62ed24",
+      "started_utc": "2026-12-10T20:03:02.470382+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_1_ledger": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:03.177255+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userNonFundingLedgerUpdates",
+        "user": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:03 GMT",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "started_utc": "2026-12-10T20:03:02.998896+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_1_portfolio": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:01.573561+00:00",
+      "request": {
+        "type": "portfolio",
+        "user": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:01 GMT",
+      "sha256": "306cc796f9d9c9ead93b3182681dbbd4ced6df8cd242b15ea2d846c7f313f29c",
+      "started_utc": "2026-12-10T20:03:01.365652+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_1_state": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:02.120164+00:00",
+      "request": {
+        "type": "clearinghouseState",
+        "user": "0x2dde8c9b7fd681b0af29975e6e2e7ca2c934958c"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:02 GMT",
+      "sha256": "d3742ecaf6c38b0afd3ac1df839b417978ae0a1e9f602edbe494f97cafbbc6d1",
+      "started_utc": "2026-12-10T20:03:01.923808+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_2_fills": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:03.838014+00:00",
+      "request": {
+        "aggregateByTime": false,
+        "endTime": 1796932975036,
+        "startTime": 1796932675036,
+        "type": "userFillsByTime",
+        "user": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:03 GMT",
+      "sha256": "04247922a92ea7c57726b3515e90bb172376b26ea87ba8b12f910237f90331c9",
+      "started_utc": "2026-12-10T20:03:03.527459+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_2_funding": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:05.670516+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userFunding",
+        "user": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:05 GMT",
+      "sha256": "290d1c619723ff60db052998d4e444d94815e22a67eae4c4a0eac0fe59d385d3",
+      "started_utc": "2026-12-10T20:03:05.328841+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_2_ledger": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:06.197636+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userNonFundingLedgerUpdates",
+        "user": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:06 GMT",
+      "sha256": "f9cdab6745a6d338a76c081f2dc065cfbe19b283b339d765563477e2c1271be8",
+      "started_utc": "2026-12-10T20:03:06.020840+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_2_portfolio": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:04.426157+00:00",
+      "request": {
+        "type": "portfolio",
+        "user": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:04 GMT",
+      "sha256": "373901eed5da518b75e79db9db3e171ee51bec748f3594db29b2550d7079b031",
+      "started_utc": "2026-12-10T20:03:04.188266+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_2_state": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:04.978627+00:00",
+      "request": {
+        "type": "clearinghouseState",
+        "user": "0xa382fa9f4bb1dd4e3120cf0507a67384ad1ef1f7"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:04 GMT",
+      "sha256": "f9ceb2aa97f9b217fa2e38f5635a790a6bf6a5d682bd2acaead59700a9bb30fd",
+      "started_utc": "2026-12-10T20:03:04.776441+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_3_fills": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:06.722861+00:00",
+      "request": {
+        "aggregateByTime": false,
+        "endTime": 1796932975036,
+        "startTime": 1796932675036,
+        "type": "userFillsByTime",
+        "user": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:06 GMT",
+      "sha256": "9c82a5bf41666fb4f38f5fb626b5ff7d63a09eeaf431c4dab6c423a487101edb",
+      "started_utc": "2026-12-10T20:03:06.547904+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_3_funding": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:08.352035+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userFunding",
+        "user": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:08 GMT",
+      "sha256": "25f4efc0bbb8c8f3ccaabc174a8249d611b1ff8f74942e2b866f069a1083b097",
+      "started_utc": "2026-12-10T20:03:08.164518+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_3_ledger": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:08.882291+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userNonFundingLedgerUpdates",
+        "user": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:08 GMT",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "started_utc": "2026-12-10T20:03:08.702247+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_3_portfolio": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:07.273415+00:00",
+      "request": {
+        "type": "portfolio",
+        "user": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:07 GMT",
+      "sha256": "e62fcc006c140d6f35e27d7dc16af0d682ee31fff0837864c36cbf53f87bc8c5",
+      "started_utc": "2026-12-10T20:03:07.073053+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_3_state": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:07.814303+00:00",
+      "request": {
+        "type": "clearinghouseState",
+        "user": "0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:07 GMT",
+      "sha256": "f55cec46b0d5bca27480cbe2ebd5dfea249649132b76f173be9547d45256df7f",
+      "started_utc": "2026-12-10T20:03:07.623696+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_4_fills": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:09.567194+00:00",
+      "request": {
+        "aggregateByTime": false,
+        "endTime": 1796932975036,
+        "startTime": 1796932675036,
+        "type": "userFillsByTime",
+        "user": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:09 GMT",
+      "sha256": "1c5ab9e2f4862ed9c60dd5725922e4f5b635887c794558fae37c9eb65fd0280d",
+      "started_utc": "2026-12-10T20:03:09.232499+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_4_funding": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:11.326759+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userFunding",
+        "user": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:11 GMT",
+      "sha256": "a1c1e198c8fdf15e122d6cf23717bdd2a6d1fbd2bdba830468c5e505ba90db06",
+      "started_utc": "2026-12-10T20:03:11.135924+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_4_ledger": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:11.855791+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userNonFundingLedgerUpdates",
+        "user": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:11 GMT",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "started_utc": "2026-12-10T20:03:11.677075+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_4_portfolio": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:10.240978+00:00",
+      "request": {
+        "type": "portfolio",
+        "user": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:10 GMT",
+      "sha256": "a32dcdcbed6efffadaebfe5d34a9597fb5c0f3b839d47c52b752886a6230084f",
+      "started_utc": "2026-12-10T20:03:09.917703+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_4_state": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:10.785714+00:00",
+      "request": {
+        "type": "clearinghouseState",
+        "user": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:10 GMT",
+      "sha256": "54ab0e7d581c0f4d04600806f454071068d3f0f27a6662c6f16fdd13d2368345",
+      "started_utc": "2026-12-10T20:03:10.591231+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_5_fills": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:12.387055+00:00",
+      "request": {
+        "aggregateByTime": false,
+        "endTime": 1796932975036,
+        "startTime": 1796932675036,
+        "type": "userFillsByTime",
+        "user": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:12 GMT",
+      "sha256": "30ce3e14d7dae1652bfa4c6923218c8dd6802163dd932638cb4a3a9723ef5955",
+      "started_utc": "2026-12-10T20:03:12.205977+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_5_funding": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:14.005766+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userFunding",
+        "user": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:13 GMT",
+      "sha256": "4fd460b41fadcf0883b76807d6fedf5b7413d339938b233ccbe3a713850d6362",
+      "started_utc": "2026-12-10T20:03:13.823451+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_5_ledger": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:14.527143+00:00",
+      "request": {
+        "endTime": 1796932975036,
+        "startTime": 1796846575036,
+        "type": "userNonFundingLedgerUpdates",
+        "user": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:14 GMT",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "started_utc": "2026-12-10T20:03:14.355995+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_5_portfolio": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:12.931908+00:00",
+      "request": {
+        "type": "portfolio",
+        "user": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:12 GMT",
+      "sha256": "8bbe9f9968b0b1cc94602c7dc27a48aba6b6c25199e6639bae1d79119ae2f2db",
+      "started_utc": "2026-12-10T20:03:12.737270+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_5_state": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:03:13.473237+00:00",
+      "request": {
+        "type": "clearinghouseState",
+        "user": "0x306994efeaff1915e132a3ee28ffa5fc15ba2a89"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:03:13 GMT",
+      "sha256": "e56bc28ff0eff663706a8fd0ce761eea12352ac18750e2d8d85310ddc903ad28",
+      "started_utc": "2026-12-10T20:03:13.282188+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "hl_market": {
+      "method": "POST",
+      "received_utc": "2026-12-10T20:02:57.653235+00:00",
+      "request": {
+        "coin": "BTC",
+        "type": "recentTrades"
+      },
+      "server_date": "Thu, 10 Dec 2026 20:02:57 GMT",
+      "sha256": "88d1320b2aa54641f21f8f737642b1c787f9773450eb156ab516ed1040d345e3",
+      "started_utc": "2026-12-10T20:02:57.412083+00:00",
+      "status": 200,
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    "pm_market": {
+      "method": "GET",
+      "received_utc": "2026-12-10T20:03:22.748758+00:00",
+      "request": null,
+      "server_date": "Thu, 10 Dec 2026 20:03:22 GMT",
+      "sha256": "b189f371d49ae8ce63b3cca021837d76ee66fdb8b075e154c3a144ec845b58cd",
+      "started_utc": "2026-12-10T20:03:22.680750+00:00",
+      "status": 410,
+      "url": "https://data-api.polymarket.com/trades?market=0x1fad72fae204143ff1c3035e99e7c0f65ea8d5cd9bd1070987bd1a3316f772be&limit=8&takerOnly=false"
+    }
+  }
+}

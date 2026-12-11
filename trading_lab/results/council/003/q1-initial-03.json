@@ -1,0 +1,127 @@
+{
+  "question": "q1",
+  "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+  "ballots": [
+    {
+      "role": "news",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "vote": "YES",
+      "rationale": "Одна офлайн-проверка на синтетических данных за 0 ₽ со стопом при отсутствии кандидата или доказательств может проверить восстановление журнала, счётчиков и дедлайна после потери исполнителя, удаление копий и доступность частичного отчёта. Допуск №002 остаётся BLOCKED. GitHub подтверждает бесплатные стандартные вычисления в публичном репозитории и новую VM на job. Успешный прогон 11.12.2026 подтверждает офлайн-тесты, сохранность журнала при утрате VM остаётся неподтверждённой. Ограничения. HTTP 200 от 10.12.2026 подтверждает доступность лишь на тот момент. MIT покрывает SDK. Для допуска ещё нужны действующие первичные условия автоматизированного чтения, хранения у выбранного исполнителя и публикации агрегатов и хешей, а также актуальные лимиты и документированная семантика ответов. Полезно зафиксировать редакцию и время проверки каждого документа. Одноразовая схема в памяти снижает риск хранения тел, сохраняя вопросы прав доступа, атомарного погашения запуска, частичного отчёта и утечек через swap, дампы, логи и артефакты. Прекращение экономит время, оставляя пригодность источника открытым вопросом. Ограниченная проверка сохраняет возможность уточнить её предпосылки в рамках действующей редакции.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q1-proposal.txt",
+        "7fd0e80:trading_lab/results/council/002-owner-execution-approval.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "7fd0e80:trading_lab/results/intelligence/manifest.json",
+        "https://api.github.com/repos/cadet2533-del/TradingAgents/actions/runs/48835773653",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/data/reusables/billing/compute-allowance-model.md",
+        "https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51"
+      ],
+      "objections": [],
+      "batch": 3,
+      "agent_name": "/root/m003_q1_i_news"
+    },
+    {
+      "role": "architect",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "vote": "YES",
+      "rationale": "Одобряю одну офлайн-проверку по 8b274d4 в пределах 90 минут работы, 15 минут вычислений и 0 ₽. Она проверяет достижимость допуска с ограниченным расходом ресурсов и сохраняет действующее разрешение собственника. Прекращение пилота сразу экономит эти ресурсы, но оставляет вопрос о пригодности данных открытым. Одноразовая схема с обработкой в памяти проще в части восстановления, однако при потере VM теряет незаписанный прогресс. Для неё потребуются отдельное одобрение, внешнее атомарное погашение запуска, независимый частичный отчёт, документированное право чтения и доказательства отсутствия утечек через swap, core dump, логи и артефакты.\n\nОграничения доказательств. Воспроизведены 46 существующих тестов с запретом сокетов. Реальный SIGKILL при синтетических часах подтвердил восстановление на прежнем диске с исходными S, дедлайном и списанием. Удаление каталога моделирует потерю VM. Журнал записывает резерв до отправки и отклоняет смену идентификатора загрузки даже при наличии файла. GitHub подтверждает бесплатные стандартные вычисления в публичном репозитории и новую VM на каждую задачу. Доступность подходящего исполнителя с устойчивым журналом, независимым TTL и частичным отчётом после потери VM пока не подтверждена. Тест TTL удаляет файл при чтении. Лицензия MIT относится к SDK. Актуальные условия чтения и хранения требуют отдельного подтверждения, статус №002 остаётся BLOCKED.\n\nДля исполнения проверки стоит зафиксировать последний разрешённый частичный снимок вне отказавшего исполнителя и проверить восстановление с доверенным временем и тем же дедлайном. Независимость очистки можно проверять коротким TTL при выключенном процессе с учётом временных файлов и копий, отдельно сверив предельный срок штатной конфигурации по документам. Если кандидат или любое обязательное доказательство отсутствует, предусмотренный результат проверки — BLOCKED и передача пакета собственнику.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q1-proposal.txt",
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md",
+        "7fd0e80:trading_lab/results/council/002-owner-execution-approval.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "7fd0e80:trading_lab/intelligence/pilot002/journal.py:92",
+        "7fd0e80:trading_lab/intelligence/pilot002/runner.py:99",
+        "7fd0e80:trading_lab/intelligence/pilot002/runner.py:347",
+        "7fd0e80:trading_lab/intelligence/pilot002/test_actions.py:15",
+        "7fd0e80:trading_lab/intelligence/pilot002/test_pilot.py:137",
+        "https://github.com/cadet2533-del/TradingAgents/actions/runs/48835773653",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L27",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127",
+        "https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51"
+      ],
+      "objections": [],
+      "batch": 3,
+      "agent_name": "/root/m003_q1_i_arch"
+    },
+    {
+      "role": "critic",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "vote": "YES",
+      "rationale": "Одна ограниченная синтетическая проверка может обнаружить пригодного исполнителя или подтвердить препятствие для собственника. Обе развязки сохраняют BLOCKED до допуска и сохраняют разрешение на единственный сетевой запуск. Прекращение пилота экономит до 90 минут работы и 15 минут вычислений, но исключает возможность получить эту информацию. Одноразовая схема в памяти требует отдельного решения и внешнего атомарного погашения запуска. Сбой сразу после погашения способен оставить только стартовый отчёт, а хеши без тел позволяют проверить целостность, но не пересчитать показатели. Такое усложнение пока не оправдано.\n\nОграничения исследования. Бесплатность стандартных вычислений GitHub в публичном репозитории подтверждена отдельно от тарификации хранилища. Офлайн-тест Actions доказывает восстановление на прежнем диске. Проверка с сохранённым журналом и другим boot ID завершилась блокировкой часов, поэтому одного внешнего диска недостаточно. Лицензия MIT относится к SDK. Право чтения, хранения и публикации, а также пригодный бесплатный исполнитель остаются неподтверждёнными.\n\nНеблокирующее замечание. Сначала проверить документы и наличие кандидата с проверяемым восстановлением времени. При квалификации проверить при сбое также временные файлы и резервные копии, включая оставшиеся после прерывания атомарной записи.",
+      "evidence": [
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md#L50-L57",
+        "7fd0e80:trading_lab/results/council/002-owner-execution-approval.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/jobs.json",
+        "7fd0e80:trading_lab/intelligence/pilot002/journal.py#L25-L40",
+        "7fd0e80:trading_lab/intelligence/pilot002/journal.py#L92-L100",
+        "7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L50-L67",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L33",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127-L147",
+        "https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51",
+        "7fd0e80:trading_lab/PROJECT_GATES.md"
+      ],
+      "objections": [],
+      "batch": 3,
+      "agent_name": "/root/m003_q1_i_critic"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "initial",
+    "batch": 3,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "news",
+        "agent_name": "/root/m003_q1_i_news",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "architect",
+        "agent_name": "/root/m003_q1_i_arch",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "critic",
+        "agent_name": "/root/m003_q1_i_critic",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q1_i_arch": "running",
+          "/root/m003_q1_i_news": "running",
+          "/root/m003_q1_i_critic": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_i_arch",
+        "payload": "{\n  \"role\": \"architect\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю одну офлайн-проверку по 8b274d4 в пределах 90 минут работы, 15 минут вычислений и 0 ₽. Она проверяет достижимость допуска с ограниченным расходом ресурсов и сохраняет действующее разрешение собственника. Прекращение пилота сразу экономит эти ресурсы, но оставляет вопрос о пригодности данных открытым. Одноразовая схема с обработкой в памяти проще в части восстановления, однако при потере VM теряет незаписанный прогресс. Для неё потребуются отдельное одобрение, внешнее атомарное погашение запуска, независимый частичный отчёт, документированное право чтения и доказательства отсутствия утечек через swap, core dump, логи и артефакты.\\n\\nОграничения доказательств. Воспроизведены 46 существующих тестов с запретом сокетов. Реальный SIGKILL при синтетических часах подтвердил восстановление на прежнем диске с исходными S, дедлайном и списанием. Удаление каталога моделирует потерю VM. Журнал записывает резерв до отправки и отклоняет смену идентификатора загрузки даже при наличии файла. GitHub подтверждает бесплатные стандартные вычисления в публичном репозитории и новую VM на каждую задачу. Доступность подходящего исполнителя с устойчивым журналом, независимым TTL и частичным отчётом после потери VM пока не подтверждена. Тест TTL удаляет файл при чтении. Лицензия MIT относится к SDK. Актуальные условия чтения и хранения требуют отдельного подтверждения, статус №002 остаётся BLOCKED.\\n\\nДля исполнения проверки стоит зафиксировать последний разрешённый частичный снимок вне отказавшего исполнителя и проверить восстановление с доверенным временем и тем же дедлайном. Независимость очистки можно проверять коротким TTL при выключенном процессе с учётом временных файлов и копий, отдельно сверив предельный срок штатной конфигурации по документам. Если кандидат или любое обязательное доказательство отсутствует, предусмотренный результат проверки — BLOCKED и передача пакета собственнику.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q1-proposal.txt\",\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md\",\n    \"7fd0e80:trading_lab/results/council/002-owner-execution-approval.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/journal.py:92\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/runner.py:99\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/runner.py:347\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/test_actions.py:15\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/test_pilot.py:137\",\n    \"https://github.com/cadet2533-del/TradingAgents/actions/runs/48835773653\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L27\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127\",\n    \"https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_i_news",
+        "payload": "{\n  \"role\": \"news\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одна офлайн-проверка на синтетических данных за 0 ₽ со стопом при отсутствии кандидата или доказательств может проверить восстановление журнала, счётчиков и дедлайна после потери исполнителя, удаление копий и доступность частичного отчёта. Допуск №002 остаётся BLOCKED. GitHub подтверждает бесплатные стандартные вычисления в публичном репозитории и новую VM на job. Успешный прогон 11.12.2026 подтверждает офлайн-тесты, сохранность журнала при утрате VM остаётся неподтверждённой. Ограничения. HTTP 200 от 10.12.2026 подтверждает доступность лишь на тот момент. MIT покрывает SDK. Для допуска ещё нужны действующие первичные условия автоматизированного чтения, хранения у выбранного исполнителя и публикации агрегатов и хешей, а также актуальные лимиты и документированная семантика ответов. Полезно зафиксировать редакцию и время проверки каждого документа. Одноразовая схема в памяти снижает риск хранения тел, сохраняя вопросы прав доступа, атомарного погашения запуска, частичного отчёта и утечек через swap, дампы, логи и артефакты. Прекращение экономит время, оставляя пригодность источника открытым вопросом. Ограниченная проверка сохраняет возможность уточнить её предпосылки в рамках действующей редакции.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q1-proposal.txt\",\n    \"7fd0e80:trading_lab/results/council/002-owner-execution-approval.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"7fd0e80:trading_lab/results/intelligence/manifest.json\",\n    \"https://api.github.com/repos/cadet2533-del/TradingAgents/actions/runs/48835773653\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/data/reusables/billing/compute-allowance-model.md\",\n    \"https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_i_critic",
+        "payload": "{\n  \"role\": \"critic\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одна ограниченная синтетическая проверка может обнаружить пригодного исполнителя или подтвердить препятствие для собственника. Обе развязки сохраняют BLOCKED до допуска и сохраняют разрешение на единственный сетевой запуск. Прекращение пилота экономит до 90 минут работы и 15 минут вычислений, но исключает возможность получить эту информацию. Одноразовая схема в памяти требует отдельного решения и внешнего атомарного погашения запуска. Сбой сразу после погашения способен оставить только стартовый отчёт, а хеши без тел позволяют проверить целостность, но не пересчитать показатели. Такое усложнение пока не оправдано.\\n\\nОграничения исследования. Бесплатность стандартных вычислений GitHub в публичном репозитории подтверждена отдельно от тарификации хранилища. Офлайн-тест Actions доказывает восстановление на прежнем диске. Проверка с сохранённым журналом и другим boot ID завершилась блокировкой часов, поэтому одного внешнего диска недостаточно. Лицензия MIT относится к SDK. Право чтения, хранения и публикации, а также пригодный бесплатный исполнитель остаются неподтверждёнными.\\n\\nНеблокирующее замечание. Сначала проверить документы и наличие кандидата с проверяемым восстановлением времени. При квалификации проверить при сбое также временные файлы и резервные копии, включая оставшиеся после прерывания атомарной записи.\",\n  \"evidence\": [\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md#L50-L57\",\n    \"7fd0e80:trading_lab/results/council/002-owner-execution-approval.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/jobs.json\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/journal.py#L25-L40\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/journal.py#L92-L100\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L50-L67\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L33\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127-L147\",\n    \"https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51\",\n    \"7fd0e80:trading_lab/PROJECT_GATES.md\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q1_i_arch": "completed",
+          "/root/m003_q1_i_news": "completed",
+          "/root/m003_q1_i_critic": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

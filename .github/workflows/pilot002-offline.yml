@@ -1,0 +1,23 @@
+name: Pilot 002 offline qualification
+on:
+  push:
+    branches: [ai-trading-lab]
+    paths:
+      - .github/workflows/pilot002-offline.yml
+      - scripts/pilot002-offline.py
+      - trading_lab/intelligence/pilot002/**
+permissions:
+  contents: read
+jobs:
+  qualify-offline:
+    if: github.repository == 'cadet2533-del/TradingAgents' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      REPOSITORY_VISIBILITY: ${{ github.event.repository.visibility }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Run bounded offline qualification
+        run: prlimit --as=268435456 -- python scripts/pilot002-offline.py

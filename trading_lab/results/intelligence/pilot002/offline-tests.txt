@@ -1,0 +1,59 @@
+utc_start=2026-12-11T17:18:48.173441+00:00
+address_space_limit_bytes=268435456
+command=python -m unittest -v trading_lab.intelligence.pilot002.test_pilot trading_lab.council.test_validate
+test_403_during_docs_prevents_feed (trading_lab.intelligence.pilot002.test_pilot.Harness.test_403_during_docs_prevents_feed) ... ok
+test_attempt_ceilings_with_full_inventory (trading_lab.intelligence.pilot002.test_pilot.Harness.test_attempt_ceilings_with_full_inventory) ... ok
+test_body_limit (trading_lab.intelligence.pilot002.test_pilot.Harness.test_body_limit) ... ok
+test_book_snapshot_cells_and_no_extra_pages (trading_lab.intelligence.pilot002.test_pilot.Harness.test_book_snapshot_cells_and_no_extra_pages) ... ok
+test_checkpoint_remains_usable_at_calendar_deadline (trading_lab.intelligence.pilot002.test_pilot.Harness.test_checkpoint_remains_usable_at_calendar_deadline) ... ok
+test_clock_and_lock (trading_lab.intelligence.pilot002.test_pilot.Harness.test_clock_and_lock) ... ok
+test_corrupt_or_missing_checkpoint_cannot_restart (trading_lab.intelligence.pilot002.test_pilot.Harness.test_corrupt_or_missing_checkpoint_cannot_restart) ... ok
+test_denied_preflight_has_zero_requests (trading_lab.intelligence.pilot002.test_pilot.Harness.test_denied_preflight_has_zero_requests) ... ok
+test_empty_http_ok_and_unsupported_status_no_retry (trading_lab.intelligence.pilot002.test_pilot.Harness.test_empty_http_ok_and_unsupported_status_no_retry) ... ok
+test_failed_or_overdue_offline_checks (trading_lab.intelligence.pilot002.test_pilot.Harness.test_failed_or_overdue_offline_checks) ... ok
+test_incompatible_api_schema_stops_before_more_collection (trading_lab.intelligence.pilot002.test_pilot.Harness.test_incompatible_api_schema_stops_before_more_collection) ... ok
+test_invalid_rate_limit_header_stops (trading_lab.intelligence.pilot002.test_pilot.Harness.test_invalid_rate_limit_header_stops) ... ok
+test_no_feed_if_less_than_five_network_minutes_remain (trading_lab.intelligence.pilot002.test_pilot.Harness.test_no_feed_if_less_than_five_network_minutes_remain) ... ok
+test_restart_after_body_write_recovers_without_resend (trading_lab.intelligence.pilot002.test_pilot.Harness.test_restart_after_body_write_recovers_without_resend) ... ok
+test_restart_after_reserve_for_feed_without_source_timestamp_blocks (trading_lab.intelligence.pilot002.test_pilot.Harness.test_restart_after_reserve_for_feed_without_source_timestamp_blocks) ... ok
+test_restart_after_reserve_spends_original_attempt (trading_lab.intelligence.pilot002.test_pilot.Harness.test_restart_after_reserve_spends_original_attempt) ... ok
+test_retention_fixed_on_receipt (trading_lab.intelligence.pilot002.test_pilot.Harness.test_retention_fixed_on_receipt) ... ok
+test_rolling_weight_limit_and_address_scope (trading_lab.intelligence.pilot002.test_pilot.Harness.test_rolling_weight_limit_and_address_scope) ... ok
+test_temporary_retry_once_and_rate_limit_twice_stops (trading_lab.intelligence.pilot002.test_pilot.Harness.test_temporary_retry_once_and_rate_limit_twice_stops) ... ok
+test_useful_network_cutoff_and_slot_no_rollover (trading_lab.intelligence.pilot002.test_pilot.Harness.test_useful_network_cutoff_and_slot_no_rollover) ... ok
+test_fill_boundaries_all_assets_fees_and_funding (trading_lab.intelligence.pilot002.test_pilot.Quality.test_fill_boundaries_all_assets_fees_and_funding) ... ok
+test_metric_with_fixed_denominator (trading_lab.intelligence.pilot002.test_pilot.Quality.test_metric_with_fixed_denominator) ... ok
+test_no_replacement_for_bad_market_pair (trading_lab.intelligence.pilot002.test_pilot.Quality.test_no_replacement_for_bad_market_pair) ... ok
+test_same_millisecond_dedup_without_skipping (trading_lab.intelligence.pilot002.test_pilot.Quality.test_same_millisecond_dedup_without_skipping) ... ok
+test_changed_initial_packet (trading_lab.council.test_validate.CouncilTest.test_changed_initial_packet) ... ok
+test_changed_proposal_or_role (trading_lab.council.test_validate.CouncilTest.test_changed_proposal_or_role) ... ok
+test_dissent (trading_lab.council.test_validate.CouncilTest.test_dissent) ... ok
+test_early_final (trading_lab.council.test_validate.CouncilTest.test_early_final) ... ok
+test_missing_duplicate (trading_lab.council.test_validate.CouncilTest.test_missing_duplicate) ... ok
+test_nonparallel (trading_lab.council.test_validate.CouncilTest.test_nonparallel) ... ok
+test_old_protocol (trading_lab.council.test_validate.CouncilTest.test_old_protocol) ... ok
+test_overlapping_batches (trading_lab.council.test_validate.CouncilTest.test_overlapping_batches) ... ok
+test_thread_reuse (trading_lab.council.test_validate.CouncilTest.test_thread_reuse) ... ok
+test_unanimous (trading_lab.council.test_validate.CouncilTest.test_unanimous) ... ok
+test_unresolved_objection (trading_lab.council.test_validate.CouncilTest.test_unresolved_objection) ... ok
+test_wrong_batch (trading_lab.council.test_validate.CouncilTest.test_wrong_batch) ... ok
+test_changed_initial_packet (trading_lab.council.test_validate.RuntimeTest.test_changed_initial_packet) ... ok
+test_dissent_and_abstention (trading_lab.council.test_validate.RuntimeTest.test_dissent_and_abstention) ... ok
+test_inherited_context (trading_lab.council.test_validate.RuntimeTest.test_inherited_context) ... ok
+test_invalid_sender_or_modified_ballot (trading_lab.council.test_validate.RuntimeTest.test_invalid_sender_or_modified_ballot) ... ok
+test_missing_ballot (trading_lab.council.test_validate.RuntimeTest.test_missing_ballot) ... ok
+test_missing_completion_or_wrong_batch_order (trading_lab.council.test_validate.RuntimeTest.test_missing_completion_or_wrong_batch_order) ... ok
+test_no_parallel_snapshot (trading_lab.council.test_validate.RuntimeTest.test_no_parallel_snapshot) ... ok
+test_real_interface_shape_unanimous (trading_lab.council.test_validate.RuntimeTest.test_real_interface_shape_unanimous) ... ok
+test_reused_name (trading_lab.council.test_validate.RuntimeTest.test_reused_name) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 1.310s
+
+OK
+elapsed_seconds=1.479619
+user_cpu_seconds=0.569515
+system_cpu_seconds=0.345678
+peak_rss_kib=23672
+exit_status=0
+utc_end=2026-12-11T17:18:49.653129+00:00

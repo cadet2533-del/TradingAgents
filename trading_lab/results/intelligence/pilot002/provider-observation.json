@@ -1,0 +1,17 @@
+{
+  "source": "cloud_environment.environment_status",
+  "observed_utc": "2026-12-11 17:16:58 UTC",
+  "observations_current": true,
+  "observed_phase": "running",
+  "spec_revision": "1",
+  "network_policy": {
+    "mode": "restricted",
+    "state": "enforced",
+    "effective_allowed_hosts": [
+      "github.com"
+    ],
+    "scope": "Only relevant host entries from the provider response."
+  },
+  "free_compute_quota_reported": false,
+  "paid_overrun_setting_reported": false
+}

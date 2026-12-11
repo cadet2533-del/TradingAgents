@@ -1,0 +1,21 @@
+{
+  "executor": "standard GitHub-hosted ubuntu-latest",
+  "status": "BLOCKED",
+  "offline_workflow": "PASS",
+  "pilot_started": false,
+  "reserved_live_execution_consumed": false,
+  "S": null,
+  "T": null,
+  "addresses": 0,
+  "hyperliquid_http_attempts": 0,
+  "response_bytes": 0,
+  "cost_rub": 0,
+  "conditions": {
+    "public_standard_compute_no_artifacts_or_cache": "PASS",
+    "current_network_path_and_source_authorization": "UNVERIFIED",
+    "source_permission_and_enforced_raw_expiry": "UNVERIFIED",
+    "same_worker_recovery": "PASS_OFFLINE",
+    "checkpoint_survives_worker_loss_on_hosted_actions_alone": "BLOCKED",
+    "module_execution": "PASS_OFFLINE_ONLY"
+  }
+}

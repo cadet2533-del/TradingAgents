@@ -1,0 +1,54 @@
+{
+  "protocol_version": 3,
+  "meeting_id": "002-first-meeting-v3",
+  "status": "BLOCKED_USAGE_LIMIT",
+  "previous_checkpoint": "99b5a82",
+  "proposal_sha256": "9462db4d46ffdf956bcdc705a68215a08bb21273fb577f2ee0d4124a7e640a89",
+  "initial_round_sha256": "a4c0e247dc22916361cf30037adca9688696f1cc9445d928e1de812ba6331340",
+  "events": [
+    {
+      "event": "spawn_agent",
+      "role": "risk",
+      "agent_name": "/root/council_risk_final",
+      "fork_turns": "none"
+    },
+    {
+      "event": "spawn_agent",
+      "role": "data",
+      "agent_name": "/root/council_data_final",
+      "fork_turns": "none"
+    },
+    {
+      "event": "spawn_agent",
+      "role": "economist",
+      "agent_name": "/root/council_economist_final",
+      "fork_turns": "none"
+    },
+    {
+      "event": "list_agents",
+      "statuses": {
+        "/root/council_risk_final": "running",
+        "/root/council_data_final": "running",
+        "/root/council_economist_final": "running"
+      }
+    },
+    {
+      "event": "barrier_release",
+      "targets": [
+        "/root/council_risk_final",
+        "/root/council_data_final",
+        "/root/council_economist_final"
+      ]
+    },
+    {
+      "event": "FINAL_ANSWER",
+      "sender": "/root/council_economist_final",
+      "error_excerpt": "Agent errored: You’ve hit your usage limit.",
+      "provider_retry_hint": "11:45 AM (time zone not displayed)"
+    }
+  ],
+  "admissible": false,
+  "accepted_ballots": [],
+  "additional_cash_rub": 0,
+  "subscription_debit": null
+}

@@ -1,0 +1,153 @@
+{
+  "question": "q1",
+  "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+  "ballots": [
+    {
+      "role": "chair",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "vote": "YES",
+      "rationale": "Одна офлайн-проверка одного бесплатного исполнителя на синтетических данных оправдана при потолках 90 минут работы, 15 минут вычислений и 0 ₽. Она сохраняет статус BLOCKED и условное разрешение собственника. Прекращение пилота экономит время, но оставляет вопрос о пригодности данных открытым. Одноразовая схема в памяти требует отдельного решения, подтверждённого права чтения, внешней фиксации единственного запуска, доступного после сбоя отчёта и проверки каналов утечки. Ограничения: GitHub подтверждает бесплатные стандартные вычисления для публичного репозитория и новую VM на job. Тест SIGKILL подтвердил восстановление на прежнем диске. Полная потеря исполнителя, удаление всех копий и условия чтения и хранения остаются неподтверждёнными. Неблокирующее замечание: в итоговом пакете отдельно зафиксировать, какие свойства показал тест и какие подтверждены документами, включая срок удаления после отключения процесса.",
+      "evidence": [
+        "trading_lab/results/council/003/q1-proposal.txt",
+        "trading_lab/results/council/002-owner-execution-approval.md",
+        "trading_lab/results/council/002-revised-proposal.md",
+        "trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "trading_lab/intelligence/pilot002/test_actions.py",
+        "trading_lab/intelligence/pilot002/journal.py",
+        "trading_lab/intelligence/pilot002/runner.py",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/data/reusables/billing/compute-allowance-model.md"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q1_i_chair"
+    },
+    {
+      "role": "finance",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "vote": "YES",
+      "rationale": "Одна офлайн-проверка за 0 ₽ с пределом 90 минут работы и 15 минут вычислений оправдана тем, что может подтвердить пригодность конкретного исполнителя или дать основание прекратить поиск до расходования единственного сетевого запуска. Немедленное прекращение пилота экономит время и квоту для проверки уже замороженных гипотез, но оставляет открытым вопрос о пригодности данных Hyperliquid для сверки. Одноразовая схема в памяти требует отдельной разработки и проверки защиты от второго запуска, сохранности частичного отчёта и отсутствия утечек. Право чтения данных всё равно требует подтверждения. Ограничения: GitHub Actions подтвердил восстановление процесса на том же диске. Утрата рабочей папки блокирует восстановление, а журнал требует проверенной процедуры при смене среды загрузки. Условия источника и независимое удаление не подтверждены. Даже успешный сетевой пилот с тремя эталонными сделками измерит качество данных, а чистая доходность останется неизвестной. Неблокирующее замечание: начать с проверки документов и доступности независимого хранилища и контроля удаления. Повтор уже пройденного теста на стандартном раннере без этих возможностей мало что добавит.",
+      "evidence": [
+        "trading_lab/PROJECT_GATES.md",
+        "trading_lab/results/council/002-owner-execution-approval.md",
+        "trading_lab/results/council/002-revised-proposal.md",
+        "trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "trading_lab/results/intelligence/pilot002/actions/jobs.json",
+        "trading_lab/intelligence/pilot002/test_actions.py",
+        "trading_lab/intelligence/pilot002/journal.py"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q1_i_finance"
+    },
+    {
+      "role": "quant",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "vote": "YES",
+      "rationale": "Одна офлайн-проверка одного бесплатного исполнителя на синтетических данных ограничена 90 минутами работы и 15 минутами вычислений. Она сохраняет статус BLOCKED до подтверждения всех условий и оставляет однократное сетевое разрешение неизрасходованным. Метаданные Actions и код теста подтверждают проверку восстановления после SIGKILL на прежнем диске. Устойчивость после потери VM, независимое удаление и права чтения и хранения остаются открытыми. Сверил лимиты пилота: 3 + 1 + 12 + 6 × 13 = 94 первые попытки, с 18 повторами — 112. Потолок тел 224 МиБ при лимите диска 256 МиБ. Расчёт времени даёт 15 мин 20 с и запас 4 мин 40 с в 20-минутном сетевом окне, общий дедлайн — 45 минут. Ограничения исследования. Пороги 3/3, 5/6 и 10/12 оценивают пригодность короткой пробы. Адреса отбираются по активности, стороны сделок и соседние слоты зависимы, поэтому статистических оснований для вывода о генеральной совокупности, исполнимости или доходности нет. Без доказанной полноты потоков сверка капитала остаётся INCONCLUSIVE. Неблокирующее замечание. В сценарии утраты VM стоит проверить, что снаружи доступны фиксированные знаменатели, статусы неизвестных строк и хеш последнего разрешённого отчёта. Хеш подтверждает сверку с имеющейся копией, а после удаления тел их повторный анализ недоступен. Прекращение сэкономит время ценой отсутствия новой проверки исполнителя. Одноразовая схема допускает потерю незавершённых наблюдений и требует отдельного решения с внешним погашением запуска, доступным частичным отчётом и доказательствами отсутствия утечек.",
+      "evidence": [
+        "trading_lab/results/council/003/q1-proposal.txt",
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md",
+        "trading_lab/results/council/002-owner-execution-approval.md",
+        "trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "trading_lab/results/intelligence/pilot002/actions/jobs.json",
+        "trading_lab/intelligence/pilot002/test_actions.py",
+        "trading_lab/intelligence/pilot002/journal.py",
+        "trading_lab/intelligence/pilot002/quality.py",
+        "trading_lab/PROJECT_GATES.md"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q1_i_quant"
+    },
+    {
+      "role": "intelligence",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "vote": "YES",
+      "rationale": "Одобряю одну бесплатную офлайн-проверку одного исполнителя на синтетических данных. Пилот остаётся BLOCKED до подтверждения всех условий 8b274d4, разрешение на сетевой запуск сохраняется, при недоказанном условии проверка завершается с BLOCKED. Сверил закреплённые манифесты, workflow, код журнала и контрольные суммы квалификации. Исторический HTTP 200 в №001 подтверждает доступ с прежнего раннера в конкретный момент. Лицензия MIT из пакета касается кода SDK. Актуальный маршрут, право чтения, хранения и публикации остаются неподтверждёнными. Внешние документы заново не открывал, запросов к Hyperliquid не выполнял. Сохранённые результаты подтверждают восстановление на прежнем диске после SIGKILL. При смене загрузки код требует заново подтвердить непрерывность времени, а удаление при чтении требует работающего процесса. Офлайн-тест и хеши не устанавливают полноту истории или доходность владельца. Отбор из недавних сделок BTC чаще захватывает активные счета, внешние хеджи остаются ненаблюдаемыми. Для проверки полезно отдельно зафиксировать, кто сможет подтвердить удаление копий и получить последний разрешённый отчёт после утраты исполнителя.",
+      "evidence": [
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md",
+        "7fd0e80:trading_lab/results/council/002-owner-execution-approval.md",
+        "7fd0e80:trading_lab/results/intelligence/manifest.json",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/SHA256SUMS",
+        "7fd0e80:.github/workflows/pilot002-offline.yml",
+        "7fd0e80:trading_lab/intelligence/pilot002/journal.py",
+        "7fd0e80:trading_lab/intelligence/pilot002/runner.py",
+        "65f0570:trading_lab/results/council/003/sources.md"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q1_i_intel"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "initial",
+    "batch": 1,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "chair",
+        "agent_name": "/root/m003_q1_i_chair",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "finance",
+        "agent_name": "/root/m003_q1_i_finance",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "quant",
+        "agent_name": "/root/m003_q1_i_quant",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "intelligence",
+        "agent_name": "/root/m003_q1_i_intel",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q1_i_finance": "running",
+          "/root/m003_q1_i_chair": "running",
+          "/root/m003_q1_i_quant": "running",
+          "/root/m003_q1_i_intel": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_i_finance",
+        "payload": "{\n  \"role\": \"finance\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одна офлайн-проверка за 0 ₽ с пределом 90 минут работы и 15 минут вычислений оправдана тем, что может подтвердить пригодность конкретного исполнителя или дать основание прекратить поиск до расходования единственного сетевого запуска. Немедленное прекращение пилота экономит время и квоту для проверки уже замороженных гипотез, но оставляет открытым вопрос о пригодности данных Hyperliquid для сверки. Одноразовая схема в памяти требует отдельной разработки и проверки защиты от второго запуска, сохранности частичного отчёта и отсутствия утечек. Право чтения данных всё равно требует подтверждения. Ограничения: GitHub Actions подтвердил восстановление процесса на том же диске. Утрата рабочей папки блокирует восстановление, а журнал требует проверенной процедуры при смене среды загрузки. Условия источника и независимое удаление не подтверждены. Даже успешный сетевой пилот с тремя эталонными сделками измерит качество данных, а чистая доходность останется неизвестной. Неблокирующее замечание: начать с проверки документов и доступности независимого хранилища и контроля удаления. Повтор уже пройденного теста на стандартном раннере без этих возможностей мало что добавит.\",\n  \"evidence\": [\n    \"trading_lab/PROJECT_GATES.md\",\n    \"trading_lab/results/council/002-owner-execution-approval.md\",\n    \"trading_lab/results/council/002-revised-proposal.md\",\n    \"trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"trading_lab/results/intelligence/pilot002/actions/jobs.json\",\n    \"trading_lab/intelligence/pilot002/test_actions.py\",\n    \"trading_lab/intelligence/pilot002/journal.py\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_i_chair",
+        "payload": "{\n  \"role\": \"chair\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одна офлайн-проверка одного бесплатного исполнителя на синтетических данных оправдана при потолках 90 минут работы, 15 минут вычислений и 0 ₽. Она сохраняет статус BLOCKED и условное разрешение собственника. Прекращение пилота экономит время, но оставляет вопрос о пригодности данных открытым. Одноразовая схема в памяти требует отдельного решения, подтверждённого права чтения, внешней фиксации единственного запуска, доступного после сбоя отчёта и проверки каналов утечки. Ограничения: GitHub подтверждает бесплатные стандартные вычисления для публичного репозитория и новую VM на job. Тест SIGKILL подтвердил восстановление на прежнем диске. Полная потеря исполнителя, удаление всех копий и условия чтения и хранения остаются неподтверждёнными. Неблокирующее замечание: в итоговом пакете отдельно зафиксировать, какие свойства показал тест и какие подтверждены документами, включая срок удаления после отключения процесса.\",\n  \"evidence\": [\n    \"trading_lab/results/council/003/q1-proposal.txt\",\n    \"trading_lab/results/council/002-owner-execution-approval.md\",\n    \"trading_lab/results/council/002-revised-proposal.md\",\n    \"trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"trading_lab/intelligence/pilot002/test_actions.py\",\n    \"trading_lab/intelligence/pilot002/journal.py\",\n    \"trading_lab/intelligence/pilot002/runner.py\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/data/reusables/billing/compute-allowance-model.md\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_i_quant",
+        "payload": "{\n  \"role\": \"quant\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одна офлайн-проверка одного бесплатного исполнителя на синтетических данных ограничена 90 минутами работы и 15 минутами вычислений. Она сохраняет статус BLOCKED до подтверждения всех условий и оставляет однократное сетевое разрешение неизрасходованным. Метаданные Actions и код теста подтверждают проверку восстановления после SIGKILL на прежнем диске. Устойчивость после потери VM, независимое удаление и права чтения и хранения остаются открытыми. Сверил лимиты пилота: 3 + 1 + 12 + 6 × 13 = 94 первые попытки, с 18 повторами — 112. Потолок тел 224 МиБ при лимите диска 256 МиБ. Расчёт времени даёт 15 мин 20 с и запас 4 мин 40 с в 20-минутном сетевом окне, общий дедлайн — 45 минут. Ограничения исследования. Пороги 3/3, 5/6 и 10/12 оценивают пригодность короткой пробы. Адреса отбираются по активности, стороны сделок и соседние слоты зависимы, поэтому статистических оснований для вывода о генеральной совокупности, исполнимости или доходности нет. Без доказанной полноты потоков сверка капитала остаётся INCONCLUSIVE. Неблокирующее замечание. В сценарии утраты VM стоит проверить, что снаружи доступны фиксированные знаменатели, статусы неизвестных строк и хеш последнего разрешённого отчёта. Хеш подтверждает сверку с имеющейся копией, а после удаления тел их повторный анализ недоступен. Прекращение сэкономит время ценой отсутствия новой проверки исполнителя. Одноразовая схема допускает потерю незавершённых наблюдений и требует отдельного решения с внешним погашением запуска, доступным частичным отчётом и доказательствами отсутствия утечек.\",\n  \"evidence\": [\n    \"trading_lab/results/council/003/q1-proposal.txt\",\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md\",\n    \"trading_lab/results/council/002-owner-execution-approval.md\",\n    \"trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"trading_lab/results/intelligence/pilot002/actions/jobs.json\",\n    \"trading_lab/intelligence/pilot002/test_actions.py\",\n    \"trading_lab/intelligence/pilot002/journal.py\",\n    \"trading_lab/intelligence/pilot002/quality.py\",\n    \"trading_lab/PROJECT_GATES.md\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_i_intel",
+        "payload": "{\n  \"role\": \"intelligence\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю одну бесплатную офлайн-проверку одного исполнителя на синтетических данных. Пилот остаётся BLOCKED до подтверждения всех условий 8b274d4, разрешение на сетевой запуск сохраняется, при недоказанном условии проверка завершается с BLOCKED. Сверил закреплённые манифесты, workflow, код журнала и контрольные суммы квалификации. Исторический HTTP 200 в №001 подтверждает доступ с прежнего раннера в конкретный момент. Лицензия MIT из пакета касается кода SDK. Актуальный маршрут, право чтения, хранения и публикации остаются неподтверждёнными. Внешние документы заново не открывал, запросов к Hyperliquid не выполнял. Сохранённые результаты подтверждают восстановление на прежнем диске после SIGKILL. При смене загрузки код требует заново подтвердить непрерывность времени, а удаление при чтении требует работающего процесса. Офлайн-тест и хеши не устанавливают полноту истории или доходность владельца. Отбор из недавних сделок BTC чаще захватывает активные счета, внешние хеджи остаются ненаблюдаемыми. Для проверки полезно отдельно зафиксировать, кто сможет подтвердить удаление копий и получить последний разрешённый отчёт после утраты исполнителя.\",\n  \"evidence\": [\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md\",\n    \"7fd0e80:trading_lab/results/council/002-owner-execution-approval.md\",\n    \"7fd0e80:trading_lab/results/intelligence/manifest.json\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/SHA256SUMS\",\n    \"7fd0e80:.github/workflows/pilot002-offline.yml\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/journal.py\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/runner.py\",\n    \"65f0570:trading_lab/results/council/003/sources.md\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q1_i_finance": "completed",
+          "/root/m003_q1_i_chair": "completed",
+          "/root/m003_q1_i_quant": "completed",
+          "/root/m003_q1_i_intel": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

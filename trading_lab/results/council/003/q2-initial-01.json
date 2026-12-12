@@ -1,0 +1,171 @@
+{
+  "question": "q2",
+  "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+  "ballots": [
+    {
+      "role": "chair",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю каталог и одну ограниченную офлайн-проверку за 0 ₽. Локальная модель заслуживает проверки при наличии допущенных весов, рантайма и ресурсов. Действующий Codex/Work служит исходной линией при доказанной сопоставимости и доступной квоте. Стандартный GitHub Actions для публичного репозитория подтверждён как отдельный бесплатный исполнитель Python. Документация Gemini CLI подтверждает существование бесплатного режима с учётной записью или ключом, но доступность для собственника, география, обработка данных и отсутствие платного перерасхода не подтверждены. При невыполнении условий допуска достаточно отчёта BLOCKED с недостающими доказательствами. Сохранение текущего процесса остаётся доступным выбором.\n\nОграничения исследования. MIT-лицензию llama.cpp и заявление разработчика Qwen об Apache 2.0 проверил по первичным источникам. Конкретный артефакт весов, его лицензию и работоспособность не подтвердил. Наблюдения об остатке квоты Codex/Work не измеряют экономию. Один ответ на открытый кейс позволяет увидеть практические ошибки в заданной конфигурации. Для выводов о надёжности, замене ролей или выгоде совета нужны отдельные данные.\n\nНеблокирующее замечание. Сопоставимость лучше зафиксировать до запуска, включая доступ к инструментам, правила учёта тайм-аутов и проверяемые версии. Подготовку, замеры и отчёт выполняет исполнитель в пределах поручения. После независимой проверки отчёта собственник сохраняет право выбора, включая сохранение Codex/Work, и отдельно решает вопрос о внешнем подключении или изменении состава и настроек совета.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "65f0570:trading_lab/results/council/003/sources.md",
+        "6d665e1:trading_lab/results/council/003-meeting-agenda.md",
+        "7fd0e80:trading_lab/PROJECT_GATES.md",
+        "7fd0e80:trading_lab/council/README.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/LICENSE",
+        "https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/data/reusables/billing/compute-allowance-model.md",
+        "https://github.com/google-gemini/gemini-cli/blob/2ecf9dce45c43d3277b417a482ec70965cc66203/docs/resources/quota-and-pricing.md",
+        "https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md#using-codex-with-your-chatgpt-plan"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q2_i_chair"
+    },
+    {
+      "role": "finance",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю проверяемый список и один офлайн-бенчмарк одной допущенной локальной модели за 0 ₽, суммарно до 60 минут вычислений и по одному ответу на кейс. Если веса, включённая квота или сопоставимая исходная линия Codex/Work не подтверждены, итог BLOCKED с таблицей пробелов. Сравнение покажет, можно ли делегировать локальной модели простые задачи с приемлемым качеством и затратами на проверку. Сохранение текущего процесса экономит подготовку, но оставляет расход дефицитной квоты без измеренного способа его сократить. Публичный стандартный GitHub Actions уже выполнил офлайн-задачу Python без платных раннеров, кеша и артефактов. Это отдельный вариант разгрузки обычных вычислений. В частных репозиториях вычисления расходуют включённый лимит, а кеш и артефакты учитываются отдельно. Оповещение о бюджете само по себе расход не останавливает.\n\nОграничения исследования. Издатель Qwen указывает Apache 2.0 для Qwen2.5-Coder-1.5B, рантайм llama.cpp имеет MIT. Точный файл весов, его хеш и работоспособность не проверены. Среда показала лимит 32 ГиБ RAM, квоту четырёх CPU и около 55 ГиБ свободного диска. Наличие весов и рантайма в ней не подтверждено. OpenRouter документирует для вариантов :free базовые 20 запросов в минуту и 50 в день без покупки кредитов. Условия хранения зависят от провайдера, обработка в закреплённом регионе ЕС или США доступна на тарифах Business и Enterprise. Доступность из региона и по аккаунту собственника неизвестна. Первичные страницы Groq, Gemini и подробные условия квоты Codex/Work из среды недоступны. Внешние API оцениваются по документам. Открытые задания с публичными эталонами дают предварительную диагностику, а расход квоты по кейсам и надёжность в эксплуатации остаются неизвестными.\n\nНеблокирующее замечание. До прогона зафиксировать входы, версии, рубрику, тайм-ауты и правило учёта всех начатых кейсов. В отчёте отдельно показать усилия на подготовку, проверку и исправление ответов, чтобы сопоставить полезный результат на час с обычным Codex/Work. Для возможного внешнего подключения в будущем документировать жёсткий запрет платного перерасхода, включая отключение автопополнения и платных резервных маршрутов, с отдельным решением собственника.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "65f0570:trading_lab/results/council/003/sources.md",
+        "6d665e1:trading_lab/results/council/003-meeting-agenda.md",
+        "7fd0e80:trading_lab/PROJECT_GATES.md",
+        "7fd0e80:trading_lab/council/qualification/README.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/jobs.json",
+        "https://github.com/QwenLM/qwenlm.github.io/blob/1f89f8c81adb85e3808f9cc15180ab1fdacbb900/content/blog/qwen2.5-coder-family/index.md#L85-L94",
+        "https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/how-tos/set-up-budgets.md#L80-L85",
+        "https://github.com/OpenRouterTeam/docs/blob/1b0f19db52dabb25254cf66881b6f32b3448f560/api_reference/limits.mdx",
+        "https://github.com/OpenRouterTeam/docs/blob/1b0f19db52dabb25254cf66881b6f32b3448f560/guides/privacy/provider-logging.mdx",
+        "https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md#L68-L70"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q2_i_finance"
+    },
+    {
+      "role": "quant",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Поддерживаю диагностический пилот одной локальной конфигурации при 0 ₽ и общем лимите 60 минут. Если доступные веса, применимую бесплатную квоту или сопоставимость Codex/Work подтвердить не удастся, предусмотрен BLOCKED с перечнем недостающих доказательств. MIT проверена для llama.cpp. Qwen3 и gpt-oss-20b заявлены авторами под Apache 2.0, но соответствие конкретного файла весов и пригодность оборудования не установлены. Workers AI документирует 10 000 Neurons в сутки на Workers Free и остановку при исчерпании, с оговорками по доступным моделям и хранению данных. География и доступность для собственника неизвестны. Стандартный GitHub Actions в публичном репозитории подтверждён как отдельный исполнитель Python. Остатки Codex/Work из повестки не измеряют токены или экономию. Ограничения. Открытые 13 учебных кейсов с публичными ключами уязвимы к утечке, а один ответ на кейс даёт только описательный разброс между кейсами. Мощность для вывода об эквивалентности, межзапусковая дисперсия и переносимость на рабочие задачи не установлены. Неблокирующие замечания. До запуска зафиксировать входы без ключей, парную рубрику, версии, параметры генерации и лимит на кейс. Показать оценки и задержки по всем запланированным парам, отдельно отметить тайм-аут, ошибку и непройденный кейс при общем лимите. CPU/RSS сравнивать только при одинаковом охвате измерения, для скрытых ресурсов Codex/Work указать неизвестно.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "6d665e1:trading_lab/results/council/003-meeting-agenda.md",
+        "7fd0e80:trading_lab/council/qualification/README.md",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json",
+        "https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca",
+        "https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement",
+        "https://github.com/openai/gpt-oss/blob/277020131d524f06bed5f66b694a92ed7f6e5224/README.md#highlights",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/tools/llama-bench/README.md"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q2_i_quant"
+    },
+    {
+      "role": "intelligence",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Поддерживаю поручение составить проверяемый список и провести ограниченный офлайн-пилот по указанным правилам допуска. У llama.cpp подтверждён MIT. Qwen3-0.6B подходит для проверки как кандидат, поскольку разработчик указывает Apache 2.0 для открытых весов семейства. GitHub подтверждает бесплатное вычисление на стандартных раннерах публичного репозитория и новую VM на job. Такой раннер годится для проектных тестов и оценки Python согласно условиям Actions. Хранение тарифицируется отдельно, а уведомление о бюджете само по себе расход не останавливает. Для Gemini документация разработчика различает бесплатный и платный режимы, требует API-ключ для Developer API и отсылает к разным условиям обработки данных. SDK Groq подтверждает API-ключ и обработку 429. Codex/Work остаётся исходной линией при наличии сопоставимого прогона в действующей среде.\n\nОграничения. Лицензия, ревизия, хеш и доступность конкретного GGUF, RAM/диск целевого хоста и сопоставимая исходная линия не подтверждены. Прямые страницы Gemini и Groq вернули отказ прокси. География аккаунта, фактические бесплатные квоты, обработка входов и гарантированный нулевой перерасход внешних API остаются неизвестными. У GitHub есть территориальные ограничения и ограничения по характеру работ. Наблюдения собственника по Codex/Work не измеряют токены и не подтверждают остаток квоты. Предложение предусматривает BLOCKED с перечнем недостающих доказательств, если допуск или сопоставление недоступны. Один ответ на открытый кейс позволяет оценить конкретный прогон; обобщение на рабочие задачи и стабильность модели потребуют иных данных.\n\nНеблокирующие замечания. До запуска зафиксировать набор, версию и хеш весов, рантайм, шаблон диалога, настройки и порядок кейсов. Публичные эталоны держать вне входного пакета, учитывать все тайм-ауты и явно отмечать недоступные CPU/RSS и токены. Для Python учитывать время и стоимость хранения отдельно и ограничить логи, кэш и артефакты открытыми синтетическими материалами.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "65f0570:trading_lab/results/council/003-meeting-agenda.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md",
+        "7fd0e80:trading_lab/council/qualification/README.md",
+        "https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca",
+        "https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement",
+        "https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/concepts/product-billing/github-actions.md",
+        "https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/how-tos/set-up-budgets.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md",
+        "https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/site-policy/other-site-policies/github-and-trade-controls.md",
+        "https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md",
+        "https://github.com/google-gemini/gemini-cli/blob/2ecf9dce45c43d3277b417a482ec70965cc66203/docs/resources/quota-and-pricing.md",
+        "https://github.com/google-gemini/gemini-cli/blob/2ecf9dce45c43d3277b417a482ec70965cc66203/docs/resources/tos-privacy.md",
+        "https://github.com/groq/groq-python/blob/55066d94acca028c3cb74e050f2711b80ade6298/README.md",
+        "https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md#using-codex-with-your-chatgpt-plan"
+      ],
+      "objections": [],
+      "batch": 1,
+      "agent_name": "/root/m003_q2_i_intel"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "initial",
+    "batch": 1,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "chair",
+        "agent_name": "/root/m003_q2_i_chair",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "finance",
+        "agent_name": "/root/m003_q2_i_finance",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "quant",
+        "agent_name": "/root/m003_q2_i_quant",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "intelligence",
+        "agent_name": "/root/m003_q2_i_intel",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q2_i_chair": "running",
+          "/root/m003_q2_i_quant": "running",
+          "/root/m003_q2_i_finance": "running",
+          "/root/m003_q2_i_intel": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_chair",
+        "payload": "{\n  \"role\": \"chair\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю каталог и одну ограниченную офлайн-проверку за 0 ₽. Локальная модель заслуживает проверки при наличии допущенных весов, рантайма и ресурсов. Действующий Codex/Work служит исходной линией при доказанной сопоставимости и доступной квоте. Стандартный GitHub Actions для публичного репозитория подтверждён как отдельный бесплатный исполнитель Python. Документация Gemini CLI подтверждает существование бесплатного режима с учётной записью или ключом, но доступность для собственника, география, обработка данных и отсутствие платного перерасхода не подтверждены. При невыполнении условий допуска достаточно отчёта BLOCKED с недостающими доказательствами. Сохранение текущего процесса остаётся доступным выбором.\\n\\nОграничения исследования. MIT-лицензию llama.cpp и заявление разработчика Qwen об Apache 2.0 проверил по первичным источникам. Конкретный артефакт весов, его лицензию и работоспособность не подтвердил. Наблюдения об остатке квоты Codex/Work не измеряют экономию. Один ответ на открытый кейс позволяет увидеть практические ошибки в заданной конфигурации. Для выводов о надёжности, замене ролей или выгоде совета нужны отдельные данные.\\n\\nНеблокирующее замечание. Сопоставимость лучше зафиксировать до запуска, включая доступ к инструментам, правила учёта тайм-аутов и проверяемые версии. Подготовку, замеры и отчёт выполняет исполнитель в пределах поручения. После независимой проверки отчёта собственник сохраняет право выбора, включая сохранение Codex/Work, и отдельно решает вопрос о внешнем подключении или изменении состава и настроек совета.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"65f0570:trading_lab/results/council/003/sources.md\",\n    \"6d665e1:trading_lab/results/council/003-meeting-agenda.md\",\n    \"7fd0e80:trading_lab/PROJECT_GATES.md\",\n    \"7fd0e80:trading_lab/council/README.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/LICENSE\",\n    \"https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/data/reusables/billing/compute-allowance-model.md\",\n    \"https://github.com/google-gemini/gemini-cli/blob/2ecf9dce45c43d3277b417a482ec70965cc66203/docs/resources/quota-and-pricing.md\",\n    \"https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md#using-codex-with-your-chatgpt-plan\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_quant",
+        "payload": "{\n  \"role\": \"quant\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Поддерживаю диагностический пилот одной локальной конфигурации при 0 ₽ и общем лимите 60 минут. Если доступные веса, применимую бесплатную квоту или сопоставимость Codex/Work подтвердить не удастся, предусмотрен BLOCKED с перечнем недостающих доказательств. MIT проверена для llama.cpp. Qwen3 и gpt-oss-20b заявлены авторами под Apache 2.0, но соответствие конкретного файла весов и пригодность оборудования не установлены. Workers AI документирует 10 000 Neurons в сутки на Workers Free и остановку при исчерпании, с оговорками по доступным моделям и хранению данных. География и доступность для собственника неизвестны. Стандартный GitHub Actions в публичном репозитории подтверждён как отдельный исполнитель Python. Остатки Codex/Work из повестки не измеряют токены или экономию. Ограничения. Открытые 13 учебных кейсов с публичными ключами уязвимы к утечке, а один ответ на кейс даёт только описательный разброс между кейсами. Мощность для вывода об эквивалентности, межзапусковая дисперсия и переносимость на рабочие задачи не установлены. Неблокирующие замечания. До запуска зафиксировать входы без ключей, парную рубрику, версии, параметры генерации и лимит на кейс. Показать оценки и задержки по всем запланированным парам, отдельно отметить тайм-аут, ошибку и непройденный кейс при общем лимите. CPU/RSS сравнивать только при одинаковом охвате измерения, для скрытых ресурсов Codex/Work указать неизвестно.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"6d665e1:trading_lab/results/council/003-meeting-agenda.md\",\n    \"7fd0e80:trading_lab/council/qualification/README.md\",\n    \"7fd0e80:trading_lab/council/qualification/development_cases.json\",\n    \"https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca\",\n    \"https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement\",\n    \"https://github.com/openai/gpt-oss/blob/277020131d524f06bed5f66b694a92ed7f6e5224/README.md#highlights\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/tools/llama-bench/README.md\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_finance",
+        "payload": "{\n  \"role\": \"finance\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю проверяемый список и один офлайн-бенчмарк одной допущенной локальной модели за 0 ₽, суммарно до 60 минут вычислений и по одному ответу на кейс. Если веса, включённая квота или сопоставимая исходная линия Codex/Work не подтверждены, итог BLOCKED с таблицей пробелов. Сравнение покажет, можно ли делегировать локальной модели простые задачи с приемлемым качеством и затратами на проверку. Сохранение текущего процесса экономит подготовку, но оставляет расход дефицитной квоты без измеренного способа его сократить. Публичный стандартный GitHub Actions уже выполнил офлайн-задачу Python без платных раннеров, кеша и артефактов. Это отдельный вариант разгрузки обычных вычислений. В частных репозиториях вычисления расходуют включённый лимит, а кеш и артефакты учитываются отдельно. Оповещение о бюджете само по себе расход не останавливает.\\n\\nОграничения исследования. Издатель Qwen указывает Apache 2.0 для Qwen2.5-Coder-1.5B, рантайм llama.cpp имеет MIT. Точный файл весов, его хеш и работоспособность не проверены. Среда показала лимит 32 ГиБ RAM, квоту четырёх CPU и около 55 ГиБ свободного диска. Наличие весов и рантайма в ней не подтверждено. OpenRouter документирует для вариантов :free базовые 20 запросов в минуту и 50 в день без покупки кредитов. Условия хранения зависят от провайдера, обработка в закреплённом регионе ЕС или США доступна на тарифах Business и Enterprise. Доступность из региона и по аккаунту собственника неизвестна. Первичные страницы Groq, Gemini и подробные условия квоты Codex/Work из среды недоступны. Внешние API оцениваются по документам. Открытые задания с публичными эталонами дают предварительную диагностику, а расход квоты по кейсам и надёжность в эксплуатации остаются неизвестными.\\n\\nНеблокирующее замечание. До прогона зафиксировать входы, версии, рубрику, тайм-ауты и правило учёта всех начатых кейсов. В отчёте отдельно показать усилия на подготовку, проверку и исправление ответов, чтобы сопоставить полезный результат на час с обычным Codex/Work. Для возможного внешнего подключения в будущем документировать жёсткий запрет платного перерасхода, включая отключение автопополнения и платных резервных маршрутов, с отдельным решением собственника.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"65f0570:trading_lab/results/council/003/sources.md\",\n    \"6d665e1:trading_lab/results/council/003-meeting-agenda.md\",\n    \"7fd0e80:trading_lab/PROJECT_GATES.md\",\n    \"7fd0e80:trading_lab/council/qualification/README.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/jobs.json\",\n    \"https://github.com/QwenLM/qwenlm.github.io/blob/1f89f8c81adb85e3808f9cc15180ab1fdacbb900/content/blog/qwen2.5-coder-family/index.md#L85-L94\",\n    \"https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/how-tos/set-up-budgets.md#L80-L85\",\n    \"https://github.com/OpenRouterTeam/docs/blob/1b0f19db52dabb25254cf66881b6f32b3448f560/api_reference/limits.mdx\",\n    \"https://github.com/OpenRouterTeam/docs/blob/1b0f19db52dabb25254cf66881b6f32b3448f560/guides/privacy/provider-logging.mdx\",\n    \"https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md#L68-L70\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_intel",
+        "payload": "{\n  \"role\": \"intelligence\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Поддерживаю поручение составить проверяемый список и провести ограниченный офлайн-пилот по указанным правилам допуска. У llama.cpp подтверждён MIT. Qwen3-0.6B подходит для проверки как кандидат, поскольку разработчик указывает Apache 2.0 для открытых весов семейства. GitHub подтверждает бесплатное вычисление на стандартных раннерах публичного репозитория и новую VM на job. Такой раннер годится для проектных тестов и оценки Python согласно условиям Actions. Хранение тарифицируется отдельно, а уведомление о бюджете само по себе расход не останавливает. Для Gemini документация разработчика различает бесплатный и платный режимы, требует API-ключ для Developer API и отсылает к разным условиям обработки данных. SDK Groq подтверждает API-ключ и обработку 429. Codex/Work остаётся исходной линией при наличии сопоставимого прогона в действующей среде.\\n\\nОграничения. Лицензия, ревизия, хеш и доступность конкретного GGUF, RAM/диск целевого хоста и сопоставимая исходная линия не подтверждены. Прямые страницы Gemini и Groq вернули отказ прокси. География аккаунта, фактические бесплатные квоты, обработка входов и гарантированный нулевой перерасход внешних API остаются неизвестными. У GitHub есть территориальные ограничения и ограничения по характеру работ. Наблюдения собственника по Codex/Work не измеряют токены и не подтверждают остаток квоты. Предложение предусматривает BLOCKED с перечнем недостающих доказательств, если допуск или сопоставление недоступны. Один ответ на открытый кейс позволяет оценить конкретный прогон; обобщение на рабочие задачи и стабильность модели потребуют иных данных.\\n\\nНеблокирующие замечания. До запуска зафиксировать набор, версию и хеш весов, рантайм, шаблон диалога, настройки и порядок кейсов. Публичные эталоны держать вне входного пакета, учитывать все тайм-ауты и явно отмечать недоступные CPU/RSS и токены. Для Python учитывать время и стоимость хранения отдельно и ограничить логи, кэш и артефакты открытыми синтетическими материалами.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"65f0570:trading_lab/results/council/003-meeting-agenda.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"7fd0e80:trading_lab/council/qualification/README.md\",\n    \"https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca\",\n    \"https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement\",\n    \"https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/how-tos/set-up-budgets.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md\",\n    \"https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/site-policy/other-site-policies/github-and-trade-controls.md\",\n    \"https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md\",\n    \"https://github.com/google-gemini/gemini-cli/blob/2ecf9dce45c43d3277b417a482ec70965cc66203/docs/resources/quota-and-pricing.md\",\n    \"https://github.com/google-gemini/gemini-cli/blob/2ecf9dce45c43d3277b417a482ec70965cc66203/docs/resources/tos-privacy.md\",\n    \"https://github.com/groq/groq-python/blob/55066d94acca028c3cb74e050f2711b80ade6298/README.md\",\n    \"https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md#using-codex-with-your-chatgpt-plan\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q2_i_chair": "completed",
+          "/root/m003_q2_i_quant": "completed",
+          "/root/m003_q2_i_finance": "completed",
+          "/root/m003_q2_i_intel": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

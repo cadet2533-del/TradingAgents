@@ -156,3 +156,34 @@ class History(unittest.TestCase):
             sum(int(r["first_ids"]) for r in audit.table(OUT / "social_snapshots.csv")),
             social["unique_ids"],
         )
+
+    def test_overlap_is_an_archive_diagnostic_only(self):
+        episodes = audit.table(OUT / "episodes.csv")
+        rss = [r for r in episodes if r["extra_rss_min"]]
+        self.assertEqual(len(rss), 123)
+        self.assertFalse(any(r["extra_post_candidates_min"] for r in rss))
+        covered = [r for r in rss if r["original_common"] == "True"]
+        self.assertEqual(len(covered), 90)
+        empty = [r for r in covered if r["original_news"] == "0"]
+        self.assertEqual(len(empty), 85)
+        found = [
+            int(r["rss_original_domains_min"])
+            for r in empty
+            if r["rss_original_domains_min"]
+        ]
+        self.assertEqual((len(found), sum(found)), (68, 191))
+        sources = audit.table(OUT / "source_matches.csv")
+        for r in sources:
+            self.assertEqual(
+                int(r["records_in_time"]),
+                sum(
+                    int(r[k])
+                    for k in (
+                        "pre_to_pre",
+                        "pre_to_during",
+                        "during_to_during",
+                        "no_onset",
+                    )
+                ),
+            )
+        self.assertEqual(sum(int(r["matched_urls"]) for r in sources), 7)

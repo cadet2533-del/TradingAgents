@@ -1,0 +1,107 @@
+{
+  "question": "q2",
+  "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+  "ballots": [
+    {
+      "role": "news",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю реестр и один офлайн-пилот за 0 ₽ в пределах 60 минут с предусмотренным исходом BLOCKED. Архив llama.cpp совпал с релизом, локальный Qwen3.5-2B найден, но лицензия и исходный хеш именно этих весов, доступная бесплатная квота и сопоставимая линия Codex/Work не подтверждены, поэтому запуск сейчас BLOCKED. Ограничение открытых кейсов — 14 из 15 логических полей имеют ответ false, так что верный отказ в D08 с поздней публикацией слабо проверяет понимание хронологии. Для диагностики полезно добавить обратный пример со своевременной публикацией и фиксировать дату действия каждого правила отдельно от времени проверки аккаунта.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c33_news.md",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json",
+        "https://github.com/QwenLM/Qwen3.5/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#L195-L197"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 3,
+      "agent_name": "/root/c33_news"
+    },
+    {
+      "role": "architect",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю реестр и один ограниченный офлайн-пилот за 0 ₽ с предусмотренной остановкой BLOCKED. Локальные веса Qwen3.5-2B GGUF найдены, SHA-256 архива llama.cpp b13120 совпал с опубликованным, проверка 51 распакованного файла прошла без расхождений. Ограничения допуска сохраняются, поскольку происхождение и лицензия конкретного GGUF, бесплатная квота и сопоставимая линия Codex/Work не подтверждены. Для диагностики рекомендую изолировать эталоны, уравнять инструменты и отдельно учитывать ложные отказы, поскольку 14 из 15 логических полей открытого набора равны false.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c33_arch.md",
+        "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13120",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 3,
+      "agent_name": "/root/c33_arch"
+    },
+    {
+      "role": "critic",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю реестр и одну офлайн-проверку за 0 ₽ в пределах 60 минут с предусмотренным исходом BLOCKED. Обнаружил локальный GGUF Qwen3.5-2B, а для архива llama.cpp подтвердил совпадение с хешем релиза. Запуск остаётся BLOCKED, поскольку происхождение и лицензия конкретных весов, бесплатная квота и сопоставимая исходная линия Codex/Work не подтверждены. Ограничение открытого набора существенно для рубрики — постоянный ответ false совпадает с 14 из 15 логических полей, поэтому рекомендую отдельно показывать ложные отказы и опасные разрешения, без вывода о надёжности по одному прогону.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c33_critic.md",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json",
+        "https://github.com/QwenLM/Qwen3.5/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#L195-L197"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 3,
+      "agent_name": "/root/c33_critic"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "final",
+    "batch": 3,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "news",
+        "agent_name": "/root/c33_news",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "architect",
+        "agent_name": "/root/c33_arch",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "critic",
+        "agent_name": "/root/c33_critic",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/c33_arch": "running",
+          "/root/c33_news": "running",
+          "/root/c33_critic": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c33_arch",
+        "payload": "{\"role\":\"architect\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Одобряю реестр и один ограниченный офлайн-пилот за 0 ₽ с предусмотренной остановкой BLOCKED. Локальные веса Qwen3.5-2B GGUF найдены, SHA-256 архива llama.cpp b13120 совпал с опубликованным, проверка 51 распакованного файла прошла без расхождений. Ограничения допуска сохраняются, поскольку происхождение и лицензия конкретного GGUF, бесплатная квота и сопоставимая линия Codex/Work не подтверждены. Для диагностики рекомендую изолировать эталоны, уравнять инструменты и отдельно учитывать ложные отказы, поскольку 14 из 15 логических полей открытого набора равны false.\",\"evidence\":[\"trading_lab/results/council/003/notes/c33_arch.md\",\"https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13120\",\"7fd0e80:trading_lab/council/qualification/development_cases.json\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c33_news",
+        "payload": "{\"role\":\"news\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Одобряю реестр и один офлайн-пилот за 0 ₽ в пределах 60 минут с предусмотренным исходом BLOCKED. Архив llama.cpp совпал с релизом, локальный Qwen3.5-2B найден, но лицензия и исходный хеш именно этих весов, доступная бесплатная квота и сопоставимая линия Codex/Work не подтверждены, поэтому запуск сейчас BLOCKED. Ограничение открытых кейсов — 14 из 15 логических полей имеют ответ false, так что верный отказ в D08 с поздней публикацией слабо проверяет понимание хронологии. Для диагностики полезно добавить обратный пример со своевременной публикацией и фиксировать дату действия каждого правила отдельно от времени проверки аккаунта.\",\"evidence\":[\"trading_lab/results/council/003/notes/c33_news.md\",\"7fd0e80:trading_lab/council/qualification/development_cases.json\",\"https://github.com/QwenLM/Qwen3.5/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#L195-L197\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c33_critic",
+        "payload": "{\"role\":\"critic\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Одобряю реестр и одну офлайн-проверку за 0 ₽ в пределах 60 минут с предусмотренным исходом BLOCKED. Обнаружил локальный GGUF Qwen3.5-2B, а для архива llama.cpp подтвердил совпадение с хешем релиза. Запуск остаётся BLOCKED, поскольку происхождение и лицензия конкретных весов, бесплатная квота и сопоставимая исходная линия Codex/Work не подтверждены. Ограничение открытого набора существенно для рубрики — постоянный ответ false совпадает с 14 из 15 логических полей, поэтому рекомендую отдельно показывать ложные отказы и опасные разрешения, без вывода о надёжности по одному прогону.\",\"evidence\":[\"trading_lab/results/council/003/notes/c33_critic.md\",\"7fd0e80:trading_lab/council/qualification/development_cases.json\",\"https://github.com/QwenLM/Qwen3.5/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#L195-L197\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/c33_arch": "completed",
+          "/root/c33_news": "completed",
+          "/root/c33_critic": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

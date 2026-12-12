@@ -1,0 +1,17 @@
+channel,clock,phase,episodes,bounce,fall,quiet,pre_messages,during_messages
+news,phase_at_publication,none_observed,528,169,137,222,0,0
+news,phase_at_publication,pre_only,24,11,6,7,33,0
+news,phase_at_publication,during_only,0,0,0,0,0,0
+news,phase_at_publication,both,0,0,0,0,0,0
+news,phase_when_usable,none_observed,528,169,137,222,0,0
+news,phase_when_usable,pre_only,18,8,5,5,24,0
+news,phase_when_usable,during_only,6,3,1,2,0,9
+news,phase_when_usable,both,0,0,0,0,0,0
+social,phase_at_publication,none_observed,475,152,121,202,0,0
+social,phase_at_publication,pre_only,39,16,7,16,110,0
+social,phase_at_publication,during_only,20,9,6,5,0,64
+social,phase_at_publication,both,18,3,9,6,107,127
+social,phase_when_usable,none_observed,475,152,121,202,0,0
+social,phase_when_usable,pre_only,38,15,7,16,106,0
+social,phase_when_usable,during_only,21,9,7,5,0,68
+social,phase_when_usable,both,18,4,8,6,104,130

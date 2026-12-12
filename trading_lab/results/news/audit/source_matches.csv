@@ -1,0 +1,21 @@
+source,records_in_time,records_late,pre_to_pre,pre_to_during,during_to_during,no_onset,distinct_decisions,matched_urls
+Binance Spot API,1,0,1,0,0,0,1,0
+BitTimes-JA,27,0,19,1,7,0,27,0
+BlockMedia-KO,239,11,159,13,67,0,105,0
+Bloomberg-Mkt,416,126,269,92,55,0,102,0
+ChainCatcher-ZH,924,103,583,73,268,0,119,0
+CoinDesk,89,12,55,9,25,0,54,2
+CoinDeskJP-JA,76,17,51,7,18,0,50,0
+CoinTelegraph,77,18,51,11,15,0,58,4
+Coinpost-JA,66,9,41,5,20,0,41,0
+CryptoTimes-JA,46,4,28,3,15,0,27,0
+Decrypt,50,6,36,1,13,0,39,0
+DigitalToday-KO,1514,112,845,142,527,0,85,0
+FED,3,2,1,2,0,0,2,1
+Odaily-ZH,995,45,676,39,280,0,117,0
+PANews,732,82,479,38,215,0,103,0
+SEC,1,1,1,0,0,0,1,0
+TheBlock,70,8,51,2,17,0,53,0
+TokenPost-KO,1285,34,861,43,381,0,120,0
+Truth Social,35,16,14,18,3,0,20,0
+WuBlockchain,3,4,3,0,0,0,3,0

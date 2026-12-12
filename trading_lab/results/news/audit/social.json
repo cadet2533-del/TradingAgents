@@ -1,0 +1,17 @@
+{
+  "repository": "stiles/trump-truth-social-archive",
+  "version": "40a883423715efc76c2f7f157cd9485e73708168",
+  "changed_csvs": 1046,
+  "first": "2025-02-11T20:56:48+00:00",
+  "last": "2025-10-26T01:12:12+00:00",
+  "max_change_gap_seconds": 129510,
+  "unique_ids": 33925,
+  "status": {
+    "initial_backfill": 19976,
+    "unverified_url": 4396,
+    "empty_or_repost": 415,
+    "candidate": 867,
+    "duplicate_text_or_link": 220,
+    "over_hour_old": 8051
+  }
+}

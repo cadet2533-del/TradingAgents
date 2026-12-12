@@ -1,0 +1,143 @@
+{
+  "question": "q2",
+  "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+  "ballots": [
+    {
+      "role": "news",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Поддерживаю проверку источников и один офлайн-бенчмарк в пределах 60 минут и 0 ₽. Условия допуска и предусмотренный BLOCKED достаточны. По первичным источникам, прочитанным 12.12.2026 UTC, llama.cpp имеет MIT, а автор Qwen3 заявляет Apache 2.0 для открытых весов. Это кандидат на локальную проверку конкретной ревизии файла и её требований к памяти и диску. GitHub подтверждает бесплатное вычисление на стандартных раннерах публичных репозиториев и отдельный учёт хранения и перерасхода. Вариант применим для Python в рамках работы над связанным проектом и с учётом правил доступа GitHub. Google различает бесплатный доступ к Gemini CLI через Code Assist, неоплачиваемый Gemini API и временный Vertex Express, с разными условиями доступа и обработки данных. SDK Groq и OpenRouter документируют доступ по ключу, а Codex поддерживает вход через действующий план ChatGPT. Ограничения проверки. Прямые страницы условий, географии и тарифов внешних LLM были недоступны из среды, поэтому геодопуск, режим хранения и обучения, остатки квот и исключение платного перерасхода для конкретного аккаунта остаются неизвестными. Лицензия конкретного файла весов, доступные ресурсы оборудования и сопоставимая исходная линия не подтверждены. Один ответ на кейс даёт пилотную оценку качества. Неблокирующее замечание. В отчёте стоит фиксировать дату и область применимости каждого правила, различая юрисдикцию пользователя, регион обработки и фактическую доступность аккаунта. Использовать сопоставимую исходную линию Codex/Work в пределах запрета внешних вызовов, при её отсутствии указать BLOCKED.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "65f0570:trading_lab/results/council/003/sources.md",
+        "65f0570:trading_lab/results/council/003-meeting-agenda.md",
+        "65f0570:trading_lab/PROJECT_GATES.md",
+        "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE",
+        "https://github.com/QwenLM/Qwen3#license-agreement",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+        "https://github.com/github/docs/blob/main/data/reusables/billing/compute-allowance-model.md",
+        "https://github.com/github/docs/blob/main/data/reusables/billing/default-over-quota-behavior.md",
+        "https://github.com/github/docs/blob/main/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md#actions",
+        "https://github.com/github/docs/blob/main/content/site-policy/other-site-policies/github-and-trade-controls.md",
+        "https://github.com/google-gemini/gemini-cli/blob/main/docs/resources/quota-and-pricing.md",
+        "https://github.com/google-gemini/gemini-cli/blob/main/docs/resources/tos-privacy.md",
+        "https://github.com/groq/groq-python",
+        "https://github.com/OpenRouterTeam/typescript-sdk",
+        "https://github.com/openai/codex#using-codex-with-your-chatgpt-plan"
+      ],
+      "objections": [],
+      "batch": 3,
+      "agent_name": "/root/m003_q2_i_news"
+    },
+    {
+      "role": "architect",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю ограниченное поручение с выходом BLOCKED при недоказанном допуске. Для CPU-пилота первый кандидат — официальный Qwen2.5-Coder-1.5B-Instruct-GGUF с 4-битным квантованием через llama.cpp (MIT): прямой CLI позволяет зафиксировать сборку и локальный файл без фонового сервиса. Вариант 7B требует больше памяти и времени, а его преимущество на этих задачах неизвестно. Ollama в локальном режиме упрощает эксплуатацию, но добавляет демон и требует фиксации манифеста модели и отключения облачных функций. В текущей VM наблюдались x86-64 с AVX2, квота 4 CPU, лимит cgroup 32 ГиБ и 55 ГиБ свободного диска, без видимых GPU. Это предварительно подходит для малой модели с коротким контекстом. Разработчик указывает Apache 2.0 для семейств 1.5B и 7B и публикует ссылки на GGUF, но конкретный файл и его условия через текущий канал не подтверждены. В проверенных каталогах веса и в PATH подходящий рантайм не обнаружены. Запуск сейчас не допущен.\n\nGitHub Actions уже выполнял офлайн-тесты проекта и подходит для связанных с репозиторием Python-задач. Стандартное вычисление в публичном репозитории бесплатно. Для частного нужны остаток и подтверждённая блокировка перерасхода, а платные раннеры, артефакты и кэши требуют отдельной проверки. Локальный Python или текущая среда Codex/Work позволяют оценить вычисления на тех же входах отдельно от LLM. Codex/Work служит доступной исходной средой, но остаток квоты, отсутствие платного перерасхода и фиксируемую модель для этого прогона ещё надо подтвердить. Первичные SDK Gemini и Groq подтверждают доступ по API-ключу, а страницы условий, географии, конфиденциальности и бесплатных лимитов оказались недоступны из этой VM (403 от сетевого прокси). Эти варианты остаются документарными кандидатами. Локальная схема требует однократной подготовки весов и рантайма, Actions — проверки параметров репозитория и контроля журналов, а внешние API — подтверждения допуска и квот собственника.\n\nОграничения исследования: модели не запускались, наблюдения о VM не подтверждают её доступность для последующего исполнения, а один ответ на открытый кейс даёт только парную диагностику, без оценки стабильности или пригодности для аттестации. Неблокирующие замечания: до запуска заморозить SHA-256 весов и набора, сборку, шаблон, параметры семплирования и контекста, версии исходной линии, одинаковый набор инструментов либо их отключение, лимиты и правила учёта тайм-аутов. Выдавать сценарии без эталонных ответов, а оценки считать по заранее зафиксированной рубрике. Пиковый RSS и CPU измерять для локального процесса и исполнителя, удалённые метрики провайдера без телеметрии обозначать неизвестными. При отсутствии правомерно полученного локального файла или сопоставимой исходной линии оформить BLOCKED с таблицей доказательств, как предусмотрено предложением.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "65f0570:trading_lab/results/council/003-meeting-agenda.md",
+        "65f0570:trading_lab/PROJECT_GATES.md",
+        "65f0570:trading_lab/council/qualification/README.md",
+        "https://github.com/QwenLM/qwenlm.github.io/blob/1f89f8c81adb85e3808f9cc15180ab1fdacbb900/content/blog/qwen2.5-coder-family/index.md",
+        "https://github.com/QwenLM/Qwen2.5-Coder/blob/d5ead97fea36bca3744e1a4c49e882f6fa2f406a/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/LICENSE",
+        "https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/tools/cli/README.md",
+        "https://github.com/ollama/ollama/blob/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb/docs/faq.mdx",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/how-tos/set-up-budgets.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md",
+        "https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md",
+        "https://github.com/googleapis/python-genai/blob/ea7aaf659be334c2754b8faecf1836690e8cadfc/README.md",
+        "https://github.com/groq/groq-python/blob/55066d94acca028c3cb74e050f2711b80ade6298/README.md",
+        "/sys/fs/cgroup/cpu.max",
+        "/sys/fs/cgroup/memory.max"
+      ],
+      "objections": [],
+      "batch": 3,
+      "agent_name": "/root/m003_q2_i_arch"
+    },
+    {
+      "role": "critic",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю проверку вариантов и один ограниченный пилот с предусмотренным BLOCKED. На доступной VM 32 ГиБ по cgroup, квота 4 CPU и около 55 ГиБ свободного диска. Найден локальный GGUF Qwen3.5-2B от Unsloth размером 1 280 835 840 байт (SHA-256 aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223). Хеш локального архива llama.cpp b13120 совпал с опубликованным релизом, лицензия MIT. GGUF указывает Apache-2.0, но издатель отсылает к лицензии при весах, а карточку точного артефакта и его исходный хеш проверить не удалось. Практическая скорость неизвестна. gpt-oss-20b имеет подтверждённую издателем Apache-2.0 и заявленные 16 ГБ памяти для MXFP4, но наличие весов и производительность на этой VM не подтверждены. Локальный вариант экономит внешнюю квоту, требует CPU, места на диске и времени на поддержку. Локальный Python подходит для детерминированных расчётов, стандартный GitHub Actions уже прошёл офлайн-проверку и бесплатен для вычислений в публичном репозитории. Платные раннеры, артефакты и кэши требуют отдельной проверки. GitHub Models закрыт с 30 июля 2026 года. Groq и Gemini требуют ключ, а актуальные география, квота конкретного аккаунта, условия обработки данных и защита от списаний не установлены. Документация Gemini показывает сохранение Interactions по умолчанию даже на бесплатном тарифе. Остатки Codex/Work из повестки не измеряют цену ответа. Ограничения сравнения: одинаковые задания при доступном только Codex терминале сравнивают разные наборы инструментов, а доступ к публичным эталонам позволяет получить ответ без решения. Неблокирующее замечание для исполнения: выдавать только условия задач в изолированных контекстах с одинаковым набором инструментов, фиксировать версии и лимиты, учитывать тайм-ауты и указывать только наблюдаемые CPU/RSS. Один ответ на каждый открытый кейс позволяет провести первичную диагностику, а для вывода о надёжности потребуются повторения и независимые задания. Допуск именно этих весов и сопоставимая исходная линия в этом туре не подтверждены, поэтому вычислительная часть до подтверждения остаётся BLOCKED.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "65f0570:trading_lab/results/council/003-meeting-agenda.md",
+        "65f0570:trading_lab/council/qualification/README.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md",
+        "trading_lab/runs/local-model/qwen.gguf",
+        "https://github.com/QwenLM/Qwen3.5/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#license-agreement",
+        "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13120",
+        "https://github.com/ggml-org/llama.cpp/blob/b13120/LICENSE",
+        "https://github.com/openai/gpt-oss/blob/d21f34ec3c1ede813adfbd83f07d2ad2eec7ff02/README.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+        "https://github.com/github/docs/blob/3363b628fcf4ff0bb946e782a1f2ae9294bb0ddd/content/github-models/index.md",
+        "https://github.com/groq/groq-python/blob/c715235057bec9580b3d9175fcf5cb67406c2296/README.md",
+        "https://github.com/google-gemini/gemini-skills/blob/51c20d4c99704575a8c801fe4524376270461ffc/skills/gemini-api-dev/SKILL.md#important-additional-notes",
+        "https://github.com/openai/codex/blob/39a2438d16514d0d6f88105d17b0f747994af487/README.md#using-codex-with-your-chatgpt-plan"
+      ],
+      "objections": [],
+      "batch": 3,
+      "agent_name": "/root/m003_q2_i_critic"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "initial",
+    "batch": 3,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "news",
+        "agent_name": "/root/m003_q2_i_news",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "architect",
+        "agent_name": "/root/m003_q2_i_arch",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "critic",
+        "agent_name": "/root/m003_q2_i_critic",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q2_i_news": "running",
+          "/root/m003_q2_i_arch": "running",
+          "/root/m003_q2_i_critic": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_news",
+        "payload": "{\n  \"role\": \"news\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Поддерживаю проверку источников и один офлайн-бенчмарк в пределах 60 минут и 0 ₽. Условия допуска и предусмотренный BLOCKED достаточны. По первичным источникам, прочитанным 12.12.2026 UTC, llama.cpp имеет MIT, а автор Qwen3 заявляет Apache 2.0 для открытых весов. Это кандидат на локальную проверку конкретной ревизии файла и её требований к памяти и диску. GitHub подтверждает бесплатное вычисление на стандартных раннерах публичных репозиториев и отдельный учёт хранения и перерасхода. Вариант применим для Python в рамках работы над связанным проектом и с учётом правил доступа GitHub. Google различает бесплатный доступ к Gemini CLI через Code Assist, неоплачиваемый Gemini API и временный Vertex Express, с разными условиями доступа и обработки данных. SDK Groq и OpenRouter документируют доступ по ключу, а Codex поддерживает вход через действующий план ChatGPT. Ограничения проверки. Прямые страницы условий, географии и тарифов внешних LLM были недоступны из среды, поэтому геодопуск, режим хранения и обучения, остатки квот и исключение платного перерасхода для конкретного аккаунта остаются неизвестными. Лицензия конкретного файла весов, доступные ресурсы оборудования и сопоставимая исходная линия не подтверждены. Один ответ на кейс даёт пилотную оценку качества. Неблокирующее замечание. В отчёте стоит фиксировать дату и область применимости каждого правила, различая юрисдикцию пользователя, регион обработки и фактическую доступность аккаунта. Использовать сопоставимую исходную линию Codex/Work в пределах запрета внешних вызовов, при её отсутствии указать BLOCKED.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"65f0570:trading_lab/results/council/003/sources.md\",\n    \"65f0570:trading_lab/results/council/003-meeting-agenda.md\",\n    \"65f0570:trading_lab/PROJECT_GATES.md\",\n    \"https://github.com/ggml-org/llama.cpp/blob/master/LICENSE\",\n    \"https://github.com/QwenLM/Qwen3#license-agreement\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://github.com/github/docs/blob/main/data/reusables/billing/compute-allowance-model.md\",\n    \"https://github.com/github/docs/blob/main/data/reusables/billing/default-over-quota-behavior.md\",\n    \"https://github.com/github/docs/blob/main/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md#actions\",\n    \"https://github.com/github/docs/blob/main/content/site-policy/other-site-policies/github-and-trade-controls.md\",\n    \"https://github.com/google-gemini/gemini-cli/blob/main/docs/resources/quota-and-pricing.md\",\n    \"https://github.com/google-gemini/gemini-cli/blob/main/docs/resources/tos-privacy.md\",\n    \"https://github.com/groq/groq-python\",\n    \"https://github.com/OpenRouterTeam/typescript-sdk\",\n    \"https://github.com/openai/codex#using-codex-with-your-chatgpt-plan\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_arch",
+        "payload": "{\n  \"role\": \"architect\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю ограниченное поручение с выходом BLOCKED при недоказанном допуске. Для CPU-пилота первый кандидат — официальный Qwen2.5-Coder-1.5B-Instruct-GGUF с 4-битным квантованием через llama.cpp (MIT): прямой CLI позволяет зафиксировать сборку и локальный файл без фонового сервиса. Вариант 7B требует больше памяти и времени, а его преимущество на этих задачах неизвестно. Ollama в локальном режиме упрощает эксплуатацию, но добавляет демон и требует фиксации манифеста модели и отключения облачных функций. В текущей VM наблюдались x86-64 с AVX2, квота 4 CPU, лимит cgroup 32 ГиБ и 55 ГиБ свободного диска, без видимых GPU. Это предварительно подходит для малой модели с коротким контекстом. Разработчик указывает Apache 2.0 для семейств 1.5B и 7B и публикует ссылки на GGUF, но конкретный файл и его условия через текущий канал не подтверждены. В проверенных каталогах веса и в PATH подходящий рантайм не обнаружены. Запуск сейчас не допущен.\\n\\nGitHub Actions уже выполнял офлайн-тесты проекта и подходит для связанных с репозиторием Python-задач. Стандартное вычисление в публичном репозитории бесплатно. Для частного нужны остаток и подтверждённая блокировка перерасхода, а платные раннеры, артефакты и кэши требуют отдельной проверки. Локальный Python или текущая среда Codex/Work позволяют оценить вычисления на тех же входах отдельно от LLM. Codex/Work служит доступной исходной средой, но остаток квоты, отсутствие платного перерасхода и фиксируемую модель для этого прогона ещё надо подтвердить. Первичные SDK Gemini и Groq подтверждают доступ по API-ключу, а страницы условий, географии, конфиденциальности и бесплатных лимитов оказались недоступны из этой VM (403 от сетевого прокси). Эти варианты остаются документарными кандидатами. Локальная схема требует однократной подготовки весов и рантайма, Actions — проверки параметров репозитория и контроля журналов, а внешние API — подтверждения допуска и квот собственника.\\n\\nОграничения исследования: модели не запускались, наблюдения о VM не подтверждают её доступность для последующего исполнения, а один ответ на открытый кейс даёт только парную диагностику, без оценки стабильности или пригодности для аттестации. Неблокирующие замечания: до запуска заморозить SHA-256 весов и набора, сборку, шаблон, параметры семплирования и контекста, версии исходной линии, одинаковый набор инструментов либо их отключение, лимиты и правила учёта тайм-аутов. Выдавать сценарии без эталонных ответов, а оценки считать по заранее зафиксированной рубрике. Пиковый RSS и CPU измерять для локального процесса и исполнителя, удалённые метрики провайдера без телеметрии обозначать неизвестными. При отсутствии правомерно полученного локального файла или сопоставимой исходной линии оформить BLOCKED с таблицей доказательств, как предусмотрено предложением.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"65f0570:trading_lab/results/council/003-meeting-agenda.md\",\n    \"65f0570:trading_lab/PROJECT_GATES.md\",\n    \"65f0570:trading_lab/council/qualification/README.md\",\n    \"https://github.com/QwenLM/qwenlm.github.io/blob/1f89f8c81adb85e3808f9cc15180ab1fdacbb900/content/blog/qwen2.5-coder-family/index.md\",\n    \"https://github.com/QwenLM/Qwen2.5-Coder/blob/d5ead97fea36bca3744e1a4c49e882f6fa2f406a/README.md\",\n    \"https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/LICENSE\",\n    \"https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/tools/cli/README.md\",\n    \"https://github.com/ollama/ollama/blob/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb/docs/faq.mdx\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/how-tos/set-up-budgets.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md\",\n    \"https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md\",\n    \"https://github.com/googleapis/python-genai/blob/ea7aaf659be334c2754b8faecf1836690e8cadfc/README.md\",\n    \"https://github.com/groq/groq-python/blob/55066d94acca028c3cb74e050f2711b80ade6298/README.md\",\n    \"/sys/fs/cgroup/cpu.max\",\n    \"/sys/fs/cgroup/memory.max\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_critic",
+        "payload": "{\n  \"role\": \"critic\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю проверку вариантов и один ограниченный пилот с предусмотренным BLOCKED. На доступной VM 32 ГиБ по cgroup, квота 4 CPU и около 55 ГиБ свободного диска. Найден локальный GGUF Qwen3.5-2B от Unsloth размером 1 280 835 840 байт (SHA-256 aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223). Хеш локального архива llama.cpp b13120 совпал с опубликованным релизом, лицензия MIT. GGUF указывает Apache-2.0, но издатель отсылает к лицензии при весах, а карточку точного артефакта и его исходный хеш проверить не удалось. Практическая скорость неизвестна. gpt-oss-20b имеет подтверждённую издателем Apache-2.0 и заявленные 16 ГБ памяти для MXFP4, но наличие весов и производительность на этой VM не подтверждены. Локальный вариант экономит внешнюю квоту, требует CPU, места на диске и времени на поддержку. Локальный Python подходит для детерминированных расчётов, стандартный GitHub Actions уже прошёл офлайн-проверку и бесплатен для вычислений в публичном репозитории. Платные раннеры, артефакты и кэши требуют отдельной проверки. GitHub Models закрыт с 30 июля 2026 года. Groq и Gemini требуют ключ, а актуальные география, квота конкретного аккаунта, условия обработки данных и защита от списаний не установлены. Документация Gemini показывает сохранение Interactions по умолчанию даже на бесплатном тарифе. Остатки Codex/Work из повестки не измеряют цену ответа. Ограничения сравнения: одинаковые задания при доступном только Codex терминале сравнивают разные наборы инструментов, а доступ к публичным эталонам позволяет получить ответ без решения. Неблокирующее замечание для исполнения: выдавать только условия задач в изолированных контекстах с одинаковым набором инструментов, фиксировать версии и лимиты, учитывать тайм-ауты и указывать только наблюдаемые CPU/RSS. Один ответ на каждый открытый кейс позволяет провести первичную диагностику, а для вывода о надёжности потребуются повторения и независимые задания. Допуск именно этих весов и сопоставимая исходная линия в этом туре не подтверждены, поэтому вычислительная часть до подтверждения остаётся BLOCKED.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"65f0570:trading_lab/results/council/003-meeting-agenda.md\",\n    \"65f0570:trading_lab/council/qualification/README.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"trading_lab/runs/local-model/qwen.gguf\",\n    \"https://github.com/QwenLM/Qwen3.5/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#license-agreement\",\n    \"https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13120\",\n    \"https://github.com/ggml-org/llama.cpp/blob/b13120/LICENSE\",\n    \"https://github.com/openai/gpt-oss/blob/d21f34ec3c1ede813adfbd83f07d2ad2eec7ff02/README.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://github.com/github/docs/blob/3363b628fcf4ff0bb946e782a1f2ae9294bb0ddd/content/github-models/index.md\",\n    \"https://github.com/groq/groq-python/blob/c715235057bec9580b3d9175fcf5cb67406c2296/README.md\",\n    \"https://github.com/google-gemini/gemini-skills/blob/51c20d4c99704575a8c801fe4524376270461ffc/skills/gemini-api-dev/SKILL.md#important-additional-notes\",\n    \"https://github.com/openai/codex/blob/39a2438d16514d0d6f88105d17b0f747994af487/README.md#using-codex-with-your-chatgpt-plan\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q2_i_news": "completed",
+          "/root/m003_q2_i_arch": "completed",
+          "/root/m003_q2_i_critic": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

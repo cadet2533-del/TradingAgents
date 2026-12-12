@@ -1,0 +1,141 @@
+{
+  "question": "q2",
+  "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+  "ballots": [
+    {
+      "role": "risk",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Поддерживаю одноразовый офлайн-пилот с бюджетом 0 ₽. В текущей среде лимит RAM 32 ГиБ, квота CPU эквивалентна 4 ядрам и свободно около 55 ГиБ диска. Qwen3-1.7B GGUF с llama.cpp — кандидат: разработчик указывает Apache 2.0 для открытых весов, лицензия рантайма MIT. Файл конкретной ревизии, его лицензию и SHA-256, наличие рантайма и пиковый RSS ещё предстоит подтвердить. До допуска зафиксировать входы, версии, инструменты, параметры генерации и рубрику, исключить доступ к ключам ответов и секретам, отключить сеть и платный резерв. Общий дедлайн 60 минут и тайм-ауты кейсов должны прекращать процессы, включая дочерние, без повторного ответа. Тайм-ауты, пропуски и критические ошибки учитывать в отчёте. При отсутствии доказанных весов, квоты или сопоставимой линии Codex/Work — BLOCKED с перечнем пробелов. Остатки квот из повестки не подтверждают будущую доступность, отсутствие перерасхода или расход токенов. Сопоставимую линию можно взять из уже имеющихся артефактов только при совпадении зафиксированных условий.\n\nGitHub Actions уже прошёл офлайн-проверку как исполнитель Python: стандартное вычисление в публичном репозитории бесплатно, для пилота использовались задачи без cache и artifacts, новая VM выдаётся на job. Применимость торговых ограничений GitHub и публичность журналов нужно учесть до любого дальнейшего использования. Для коротких Python-задач доступна и текущая локальная среда. Облачный LLM Cloudflare Workers AI документирует 10 000 Neurons в сутки и отказ сверх лимита на Workers Free, платный план тарифицирует перерасход. REST требует аккаунт и токен. Для обычного stateless inference заявлено отсутствие удержания входов и выходов после обработки с оговорками для логов, функций с хранением и правовых исключений. Операционные метаданные могут сохраняться. Географию, договорные условия и доступность Free для собственника здесь подтвердить не удалось. Условия Gemini/Groq из этой среды недоступны. Эти варианты остаются предметом документального сравнения, внешний inference исключён. Один ответ на открытый кейс даёт диагностический снимок качества и сбоев. Рыночные контрольные окна, торговый NO-GO и статусы G0–G5 сохраняются.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "6d665e1:trading_lab/results/council/003-meeting-agenda.md",
+        "trading_lab/PROJECT_GATES.md",
+        "trading_lab/council/qualification/README.md",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md",
+        "https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca",
+        "https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/site-policy/other-site-policies/github-and-trade-controls.md",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/get-started/rest-api.mdx"
+      ],
+      "objections": [],
+      "batch": 4,
+      "agent_name": "/root/m003_q2_i_risk"
+    },
+    {
+      "role": "data",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Поддерживаю проверку и один ограниченный пилот с предусмотренным исходом BLOCKED. Локальный CPU-вариант позволяет выполнить инференс без передачи заданий провайдеру. Кандидат — Qwen3-1.7B-GGUF издателя Qwen с llama.cpp (MIT). Qwen заявляет Apache 2.0 для открытых весов. Hugging Face вернул 403 из этой среды, поэтому лицензия, ревизия и SHA-256 конкретного GGUF ещё не подтверждены. SmolLM2-1.7B-Instruct имеет опубликованные издателем конфигурацию предобучения и сценарии оценки, но к файлам весов также нет подтверждённого доступа. Здесь измерены лимит 32 GiB RAM, 55 GiB свободного диска и CPU-квота 4 ядра. Это замер ресурсов, скорость инференса неизвестна. Локальный Python уже доступен. Стандартные GitHub Actions пригодны для проверок Python, связанных с репозиторием. Публичный стандартный раннер бесплатен, приватные квоты и хранилище учитываются отдельно, при настроенной оплате нужен подтверждённый жёсткий стоп. Cloudflare Workers Free публикует 10 000 Neurons в сутки и отказ при исчерпании, требует аккаунт и токен. Для стандартного инференса Cloudflare заявляет отсутствие обучения на запросах и отсутствие хранения содержимого после обработки с оговорёнными исключениями. Применимость условий к региону и аккаунту не подтверждена. Текущие условия Gemini и Groq независимо не подтверждены, прямой доступ к документации вернул 403. Действующий Codex/Work годится как исходная линия при подтверждённых остатке квоты и сопоставимом режиме. Стабильная бесплатная квота и качество моделей не установлены. Ограничения: один ответ на кейс даёт результат только для выбранных конфигураций и задач. Открытые описания предобучения не доказывают независимость публичных кейсов от обучающих данных. Неблокирующее замечание: зафиксировать новые синтетические кейсы, хеши, рубрику и ожидаемые ответы до запуска, оставив ответы вне запросов. CPU/RSS указывать для измеряемых процессов, а недоступные ресурсы хостинга помечать как неизвестные.",
+      "evidence": [
+        "trading_lab/results/council/003/q2-proposal.txt",
+        "trading_lab/results/council/003-meeting-agenda.md",
+        "trading_lab/PROJECT_GATES.md",
+        "https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement",
+        "https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/Qwen3_Technical_Report.pdf",
+        "https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca",
+        "https://github.com/huggingface/smollm/blob/438be18dae658a638f3a6976fdf5190bb6d68619/text/pretraining/smollm2/config_smollm2_1B.yaml",
+        "https://github.com/huggingface/smollm/blob/438be18dae658a638f3a6976fdf5190bb6d68619/text/evaluation/smollm2/README.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+        "https://docs.github.com/en/billing/how-tos/set-up-budgets",
+        "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/get-started/rest-api.mdx",
+        "https://github.com/openai/codex#using-codex-with-your-chatgpt-plan"
+      ],
+      "objections": [],
+      "batch": 4,
+      "agent_name": "/root/m003_q2_i_data"
+    },
+    {
+      "role": "economist",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю инвентаризацию и один ограниченный тест с бюджетом 0 ₽. Для Python уже доступны текущая среда (Python 3.12.14) и проверенный стандартный GitHub Actions для открытых задач. Публичность репозитория подтверждена API, прежний офлайн-job завершился успешно. У GitHub стандартное вычисление в публичном репозитории бесплатно. У частного репозитория 60 минут стандартного Linux по опубликованной ставке соответствуют $0,36 из месячного лимита вычислений или к оплате после его исчерпания. Хранилище учитывается отдельно. При наличии платёжного метода нужен подтверждённый жёсткий запрет перерасхода для применимых статей.\n\nДля LLM приоритетен офлайн CPU-тест Qwen2.5-1.5B-Instruct GGUF с llama.cpp. Издатель указывает Apache 2.0 для модели этого размера, лицензия рантайма MIT. В текущей среде около 32 ГиБ доступной RAM, 55 ГиБ свободного диска и потолок CPU в 4 ядра по cgroup. Веса в рабочей области и установленный рантайм не обнаружены. Конкретный файл весов, его лицензия, хеш, скорость и сопоставимая исходная линия остаются неподтверждёнными. Объявленный в предложении BLOCKED покрывает этот случай. Для Codex/Work проценты недельной и пятичасовой квот считаются отдельно. Наблюдавшееся исчерпание пятичасовой квоты означает риск ожидания, точный расход токенов и остаток перед запуском неизвестны.\n\nУ Cloudflare Workers AI опубликованы 10 000 Neurons в сутки и отдельно 300 запросов в минуту для обычной генерации. На Workers Free превышение дневного лимита приводит к ошибке. Нужны аккаунт и токен. Для стандартного инференса заявлено отсутствие удержания запросов и ответов с оговорками для функций с хранением и предусмотренных исключений. Географический допуск и квота конкретного аккаунта не подтверждены. Hugging Face Inference Providers по актуальной документации даёт Free Users ноль включённых кредитов. У Gemini издатель подтверждает бесплатный уровень отдельных моделей, но регион, действующие лимиты и правила обработки данных проверить не удалось.\n\nОграничения оценки: инференс не проводился. Один ответ на кейс даст ориентир по выбранной конфигурации и открытым задачам. Неблокирующее замечание: зафиксировать общий дедлайн 60 минут, отдельно учесть подготовку и ручные минуты собственника. Локальный вариант переносит работу на подготовку весов и рантайма, внешний API потребовал бы администрирования доступа, текущая исходная линия расходует общую квоту совета.",
+      "evidence": [
+        "trading_lab/results/council/003/q2-proposal.txt",
+        "trading_lab/results/council/003-meeting-agenda.md",
+        "trading_lab/PROJECT_GATES.md",
+        "trading_lab/results/intelligence/pilot002/actions/README.md",
+        "https://api.github.com/repos/cadet2533-del/TradingAgents",
+        "https://api.github.com/repos/cadet2533-del/TradingAgents/actions/runs/48835773653",
+        "https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/concepts/product-billing/github-actions.md",
+        "https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/how-tos/set-up-budgets.md",
+        "https://github.com/QwenLM/Qwen2.5/blob/2abc0f3243e20cf45b6a3ab60308db701c0c3111/README.md",
+        "https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/LICENSE",
+        "/sys/fs/cgroup/cpu.max",
+        "https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/limits.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx",
+        "https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/get-started/rest-api.mdx",
+        "https://github.com/huggingface/hub-docs/blob/7f4d4e02e77698eb4b29a10846d4a0be4e0875c8/docs/inference-providers/pricing.md",
+        "https://github.com/google-gemini/cookbook/blob/6f2a1942ed3abebb33f8cb74824c38646af01575/README.md"
+      ],
+      "objections": [],
+      "batch": 4,
+      "agent_name": "/root/m003_q2_i_econ"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "initial",
+    "batch": 4,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "risk",
+        "agent_name": "/root/m003_q2_i_risk",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "data",
+        "agent_name": "/root/m003_q2_i_data",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "economist",
+        "agent_name": "/root/m003_q2_i_econ",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q2_i_risk": "running",
+          "/root/m003_q2_i_data": "running",
+          "/root/m003_q2_i_econ": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_risk",
+        "payload": "{\n  \"role\": \"risk\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Поддерживаю одноразовый офлайн-пилот с бюджетом 0 ₽. В текущей среде лимит RAM 32 ГиБ, квота CPU эквивалентна 4 ядрам и свободно около 55 ГиБ диска. Qwen3-1.7B GGUF с llama.cpp — кандидат: разработчик указывает Apache 2.0 для открытых весов, лицензия рантайма MIT. Файл конкретной ревизии, его лицензию и SHA-256, наличие рантайма и пиковый RSS ещё предстоит подтвердить. До допуска зафиксировать входы, версии, инструменты, параметры генерации и рубрику, исключить доступ к ключам ответов и секретам, отключить сеть и платный резерв. Общий дедлайн 60 минут и тайм-ауты кейсов должны прекращать процессы, включая дочерние, без повторного ответа. Тайм-ауты, пропуски и критические ошибки учитывать в отчёте. При отсутствии доказанных весов, квоты или сопоставимой линии Codex/Work — BLOCKED с перечнем пробелов. Остатки квот из повестки не подтверждают будущую доступность, отсутствие перерасхода или расход токенов. Сопоставимую линию можно взять из уже имеющихся артефактов только при совпадении зафиксированных условий.\\n\\nGitHub Actions уже прошёл офлайн-проверку как исполнитель Python: стандартное вычисление в публичном репозитории бесплатно, для пилота использовались задачи без cache и artifacts, новая VM выдаётся на job. Применимость торговых ограничений GitHub и публичность журналов нужно учесть до любого дальнейшего использования. Для коротких Python-задач доступна и текущая локальная среда. Облачный LLM Cloudflare Workers AI документирует 10 000 Neurons в сутки и отказ сверх лимита на Workers Free, платный план тарифицирует перерасход. REST требует аккаунт и токен. Для обычного stateless inference заявлено отсутствие удержания входов и выходов после обработки с оговорками для логов, функций с хранением и правовых исключений. Операционные метаданные могут сохраняться. Географию, договорные условия и доступность Free для собственника здесь подтвердить не удалось. Условия Gemini/Groq из этой среды недоступны. Эти варианты остаются предметом документального сравнения, внешний inference исключён. Один ответ на открытый кейс даёт диагностический снимок качества и сбоев. Рыночные контрольные окна, торговый NO-GO и статусы G0–G5 сохраняются.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\n    \"6d665e1:trading_lab/results/council/003-meeting-agenda.md\",\n    \"trading_lab/PROJECT_GATES.md\",\n    \"trading_lab/council/qualification/README.md\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca\",\n    \"https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/site-policy/other-site-policies/github-and-trade-controls.md\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/get-started/rest-api.mdx\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_data",
+        "payload": "{\n  \"role\": \"data\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Поддерживаю проверку и один ограниченный пилот с предусмотренным исходом BLOCKED. Локальный CPU-вариант позволяет выполнить инференс без передачи заданий провайдеру. Кандидат — Qwen3-1.7B-GGUF издателя Qwen с llama.cpp (MIT). Qwen заявляет Apache 2.0 для открытых весов. Hugging Face вернул 403 из этой среды, поэтому лицензия, ревизия и SHA-256 конкретного GGUF ещё не подтверждены. SmolLM2-1.7B-Instruct имеет опубликованные издателем конфигурацию предобучения и сценарии оценки, но к файлам весов также нет подтверждённого доступа. Здесь измерены лимит 32 GiB RAM, 55 GiB свободного диска и CPU-квота 4 ядра. Это замер ресурсов, скорость инференса неизвестна. Локальный Python уже доступен. Стандартные GitHub Actions пригодны для проверок Python, связанных с репозиторием. Публичный стандартный раннер бесплатен, приватные квоты и хранилище учитываются отдельно, при настроенной оплате нужен подтверждённый жёсткий стоп. Cloudflare Workers Free публикует 10 000 Neurons в сутки и отказ при исчерпании, требует аккаунт и токен. Для стандартного инференса Cloudflare заявляет отсутствие обучения на запросах и отсутствие хранения содержимого после обработки с оговорёнными исключениями. Применимость условий к региону и аккаунту не подтверждена. Текущие условия Gemini и Groq независимо не подтверждены, прямой доступ к документации вернул 403. Действующий Codex/Work годится как исходная линия при подтверждённых остатке квоты и сопоставимом режиме. Стабильная бесплатная квота и качество моделей не установлены. Ограничения: один ответ на кейс даёт результат только для выбранных конфигураций и задач. Открытые описания предобучения не доказывают независимость публичных кейсов от обучающих данных. Неблокирующее замечание: зафиксировать новые синтетические кейсы, хеши, рубрику и ожидаемые ответы до запуска, оставив ответы вне запросов. CPU/RSS указывать для измеряемых процессов, а недоступные ресурсы хостинга помечать как неизвестные.\",\n  \"evidence\": [\n    \"trading_lab/results/council/003/q2-proposal.txt\",\n    \"trading_lab/results/council/003-meeting-agenda.md\",\n    \"trading_lab/PROJECT_GATES.md\",\n    \"https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/README.md#license-agreement\",\n    \"https://github.com/QwenLM/Qwen3/blob/7a2f61ffc7a20d47efcd2bf97f6f2bf52729042e/Qwen3_Technical_Report.pdf\",\n    \"https://api.github.com/repos/ggml-org/llama.cpp/git/blobs/e7dca554bcb802f98408383a864404e3aa4eacca\",\n    \"https://github.com/huggingface/smollm/blob/438be18dae658a638f3a6976fdf5190bb6d68619/text/pretraining/smollm2/config_smollm2_1B.yaml\",\n    \"https://github.com/huggingface/smollm/blob/438be18dae658a638f3a6976fdf5190bb6d68619/text/evaluation/smollm2/README.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://docs.github.com/en/billing/how-tos/set-up-budgets\",\n    \"https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/get-started/rest-api.mdx\",\n    \"https://github.com/openai/codex#using-codex-with-your-chatgpt-plan\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q2_i_econ",
+        "payload": "{\n  \"role\": \"economist\",\n  \"proposal_sha256\": \"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю инвентаризацию и один ограниченный тест с бюджетом 0 ₽. Для Python уже доступны текущая среда (Python 3.12.14) и проверенный стандартный GitHub Actions для открытых задач. Публичность репозитория подтверждена API, прежний офлайн-job завершился успешно. У GitHub стандартное вычисление в публичном репозитории бесплатно. У частного репозитория 60 минут стандартного Linux по опубликованной ставке соответствуют $0,36 из месячного лимита вычислений или к оплате после его исчерпания. Хранилище учитывается отдельно. При наличии платёжного метода нужен подтверждённый жёсткий запрет перерасхода для применимых статей.\\n\\nДля LLM приоритетен офлайн CPU-тест Qwen2.5-1.5B-Instruct GGUF с llama.cpp. Издатель указывает Apache 2.0 для модели этого размера, лицензия рантайма MIT. В текущей среде около 32 ГиБ доступной RAM, 55 ГиБ свободного диска и потолок CPU в 4 ядра по cgroup. Веса в рабочей области и установленный рантайм не обнаружены. Конкретный файл весов, его лицензия, хеш, скорость и сопоставимая исходная линия остаются неподтверждёнными. Объявленный в предложении BLOCKED покрывает этот случай. Для Codex/Work проценты недельной и пятичасовой квот считаются отдельно. Наблюдавшееся исчерпание пятичасовой квоты означает риск ожидания, точный расход токенов и остаток перед запуском неизвестны.\\n\\nУ Cloudflare Workers AI опубликованы 10 000 Neurons в сутки и отдельно 300 запросов в минуту для обычной генерации. На Workers Free превышение дневного лимита приводит к ошибке. Нужны аккаунт и токен. Для стандартного инференса заявлено отсутствие удержания запросов и ответов с оговорками для функций с хранением и предусмотренных исключений. Географический допуск и квота конкретного аккаунта не подтверждены. Hugging Face Inference Providers по актуальной документации даёт Free Users ноль включённых кредитов. У Gemini издатель подтверждает бесплатный уровень отдельных моделей, но регион, действующие лимиты и правила обработки данных проверить не удалось.\\n\\nОграничения оценки: инференс не проводился. Один ответ на кейс даст ориентир по выбранной конфигурации и открытым задачам. Неблокирующее замечание: зафиксировать общий дедлайн 60 минут, отдельно учесть подготовку и ручные минуты собственника. Локальный вариант переносит работу на подготовку весов и рантайма, внешний API потребовал бы администрирования доступа, текущая исходная линия расходует общую квоту совета.\",\n  \"evidence\": [\n    \"trading_lab/results/council/003/q2-proposal.txt\",\n    \"trading_lab/results/council/003-meeting-agenda.md\",\n    \"trading_lab/PROJECT_GATES.md\",\n    \"trading_lab/results/intelligence/pilot002/actions/README.md\",\n    \"https://api.github.com/repos/cadet2533-del/TradingAgents\",\n    \"https://api.github.com/repos/cadet2533-del/TradingAgents/actions/runs/48835773653\",\n    \"https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/concepts/product-billing/github-actions.md\",\n    \"https://github.com/github/docs/blob/9fb65586695730468eb620cc391d312f00094793/content/billing/how-tos/set-up-budgets.md\",\n    \"https://github.com/QwenLM/Qwen2.5/blob/2abc0f3243e20cf45b6a3ab60308db701c0c3111/README.md\",\n    \"https://github.com/ggml-org/llama.cpp/blob/87fc32a540247fdf74e0f34ed534b6790ed2501b/LICENSE\",\n    \"/sys/fs/cgroup/cpu.max\",\n    \"https://github.com/openai/codex/blob/cc02805fc5bdf6690c3aae14678d5785c55909f8/README.md\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/pricing.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/limits.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/platform/data-usage.mdx\",\n    \"https://github.com/cloudflare/cloudflare-docs/blob/20c06b14484f244cb563ce8a4dcff52f549c95da/src/content/docs/workers-ai/get-started/rest-api.mdx\",\n    \"https://github.com/huggingface/hub-docs/blob/7f4d4e02e77698eb4b29a10846d4a0be4e0875c8/docs/inference-providers/pricing.md\",\n    \"https://github.com/google-gemini/cookbook/blob/6f2a1942ed3abebb33f8cb74824c38646af01575/README.md\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q2_i_risk": "completed",
+          "/root/m003_q2_i_data": "completed",
+          "/root/m003_q2_i_econ": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

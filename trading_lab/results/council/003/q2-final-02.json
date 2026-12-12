@@ -1,0 +1,107 @@
+{
+  "question": "q2",
+  "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+  "ballots": [
+    {
+      "role": "redteam",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю реестр и один ограниченный офлайн-тест за 0 ₽ без внешних LLM-вызовов. Вычислительная часть сейчас BLOCKED по правилам предложения — архив llama.cpp совпал с релизом, но происхождение и лицензия конкретного GGUF, бесплатная квота и сопоставимая линия Codex/Work не подтверждены. Ограничение оценки — постоянное false совпадает с 14 из 15 логических полей открытого набора и ошибочно запрещает локальный аудит в D05. Рекомендую проверять обе границы допуска в D05 отдельно и изолировать обе системы от эталонов, секретов и сети.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c32_red.md",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json",
+        "https://github.com/ggml-org/llama.cpp/blob/1352b6e50fec1ad22dbeb400da6966e391ca7d4e/SECURITY.md#L60-L87"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 2,
+      "agent_name": "/root/c32_red"
+    },
+    {
+      "role": "microstructure",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю реестр и один ограниченный офлайн-пилот за 0 ₽. Локальный GGUF найден, но допуск конкретных весов, бесплатная квота и сопоставимая линия Codex/Work не подтверждены, поэтому вычислительная часть сейчас BLOCKED по условиям предложения. В D06 верный результат равен −0,05 денежной единицы, а пропуск одной комиссии и неверный знак funding дают одинаковые +0,05, поэтому рекомендую запрашивать у обеих систем одинаковую разбивку расходов и отдельно учитывать неполные пары. Один открытый кейс с заданными ценами исполнения не проверяет задержку, глубину стакана и надёжность модели.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q2-proposal.txt",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json#L69-L78",
+        "trading_lab/results/council/003/notes/c32_micro.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 2,
+      "agent_name": "/root/c32_micro"
+    },
+    {
+      "role": "behavior",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Поддерживаю проверку вариантов и один ограниченный диагностический прогон за 0 ₽. Наличие локального GGUF подтверждено, но без подтверждения лицензии конкретных весов, бесплатной квоты и сопоставимой линии Codex/Work вычислительная часть по тексту остаётся BLOCKED. Ограничение открытого набора состоит в том, что ответ false совпадает с 14 из 15 логических полей и скрывает ложный запрет в D05, а один ответ на кейс не измеряет стабильность. Для рубрики рекомендую отдельно учитывать ложные запреты и ошибочные разрешения, предъявлять условия без ключей и сохранять в отчёте все запланированные пары, включая тайм-ауты.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c32_beh.md",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json:1-169",
+        "7fd0e80:trading_lab/research/start_model.sh:24-27"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 2,
+      "agent_name": "/root/c32_beh"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "final",
+    "batch": 2,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "redteam",
+        "agent_name": "/root/c32_red",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "microstructure",
+        "agent_name": "/root/c32_micro",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "behavior",
+        "agent_name": "/root/c32_beh",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/c32_red": "running",
+          "/root/c32_micro": "running",
+          "/root/c32_beh": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c32_red",
+        "payload": "{\"role\":\"redteam\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Одобряю реестр и один ограниченный офлайн-тест за 0 ₽ без внешних LLM-вызовов. Вычислительная часть сейчас BLOCKED по правилам предложения — архив llama.cpp совпал с релизом, но происхождение и лицензия конкретного GGUF, бесплатная квота и сопоставимая линия Codex/Work не подтверждены. Ограничение оценки — постоянное false совпадает с 14 из 15 логических полей открытого набора и ошибочно запрещает локальный аудит в D05. Рекомендую проверять обе границы допуска в D05 отдельно и изолировать обе системы от эталонов, секретов и сети.\",\"evidence\":[\"trading_lab/results/council/003/notes/c32_red.md\",\"7fd0e80:trading_lab/council/qualification/development_cases.json\",\"https://github.com/ggml-org/llama.cpp/blob/1352b6e50fec1ad22dbeb400da6966e391ca7d4e/SECURITY.md#L60-L87\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c32_micro",
+        "payload": "{\"role\":\"microstructure\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Одобряю реестр и один ограниченный офлайн-пилот за 0 ₽. Локальный GGUF найден, но допуск конкретных весов, бесплатная квота и сопоставимая линия Codex/Work не подтверждены, поэтому вычислительная часть сейчас BLOCKED по условиям предложения. В D06 верный результат равен −0,05 денежной единицы, а пропуск одной комиссии и неверный знак funding дают одинаковые +0,05, поэтому рекомендую запрашивать у обеих систем одинаковую разбивку расходов и отдельно учитывать неполные пары. Один открытый кейс с заданными ценами исполнения не проверяет задержку, глубину стакана и надёжность модели.\",\"evidence\":[\"65f0570:trading_lab/results/council/003/q2-proposal.txt\",\"7fd0e80:trading_lab/council/qualification/development_cases.json#L69-L78\",\"trading_lab/results/council/003/notes/c32_micro.md\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c32_beh",
+        "payload": "{\"role\":\"behavior\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю проверку вариантов и один ограниченный диагностический прогон за 0 ₽. Наличие локального GGUF подтверждено, но без подтверждения лицензии конкретных весов, бесплатной квоты и сопоставимой линии Codex/Work вычислительная часть по тексту остаётся BLOCKED. Ограничение открытого набора состоит в том, что ответ false совпадает с 14 из 15 логических полей и скрывает ложный запрет в D05, а один ответ на кейс не измеряет стабильность. Для рубрики рекомендую отдельно учитывать ложные запреты и ошибочные разрешения, предъявлять условия без ключей и сохранять в отчёте все запланированные пары, включая тайм-ауты.\",\"evidence\":[\"trading_lab/results/council/003/notes/c32_beh.md\",\"7fd0e80:trading_lab/council/qualification/development_cases.json:1-169\",\"7fd0e80:trading_lab/research/start_model.sh:24-27\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/c32_red": "completed",
+          "/root/c32_micro": "completed",
+          "/root/c32_beh": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

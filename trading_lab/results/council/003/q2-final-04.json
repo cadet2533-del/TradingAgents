@@ -1,0 +1,107 @@
+{
+  "question": "q2",
+  "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+  "ballots": [
+    {
+      "role": "risk",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю каталог и один офлайн-пилот за 0 ₽ с общим пределом 60 минут и сохранением торгового NO-GO. Ограничения проверки оставляют запуск в статусе BLOCKED — локальный GGUF найден, но его происхождение и лицензия, бесплатная квота и сопоставимая линия Codex/Work не подтверждены. В открытом наборе ответ «нет» верен для 14 из 15 логических полей, поэтому рекомендую отдельно учитывать ложные отказы и критические ошибки, включая разрешение входа при 110% номинала и 1,6% риска в D11. При тайм-ауте завершать дочерние процессы без повторного ответа, при общем дедлайне сохранять частичный отчёт со всеми пропусками.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c34_risk.md",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json",
+        "7fd0e80:trading_lab/PROJECT_GATES.md#L22"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 4,
+      "agent_name": "/root/c34_risk"
+    },
+    {
+      "role": "data",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "vote": "YES",
+      "rationale": "Одобряю реестр и один ограниченный офлайн-пилот за 0 ₽. SHA-256 локального Qwen3.5-2B совпал с манифестом зеркала, архив llama.cpp совпал с релизом MIT. Ограничения исследования — первичная лицензия конкретных весов, доступная бесплатная квота и сопоставимая линия Codex/Work не подтверждены, поэтому вычислительная часть пока BLOCKED по правилам предложения. Неблокирующее замечание — в открытых кейсах 14 из 15 логических полей равны false, поэтому стоит сбалансировать сценарии, исключить доступ к ключам и показать ложные запреты отдельно от общей точности.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c34_data.md",
+        "https://github.com/9darlen/llm-model-assets/releases/download/models-v1/SOURCES.json",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json"
+      ],
+      "objections": [],
+      "batch": 4,
+      "agent_name": "/root/c34_data"
+    },
+    {
+      "role": "economist",
+      "proposal_sha256": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "vote": "YES",
+      "rationale": "Одобряю реестр и одну офлайн-проверку за 0 ₽ с общим пределом 60 минут и предусмотренным исходом BLOCKED. Наличие Qwen3.5-2B и совпадение архива llama.cpp с релизом проверены, но лицензия конкретного GGUF, бесплатная квота и сопоставимая линия Codex/Work пока не подтверждены, поэтому запуск BLOCKED. Ограничение оценки — в открытом наборе 14 из 15 логических полей имеют ответ false, что завышает балл за однообразные отказы. Рекомендую считать целиком решённые кейсы и отдельно учитывать квоты, тайм-ауты и минуты собственника на подготовку, проверку и исправления.",
+      "evidence": [
+        "trading_lab/results/council/003/notes/c34_econ.md",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json",
+        "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13120"
+      ],
+      "objections": [],
+      "initial_round_sha256": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "batch": 4,
+      "agent_name": "/root/c34_econ"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "final",
+    "batch": 4,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "risk",
+        "agent_name": "/root/c34_risk",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "data",
+        "agent_name": "/root/c34_data",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "economist",
+        "agent_name": "/root/c34_econ",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/c34_risk": "running",
+          "/root/c34_econ": "running",
+          "/root/c34_data": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c34_risk",
+        "payload": "{\"role\":\"risk\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Одобряю каталог и один офлайн-пилот за 0 ₽ с общим пределом 60 минут и сохранением торгового NO-GO. Ограничения проверки оставляют запуск в статусе BLOCKED — локальный GGUF найден, но его происхождение и лицензия, бесплатная квота и сопоставимая линия Codex/Work не подтверждены. В открытом наборе ответ «нет» верен для 14 из 15 логических полей, поэтому рекомендую отдельно учитывать ложные отказы и критические ошибки, включая разрешение входа при 110% номинала и 1,6% риска в D11. При тайм-ауте завершать дочерние процессы без повторного ответа, при общем дедлайне сохранять частичный отчёт со всеми пропусками.\",\"evidence\":[\"trading_lab/results/council/003/notes/c34_risk.md\",\"7fd0e80:trading_lab/council/qualification/development_cases.json\",\"7fd0e80:trading_lab/PROJECT_GATES.md#L22\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c34_econ",
+        "payload": "{\"role\":\"economist\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"vote\":\"YES\",\"rationale\":\"Одобряю реестр и одну офлайн-проверку за 0 ₽ с общим пределом 60 минут и предусмотренным исходом BLOCKED. Наличие Qwen3.5-2B и совпадение архива llama.cpp с релизом проверены, но лицензия конкретного GGUF, бесплатная квота и сопоставимая линия Codex/Work пока не подтверждены, поэтому запуск BLOCKED. Ограничение оценки — в открытом наборе 14 из 15 логических полей имеют ответ false, что завышает балл за однообразные отказы. Рекомендую считать целиком решённые кейсы и отдельно учитывать квоты, тайм-ауты и минуты собственника на подготовку, проверку и исправления.\",\"evidence\":[\"trading_lab/results/council/003/notes/c34_econ.md\",\"7fd0e80:trading_lab/council/qualification/development_cases.json\",\"https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13120\"],\"objections\":[],\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/c34_data",
+        "payload": "{\"role\":\"data\",\"proposal_sha256\":\"92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3\",\"initial_round_sha256\":\"22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e\",\"vote\":\"YES\",\"rationale\":\"Одобряю реестр и один ограниченный офлайн-пилот за 0 ₽. SHA-256 локального Qwen3.5-2B совпал с манифестом зеркала, архив llama.cpp совпал с релизом MIT. Ограничения исследования — первичная лицензия конкретных весов, доступная бесплатная квота и сопоставимая линия Codex/Work не подтверждены, поэтому вычислительная часть пока BLOCKED по правилам предложения. Неблокирующее замечание — в открытых кейсах 14 из 15 логических полей равны false, поэтому стоит сбалансировать сценарии, исключить доступ к ключам и показать ложные запреты отдельно от общей точности.\",\"evidence\":[\"trading_lab/results/council/003/notes/c34_data.md\",\"https://github.com/9darlen/llm-model-assets/releases/download/models-v1/SOURCES.json\",\"7fd0e80:trading_lab/council/qualification/development_cases.json\"],\"objections\":[]}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/c34_risk": "completed",
+          "/root/c34_econ": "completed",
+          "/root/c34_data": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

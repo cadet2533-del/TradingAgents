@@ -1,0 +1,138 @@
+{
+  "question": "q1",
+  "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+  "ballots": [
+    {
+      "role": "redteam",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "initial_round_sha256": "3a90a03aa840bdbb6bd889d8a5d6c378b6ad7f7076528bedd31276a2c858707c",
+      "vote": "YES",
+      "rationale": "Одна офлайн-проверка одного бесплатного исполнителя на синтетике в пределах 90 минут работы, 15 минут вычислений и 0 ₽ оправдана. При отсутствии обязательного подтверждения пилот остаётся BLOCKED до S с передачей пакета собственнику. Однократное сетевое разрешение 8b274d4 остаётся неиспользованным. Прекращение экономит время проверки и оставляет пригодность источника открытым вопросом. Одноразовая схема в памяти требует отдельного решения, внешнего атомарного погашения запуска до первого запроса, независимого частичного отчёта, подтверждённого права чтения и проверки утечек через swap, core dump, логи и артефакты.\n\nОграничения исследования. Воспроизвёл 46 тестов с запретом сокетов. SIGKILL при синтетических часах подтвердил исходный дедлайн и учёт списания на прежнем диске. При восстановлении без журнала или со сменой boot ID код блокирует продолжение. Маркер запуска локальный, хеш журнала проверяет целостность, а удаление в ReceiptStore зависит от чтения. GitHub подтверждает бесплатное стандартное вычисление в публичном репозитории и новую VM на job. Подходящий бесплатный исполнитель, действующие права на чтение, хранение и публикацию, независимое удаление и доступность отчёта после утраты VM пока не подтверждены.\n\nНеблокирующее замечание. Проверить на синтетике сохранение S, S+25 и S+45, отклонение повторного старта и устаревшей валидной контрольной точки, учёт исходной попытки после сбоя и доступность последнего разрешённого отчёта извне. При выключенном процессе проверить удаление и временных файлов, и копий по исходному сроку от получения.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q1-proposal.txt",
+        "65f0570:trading_lab/results/council/003/sources.md#L5",
+        "7fd0e80:trading_lab/results/council/002-owner-execution-approval.md#L9",
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md#L35",
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md#L50-L57",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "7fd0e80:scripts/pilot002-offline.py",
+        "7fd0e80:trading_lab/intelligence/pilot002/journal.py#L25-L119",
+        "7fd0e80:trading_lab/intelligence/pilot002/runner.py#L99-L135",
+        "7fd0e80:trading_lab/intelligence/pilot002/runner.py#L279-L290",
+        "7fd0e80:trading_lab/intelligence/pilot002/test_pilot.py#L88-L142",
+        "7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L15-L67",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L27",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127-L136"
+      ],
+      "objections": [],
+      "batch": 2,
+      "agent_name": "/root/m003_q1_f_red"
+    },
+    {
+      "role": "microstructure",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "initial_round_sha256": "3a90a03aa840bdbb6bd889d8a5d6c378b6ad7f7076528bedd31276a2c858707c",
+      "vote": "YES",
+      "rationale": "Одобряю одну офлайн-проверку одного доступного исполнителя на синтетике в пределах 90 минут работы, 15 минут вычислений и 0 ₽. При отсутствии кандидата или обязательного доказательства №002 остаётся BLOCKED до S с передачей пакета собственнику. Прекращение пилота экономит эту работу и оставляет пригодность источника открытым вопросом. Одноразовая схема требует отдельного решения, внешнего атомарного погашения запуска, независимого частичного отчёта и проверки утечек через swap, core dump, логи и артефакты. Сбой сразу после погашения может оставить только стартовую матрицу.\n\nОграничения исследования. Actions подтвердил восстановление после SIGKILL на прежнем диске с синтетическими часами. Новый job получает новую VM, текущий журнал блокирует смену boot ID, а локальное удаление просроченного тела срабатывает при чтении. Сохранность журнала и отчёта после утраты VM, независимое удаление всех копий и права чтения, хранения и публикации остаются неподтверждёнными. В №001 совпали обе стороны пяти сделок в двух выдачах одной площадки. Возраст 2,617 с относится к последней сделке ленты. Пороги 3/3 совпадений и 10/12 свежих котировок BTC измеряют наблюдаемость короткой пробы. Исполнимость после сигнала, доступная глубина и фактические расходы остаются неизвестными. Без доказанных семантики снимков, полноты и окончательности потоков по всем инструментам на (s0,s1] и документированного округления сверка капитала остаётся INCONCLUSIVE. Поставляемый адаптер таких доказательств не даёт.\n\nНеблокирующее замечание. В пределах одной проверки сверить документы до расходования вычислительного лимита, а в сценарии потери исполнителя проверить самый свежий подтверждённый снимок отчёта, включая фиксированные знаменатели и статусы пропусков. Пропущенные слоты стакана нельзя восполнить поздней котировкой, а хеш утраченного тела не восстанавливает наблюдение.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q1-proposal.txt",
+        "7fd0e80:trading_lab/PROJECT_GATES.md",
+        "7fd0e80:trading_lab/results/council/002-owner-execution-approval.md",
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md#L43-L71",
+        "7fd0e80:trading_lab/results/intelligence/summary.json",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L15-L67",
+        "7fd0e80:trading_lab/intelligence/pilot002/journal.py#L83-L106",
+        "7fd0e80:trading_lab/intelligence/pilot002/runner.py#L99-L153",
+        "7fd0e80:trading_lab/intelligence/pilot002/quality.py#L105-L140",
+        "7fd0e80:trading_lab/intelligence/pilot002/quality.py#L173-L219",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L25-L33",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127-L147"
+      ],
+      "objections": [],
+      "batch": 2,
+      "agent_name": "/root/m003_q1_f_micro"
+    },
+    {
+      "role": "behavior",
+      "proposal_sha256": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "initial_round_sha256": "3a90a03aa840bdbb6bd889d8a5d6c378b6ad7f7076528bedd31276a2c858707c",
+      "vote": "YES",
+      "rationale": "Одна офлайн-проверка одного бесплатного исполнителя на синтетических данных за 0 ₽ с пределами 90 минут работы и 15 минут вычислений может прояснить конкретные препятствия допуска. При отсутствии кандидата или обязательного доказательства поручение заканчивается BLOCKED и передаётся собственнику. Сетевой запуск остаётся неиспользованным. Прекращение пилота сейчас экономит этот ресурс, оставляя пригодность источника открытым вопросом. Одноразовая схема допускает потерю незавершённых наблюдений и требует отдельного решения, внешнего атомарного погашения запуска, независимого частичного отчёта, проверки прав источника и каналов утечки. Ограничения. Actions подтвердил восстановление после SIGKILL на том же диске. Полная потеря исполнителя, независимое удаление копий и права источника требуют собственных доказательств. Одна страница недавних сделок BTC смещает отбор к активным счетам, стороны сделок зависимы, а пропуски при усечении могут зависеть от активности. Фиксация когорты до запросов счёта уменьшает отбор по результату. Пороги пробы измеряют наблюдаемость в коротком окне. Прибыльность участников, внешние хеджи, исполнимость и прохождение G0 остаются за пределами вывода. Неблокирующие замечания. Заранее зафиксировать критерии и основание выбора исполнителя, сохранить отрицательный результат и причину остановки. На пяти синтетических подтверждениях функция метрики выдала PASS при одной незаполненной позиции. В отчёте о пригодности целевого масштаба неполная когорта должна оставаться INCONCLUSIVE по 8b274d4, с явными пропусками и исходным знаменателем.",
+      "evidence": [
+        "65f0570:trading_lab/results/council/003/q1-proposal.txt",
+        "5010473:trading_lab/results/council/003/q1-initial.json",
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md#L11",
+        "8b274d4:trading_lab/results/council/002-revised-proposal.md#L69",
+        "7fd0e80:trading_lab/results/council/002-owner-execution-approval.md#L9",
+        "7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json",
+        "7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L50",
+        "7fd0e80:trading_lab/intelligence/pilot002/quality.py#L35",
+        "7fd0e80:trading_lab/intelligence/pilot002/quality.py#L222",
+        "7fd0e80:trading_lab/intelligence/pilot002/runner.py#L638",
+        "7fd0e80:trading_lab/PROJECT_GATES.md",
+        "https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L33",
+        "https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51"
+      ],
+      "objections": [],
+      "batch": 2,
+      "agent_name": "/root/m003_q1_f_beh"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "final",
+    "batch": 2,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "redteam",
+        "agent_name": "/root/m003_q1_f_red",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "microstructure",
+        "agent_name": "/root/m003_q1_f_micro",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "behavior",
+        "agent_name": "/root/m003_q1_f_beh",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q1_f_beh": "running",
+          "/root/m003_q1_f_red": "running",
+          "/root/m003_q1_f_micro": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_f_beh",
+        "payload": "{\n  \"role\": \"behavior\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"initial_round_sha256\": \"3a90a03aa840bdbb6bd889d8a5d6c378b6ad7f7076528bedd31276a2c858707c\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одна офлайн-проверка одного бесплатного исполнителя на синтетических данных за 0 ₽ с пределами 90 минут работы и 15 минут вычислений может прояснить конкретные препятствия допуска. При отсутствии кандидата или обязательного доказательства поручение заканчивается BLOCKED и передаётся собственнику. Сетевой запуск остаётся неиспользованным. Прекращение пилота сейчас экономит этот ресурс, оставляя пригодность источника открытым вопросом. Одноразовая схема допускает потерю незавершённых наблюдений и требует отдельного решения, внешнего атомарного погашения запуска, независимого частичного отчёта, проверки прав источника и каналов утечки. Ограничения. Actions подтвердил восстановление после SIGKILL на том же диске. Полная потеря исполнителя, независимое удаление копий и права источника требуют собственных доказательств. Одна страница недавних сделок BTC смещает отбор к активным счетам, стороны сделок зависимы, а пропуски при усечении могут зависеть от активности. Фиксация когорты до запросов счёта уменьшает отбор по результату. Пороги пробы измеряют наблюдаемость в коротком окне. Прибыльность участников, внешние хеджи, исполнимость и прохождение G0 остаются за пределами вывода. Неблокирующие замечания. Заранее зафиксировать критерии и основание выбора исполнителя, сохранить отрицательный результат и причину остановки. На пяти синтетических подтверждениях функция метрики выдала PASS при одной незаполненной позиции. В отчёте о пригодности целевого масштаба неполная когорта должна оставаться INCONCLUSIVE по 8b274d4, с явными пропусками и исходным знаменателем.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q1-proposal.txt\",\n    \"5010473:trading_lab/results/council/003/q1-initial.json\",\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md#L11\",\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md#L69\",\n    \"7fd0e80:trading_lab/results/council/002-owner-execution-approval.md#L9\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L50\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/quality.py#L35\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/quality.py#L222\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/runner.py#L638\",\n    \"7fd0e80:trading_lab/PROJECT_GATES.md\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L33\",\n    \"https://api.github.com/repos/hyperliquid-dex/hyperliquid-python-sdk/git/blobs/b6e4fa10fe29740c828f6eb6d98c43694f706d51\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_f_red",
+        "payload": "{\n  \"role\": \"redteam\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"initial_round_sha256\": \"3a90a03aa840bdbb6bd889d8a5d6c378b6ad7f7076528bedd31276a2c858707c\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одна офлайн-проверка одного бесплатного исполнителя на синтетике в пределах 90 минут работы, 15 минут вычислений и 0 ₽ оправдана. При отсутствии обязательного подтверждения пилот остаётся BLOCKED до S с передачей пакета собственнику. Однократное сетевое разрешение 8b274d4 остаётся неиспользованным. Прекращение экономит время проверки и оставляет пригодность источника открытым вопросом. Одноразовая схема в памяти требует отдельного решения, внешнего атомарного погашения запуска до первого запроса, независимого частичного отчёта, подтверждённого права чтения и проверки утечек через swap, core dump, логи и артефакты.\\n\\nОграничения исследования. Воспроизвёл 46 тестов с запретом сокетов. SIGKILL при синтетических часах подтвердил исходный дедлайн и учёт списания на прежнем диске. При восстановлении без журнала или со сменой boot ID код блокирует продолжение. Маркер запуска локальный, хеш журнала проверяет целостность, а удаление в ReceiptStore зависит от чтения. GitHub подтверждает бесплатное стандартное вычисление в публичном репозитории и новую VM на job. Подходящий бесплатный исполнитель, действующие права на чтение, хранение и публикацию, независимое удаление и доступность отчёта после утраты VM пока не подтверждены.\\n\\nНеблокирующее замечание. Проверить на синтетике сохранение S, S+25 и S+45, отклонение повторного старта и устаревшей валидной контрольной точки, учёт исходной попытки после сбоя и доступность последнего разрешённого отчёта извне. При выключенном процессе проверить удаление и временных файлов, и копий по исходному сроку от получения.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q1-proposal.txt\",\n    \"65f0570:trading_lab/results/council/003/sources.md#L5\",\n    \"7fd0e80:trading_lab/results/council/002-owner-execution-approval.md#L9\",\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md#L35\",\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md#L50-L57\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"7fd0e80:scripts/pilot002-offline.py\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/journal.py#L25-L119\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/runner.py#L99-L135\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/runner.py#L279-L290\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/test_pilot.py#L88-L142\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L15-L67\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L27\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127-L136\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/m003_q1_f_micro",
+        "payload": "{\n  \"role\": \"microstructure\",\n  \"proposal_sha256\": \"2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7\",\n  \"initial_round_sha256\": \"3a90a03aa840bdbb6bd889d8a5d6c378b6ad7f7076528bedd31276a2c858707c\",\n  \"vote\": \"YES\",\n  \"rationale\": \"Одобряю одну офлайн-проверку одного доступного исполнителя на синтетике в пределах 90 минут работы, 15 минут вычислений и 0 ₽. При отсутствии кандидата или обязательного доказательства №002 остаётся BLOCKED до S с передачей пакета собственнику. Прекращение пилота экономит эту работу и оставляет пригодность источника открытым вопросом. Одноразовая схема требует отдельного решения, внешнего атомарного погашения запуска, независимого частичного отчёта и проверки утечек через swap, core dump, логи и артефакты. Сбой сразу после погашения может оставить только стартовую матрицу.\\n\\nОграничения исследования. Actions подтвердил восстановление после SIGKILL на прежнем диске с синтетическими часами. Новый job получает новую VM, текущий журнал блокирует смену boot ID, а локальное удаление просроченного тела срабатывает при чтении. Сохранность журнала и отчёта после утраты VM, независимое удаление всех копий и права чтения, хранения и публикации остаются неподтверждёнными. В №001 совпали обе стороны пяти сделок в двух выдачах одной площадки. Возраст 2,617 с относится к последней сделке ленты. Пороги 3/3 совпадений и 10/12 свежих котировок BTC измеряют наблюдаемость короткой пробы. Исполнимость после сигнала, доступная глубина и фактические расходы остаются неизвестными. Без доказанных семантики снимков, полноты и окончательности потоков по всем инструментам на (s0,s1] и документированного округления сверка капитала остаётся INCONCLUSIVE. Поставляемый адаптер таких доказательств не даёт.\\n\\nНеблокирующее замечание. В пределах одной проверки сверить документы до расходования вычислительного лимита, а в сценарии потери исполнителя проверить самый свежий подтверждённый снимок отчёта, включая фиксированные знаменатели и статусы пропусков. Пропущенные слоты стакана нельзя восполнить поздней котировкой, а хеш утраченного тела не восстанавливает наблюдение.\",\n  \"evidence\": [\n    \"65f0570:trading_lab/results/council/003/q1-proposal.txt\",\n    \"7fd0e80:trading_lab/PROJECT_GATES.md\",\n    \"7fd0e80:trading_lab/results/council/002-owner-execution-approval.md\",\n    \"8b274d4:trading_lab/results/council/002-revised-proposal.md#L43-L71\",\n    \"7fd0e80:trading_lab/results/intelligence/summary.json\",\n    \"7fd0e80:trading_lab/results/intelligence/pilot002/actions/admission.json\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/test_actions.py#L15-L67\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/journal.py#L83-L106\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/runner.py#L99-L153\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/quality.py#L105-L140\",\n    \"7fd0e80:trading_lab/intelligence/pilot002/quality.py#L173-L219\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md#L25-L33\",\n    \"https://github.com/github/docs/blob/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md#L127-L147\"\n  ],\n  \"objections\": []\n}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/m003_q1_f_beh": "completed",
+          "/root/m003_q1_f_red": "completed",
+          "/root/m003_q1_f_micro": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

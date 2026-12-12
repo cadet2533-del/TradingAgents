@@ -1,0 +1,113 @@
+{
+  "repository": "Dymyt-ry/btc-news-forward-price-reactions",
+  "version": "8d9e79eb199f6586873410ed7b0e69e866d91be0",
+  "sha256": {
+    "news_index": "e1167bfe82b9f7b1fa8f5b7fb838173ff58a1e1370815a7ffa0735846c93480a",
+    "source_registry": "8ad1f7172abb88e045a1e6baeda0ad8046aa10ac1a78000beb6c819e99041313",
+    "source_health": "186d625af3e921ddc7eb5c50e69a6825f4d6c5ef6010938d5f502f7a423b9beb",
+    "clock_drift_windows": "a2010b8930c5364caf60f72ef259eadba232820eab54a81694b91b07dedb89f3"
+  },
+  "observations": 120981,
+  "statuses": {
+    "BitTimes-JA": {
+      "candidate": 567,
+      "duplicate": 1,
+      "title_missing": 1
+    },
+    "BlockMedia-KO": {
+      "candidate": 4024,
+      "clock_order": 6,
+      "duplicate": 40,
+      "clock_drift_overlap": 3
+    },
+    "Bloomberg-Mkt": {
+      "candidate": 9479,
+      "duplicate": 106,
+      "clock_drift_overlap": 5,
+      "publisher_time_old": 4
+    },
+    "ChainCatcher-ZH": {
+      "candidate": 17125,
+      "duplicate": 775,
+      "clock_drift_overlap": 24
+    },
+    "CoinDesk": {
+      "candidate": 1667,
+      "clock_drift_overlap": 4,
+      "duplicate": 2
+    },
+    "CoinDeskJP-JA": {
+      "candidate": 1401,
+      "clock_drift_overlap": 2,
+      "clock_order": 1
+    },
+    "CoinTelegraph": {
+      "candidate": 1665,
+      "duplicate": 20,
+      "clock_drift_overlap": 1
+    },
+    "Coinpost-JA": {
+      "candidate": 1359,
+      "duplicate": 3,
+      "publisher_time_old": 924,
+      "missing_url": 16,
+      "clock_drift_overlap": 2,
+      "clock_order": 1
+    },
+    "CryptoTimes-JA": {
+      "candidate": 1063,
+      "clock_order": 1,
+      "clock_drift_overlap": 1,
+      "duplicate": 7
+    },
+    "Decrypt": {
+      "candidate": 1060,
+      "publisher_time_old": 20,
+      "duplicate": 1,
+      "clock_drift_overlap": 1
+    },
+    "DigitalToday-KO": {
+      "candidate": 23771,
+      "duplicate": 109,
+      "clock_drift_overlap": 18
+    },
+    "FED": {
+      "candidate": 52,
+      "publisher_time_old": 5,
+      "duplicate": 2,
+      "clock_drift_overlap": 2
+    },
+    "Odaily-ZH": {
+      "candidate": 16538,
+      "duplicate": 677,
+      "clock_order": 5,
+      "clock_drift_overlap": 19,
+      "publisher_time_future": 1
+    },
+    "PANews": {
+      "candidate": 12828,
+      "duplicate": 455,
+      "clock_drift_overlap": 17
+    },
+    "SEC": {
+      "candidate": 47,
+      "publisher_time_old": 14,
+      "publisher_time_future": 2
+    },
+    "TheBlock": {
+      "candidate": 1215,
+      "duplicate": 21,
+      "clock_drift_overlap": 3
+    },
+    "TokenPost-KO": {
+      "candidate": 23551,
+      "duplicate": 110,
+      "clock_drift_overlap": 20
+    },
+    "WuBlockchain": {
+      "candidate": 116,
+      "clock_drift_overlap": 1
+    }
+  },
+  "drift_windows": 29
+}

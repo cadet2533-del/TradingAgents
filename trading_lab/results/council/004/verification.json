@@ -1,0 +1,44 @@
+{
+  "repositories_and_gaps": {
+    "Agent-Reach": {
+      "files": 16,
+      "reachable": 541,
+      "issues_matched": 25,
+      "tags_match": true,
+      "describe": "v1.6.2"
+    },
+    "freellmapi": {
+      "files": 17,
+      "reachable": 1331,
+      "issues_matched": 22,
+      "tags_match": true,
+      "describe": "v0.16.72"
+    },
+    "ponytail": {
+      "files": 21,
+      "reachable": 395,
+      "issues_matched": 25,
+      "tags_match": true,
+      "describe": "v5.4.0-3-g5cc6136"
+    },
+    "skillspector": {
+      "files": 12,
+      "reachable": 3159,
+      "issues_matched": 25,
+      "tags_match": true,
+      "describe": "v2.13.9-10-g87229b3e"
+    },
+    "blocked_doc_urls": 11
+  },
+  "pinned_documents": 36,
+  "ponytail_recount_match": true,
+  "hook_sets_match": true,
+  "news_table_sha256": "efffc9cd17ecf40236e09589c0e4dc278d0970fc46b0283b08319a469d6892fa",
+  "news_nested_counts": [
+    1784,
+    1198,
+    90,
+    85,
+    68
+  ]
+}

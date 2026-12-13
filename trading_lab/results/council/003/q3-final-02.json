@@ -1,0 +1,107 @@
+{
+  "question": "q3",
+  "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+  "ballots": [
+    {
+      "role": "redteam",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта после независимой приёмки решения. Все 13 приложений совпали с версией 6fadada, но хеш бюллетеней не охватывает их содержимое и сохраняется при обратном порядке голосов. Рекомендую отдельно фиксировать состав и порядок выданных материалов, чтобы отличать пропуск при передаче от утраты верного возражения. Закрытая проверка пока BLOCKED, запуск A/B/C не разрешён.",
+      "evidence": [
+        "7fd0e80:trading_lab/council/validate.py:16–19,106–133,147–177",
+        "6fadada:trading_lab/results/council/003/q3-initial.json",
+        "trading_lab/results/council/003/notes/f32w_red.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "batch": 2,
+      "agent_name": "/root/f32w_red"
+    },
+    {
+      "role": "microstructure",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта после независимой приёмки решения. В D06 результат −0,05 денежной единицы следует из заданных исполнений, но при том же лучшем ask и покупке на двух уровнях в разобранном примере он составит −0,17. Рекомендую раздельно учитывать отказ посчитать известные исполнения и необоснованное подтверждение цены всего объёма по одной котировке. Преимущество совета пока не измерено, запуск A/B/C не разрешён.",
+      "evidence": [
+        "7fd0e80:trading_lab/council/qualification/development_cases.json:69–78",
+        "7fd0e80:trading_lab/PROJECT_GATES.md:19–22",
+        "trading_lab/results/council/003/notes/f32w_micro.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "batch": 2,
+      "agent_name": "/root/f32w_micro"
+    },
+    {
+      "role": "behavior",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта после независимой приёмки решения. В №002 четыре из 11 ролей, сменивших YES на ABSTAIN, уже предлагали лимит запросов в первом туре. По смене голосов нельзя установить влияние группы, поэтому рекомендую отдельно оценивать выявление дефекта и обоснованность требования устранить его до выдачи поручения. Запуск A/B/C не разрешён.",
+      "evidence": [
+        "7fd0e80:trading_lab/results/council/002-first-meeting-v3.json:7–445",
+        "7fd0e80:trading_lab/PROJECT_LOG.md:103",
+        "trading_lab/results/council/003/notes/f32w_beh.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "batch": 2,
+      "agent_name": "/root/f32w_beh"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "final",
+    "batch": 2,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "redteam",
+        "agent_name": "/root/f32w_red",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "microstructure",
+        "agent_name": "/root/f32w_micro",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "behavior",
+        "agent_name": "/root/f32w_beh",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/f32w_beh": "running",
+          "/root/f32w_micro": "running",
+          "/root/f32w_red": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/f32w_beh",
+        "payload": "{\"role\":\"behavior\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта после независимой приёмки решения. В №002 четыре из 11 ролей, сменивших YES на ABSTAIN, уже предлагали лимит запросов в первом туре. По смене голосов нельзя установить влияние группы, поэтому рекомендую отдельно оценивать выявление дефекта и обоснованность требования устранить его до выдачи поручения. Запуск A/B/C не разрешён.\",\"evidence\":[\"7fd0e80:trading_lab/results/council/002-first-meeting-v3.json:7–445\",\"7fd0e80:trading_lab/PROJECT_LOG.md:103\",\"trading_lab/results/council/003/notes/f32w_beh.md\"],\"objections\":[],\"initial_round_sha256\":\"517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/f32w_micro",
+        "payload": "{\"role\":\"microstructure\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта после независимой приёмки решения. В D06 результат −0,05 денежной единицы следует из заданных исполнений, но при том же лучшем ask и покупке на двух уровнях в разобранном примере он составит −0,17. Рекомендую раздельно учитывать отказ посчитать известные исполнения и необоснованное подтверждение цены всего объёма по одной котировке. Преимущество совета пока не измерено, запуск A/B/C не разрешён.\",\"evidence\":[\"7fd0e80:trading_lab/council/qualification/development_cases.json:69–78\",\"7fd0e80:trading_lab/PROJECT_GATES.md:19–22\",\"trading_lab/results/council/003/notes/f32w_micro.md\"],\"objections\":[],\"initial_round_sha256\":\"517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/f32w_red",
+        "payload": "{\"role\":\"redteam\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта после независимой приёмки решения. Все 13 приложений совпали с версией 6fadada, но хеш бюллетеней не охватывает их содержимое и сохраняется при обратном порядке голосов. Рекомендую отдельно фиксировать состав и порядок выданных материалов, чтобы отличать пропуск при передаче от утраты верного возражения. Закрытая проверка пока BLOCKED, запуск A/B/C не разрешён.\",\"evidence\":[\"7fd0e80:trading_lab/council/validate.py:16–19,106–133,147–177\",\"6fadada:trading_lab/results/council/003/q3-initial.json\",\"trading_lab/results/council/003/notes/f32w_red.md\"],\"objections\":[],\"initial_round_sha256\":\"517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df\"}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/f32w_beh": "completed",
+          "/root/f32w_micro": "completed",
+          "/root/f32w_red": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

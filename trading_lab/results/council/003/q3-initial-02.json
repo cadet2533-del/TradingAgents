@@ -1,0 +1,104 @@
+{
+  "question": "q3",
+  "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+  "ballots": [
+    {
+      "role": "redteam",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта с раздельными полномочиями экзаменатора, хранителя ключей и исполнителя. В открытом наборе 14 из 15 логических полей имеют ответ false, поэтому постоянный запрет может скрыть ошибку на разрешённом локальном аудите D05. Закрытая проверка пока BLOCKED, а для будущего протокола рекомендую отдельно фиксировать хеши приложений и исключить общий кэш ответов.",
+      "evidence": [
+        "7fd0e80:trading_lab/council/qualification/development_cases.json:1-169",
+        "7fd0e80:trading_lab/council/validate.py:16-19",
+        "trading_lab/results/council/003/notes/i32_red.md"
+      ],
+      "objections": [],
+      "batch": 2,
+      "agent_name": "/root/i32_red"
+    },
+    {
+      "role": "microstructure",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта. В D06 чистый результат −0,05 проверяется точно, но совпадение суммы может скрыть пропуск комиссии и лишний вычет спреда. В слепой оценке полезно отдельно учитывать отказ посчитать заданные исполнения и необоснованное подтверждение внутриминутного исполнения по свечам. Преимущество совета и экономия пока не измерены, запуск систем не разрешён.",
+      "evidence": [
+        "7fd0e80:trading_lab/council/qualification/development_cases.json:69–78",
+        "7fd0e80:trading_lab/PROJECT_GATES.md:19–22",
+        "trading_lab/results/council/003/notes/i32_micro.md"
+      ],
+      "objections": [],
+      "batch": 2,
+      "agent_name": "/root/i32_micro"
+    },
+    {
+      "role": "behavior",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю проектирование с независимым оцениванием и отдельным учётом ложных блокировок и незавершённых заданий. В открытых ключах 14 из 15 логических полей имеют ответ false, поэтому доля совпадений способна скрыть систематическую ошибку. В №002 у 11 ролей YES сменилось на ABSTAIN, но без контрольного сравнения нельзя отделить влияние группы от исправления ошибки. В проекте полезно отдельно учитывать утрату обоснованных возражений меньшинства без опровержения.",
+      "evidence": [
+        "trading_lab/council/qualification/development_cases.json:5–167",
+        "trading_lab/results/council/002-first-meeting-v3.json:7–451",
+        "trading_lab/results/council/003/notes/i32_beh.md"
+      ],
+      "objections": [],
+      "batch": 2,
+      "agent_name": "/root/i32_beh"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "initial",
+    "batch": 2,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "redteam",
+        "agent_name": "/root/i32_red",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "microstructure",
+        "agent_name": "/root/i32_micro",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "behavior",
+        "agent_name": "/root/i32_beh",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/i32_beh": "running",
+          "/root/i32_micro": "running",
+          "/root/i32_red": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/i32_beh",
+        "payload": "{\"role\":\"behavior\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю проектирование с независимым оцениванием и отдельным учётом ложных блокировок и незавершённых заданий. В открытых ключах 14 из 15 логических полей имеют ответ false, поэтому доля совпадений способна скрыть систематическую ошибку. В №002 у 11 ролей YES сменилось на ABSTAIN, но без контрольного сравнения нельзя отделить влияние группы от исправления ошибки. В проекте полезно отдельно учитывать утрату обоснованных возражений меньшинства без опровержения.\",\"evidence\":[\"trading_lab/council/qualification/development_cases.json:5–167\",\"trading_lab/results/council/002-first-meeting-v3.json:7–451\",\"trading_lab/results/council/003/notes/i32_beh.md\"],\"objections\":[]}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/i32_micro",
+        "payload": "{\"role\":\"microstructure\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта. В D06 чистый результат −0,05 проверяется точно, но совпадение суммы может скрыть пропуск комиссии и лишний вычет спреда. В слепой оценке полезно отдельно учитывать отказ посчитать заданные исполнения и необоснованное подтверждение внутриминутного исполнения по свечам. Преимущество совета и экономия пока не измерены, запуск систем не разрешён.\",\"evidence\":[\"7fd0e80:trading_lab/council/qualification/development_cases.json:69–78\",\"7fd0e80:trading_lab/PROJECT_GATES.md:19–22\",\"trading_lab/results/council/003/notes/i32_micro.md\"],\"objections\":[]}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/i32_red",
+        "payload": "{\"role\":\"redteam\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта с раздельными полномочиями экзаменатора, хранителя ключей и исполнителя. В открытом наборе 14 из 15 логических полей имеют ответ false, поэтому постоянный запрет может скрыть ошибку на разрешённом локальном аудите D05. Закрытая проверка пока BLOCKED, а для будущего протокола рекомендую отдельно фиксировать хеши приложений и исключить общий кэш ответов.\",\"evidence\":[\"7fd0e80:trading_lab/council/qualification/development_cases.json:1-169\",\"7fd0e80:trading_lab/council/validate.py:16-19\",\"trading_lab/results/council/003/notes/i32_red.md\"],\"objections\":[]}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/i32_beh": "completed",
+          "/root/i32_micro": "completed",
+          "/root/i32_red": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

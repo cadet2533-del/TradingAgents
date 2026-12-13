@@ -149,7 +149,7 @@ def examples():
                 news_correct_delta=round(552*(float(rows[2]["accuracy"])-float(rows[0]["accuracy"]))),
                 net_delta=float(rows[2]["net_usdt"])-float(rows[0]["net_usdt"]),
                 all_labels=dict(Counter(labels.values())),
-                retained_labels=dict(Counter(labels[a] for a in retained)),
+                retained_labels=dict(sorted(Counter(labels[a] for a in retained).items())),
                 power=[dict(n=n,q=q,alpha=a,power=power(n,q,a))
                        for n,q,a in [(200,.2,.05),(200,.4,.05),(400,.4,.025)]],
                 no_critical_400=.999**400,

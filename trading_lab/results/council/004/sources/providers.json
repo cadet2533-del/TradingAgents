@@ -1,0 +1,74 @@
+{
+  "cloudflare-docs": {
+    "url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/fdfea8bce2d2279c4429b97e8927fe03c7201000/src/content/docs/workers-ai/platform/pricing.mdx",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/cloudflare/cloudflare-docs/fdfea8bce2d2279c4429b97e8927fe03c7201000/src/content/docs/workers-ai/platform/pricing.mdx",
+    "utc": "2026-12-13T06:33:34.661168+00:00",
+    "sha256": "e9d34f8b2ef051363a58844323e61a9a9a1584fb9f912afbfe308912c03f9e92",
+    "revision": "fdfea8bce2d2279c4429b97e8927fe03c7201000"
+  },
+  "gemini-cli": {
+    "url": "https://raw.githubusercontent.com/google-gemini/gemini-cli/1ae374fd57f77d95d0860c506b7e0c235cc0e085/docs/resources/quota-and-pricing.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/google-gemini/gemini-cli/1ae374fd57f77d95d0860c506b7e0c235cc0e085/docs/resources/quota-and-pricing.md",
+    "utc": "2026-12-13T06:33:35.167121+00:00",
+    "sha256": "b843e3c26e76f53e3a667d86c9b0bde92dcfb7ebadc0a7924f75979eaf3428e4",
+    "revision": "1ae374fd57f77d95d0860c506b7e0c235cc0e085"
+  },
+  "gemini-sdk": {
+    "url": "https://raw.githubusercontent.com/googleapis/python-genai/ea7aaf659be334c2754b8faecf1836690e8cadfc/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/googleapis/python-genai/ea7aaf659be334c2754b8faecf1836690e8cadfc/README.md",
+    "utc": "2026-12-13T06:34:08.845118+00:00",
+    "sha256": "39ef944192d43786c775b526c1bfedcb91767aedb565e90ed1128fda083aad3d",
+    "revision": "ea7aaf659be334c2754b8faecf1836690e8cadfc"
+  },
+  "kimi-cli": {
+    "url": "https://raw.githubusercontent.com/MoonshotAI/kimi-cli/9ab1286b8fe4e6bcd116949a27ce5e0ac3389c82/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/MoonshotAI/kimi-cli/9ab1286b8fe4e6bcd116949a27ce5e0ac3389c82/README.md",
+    "utc": "2026-12-13T06:34:08.335594+00:00",
+    "sha256": "2775bc6253bc2a0366140cd0697dce62f82797ce3ff66ee1d3336bb60a379784",
+    "revision": "9ab1286b8fe4e6bcd116949a27ce5e0ac3389c82"
+  },
+  "mistral-client": {
+    "url": "https://raw.githubusercontent.com/mistralai/client-python/5af31d9b22a108478afafe9c9347c725fb918c07/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/mistralai/client-python/5af31d9b22a108478afafe9c9347c725fb918c07/README.md",
+    "utc": "2026-12-13T06:34:07.846888+00:00",
+    "sha256": "61d20ca7670412dae3996c16b668999c36c2faa9ea19a9085a722658b9526d43",
+    "revision": "5af31d9b22a108478afafe9c9347c725fb918c07"
+  },
+  "workers-data": {
+    "url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/fdfea8bce2d2279c4429b97e8927fe03c7201000/src/content/docs/workers-ai/platform/data-usage.mdx",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/cloudflare/cloudflare-docs/fdfea8bce2d2279c4429b97e8927fe03c7201000/src/content/docs/workers-ai/platform/data-usage.mdx",
+    "utc": "2026-12-13T23:43:09.816484+00:00",
+    "sha256": "e76df1e96054efc88b28bf1feb4057b7638a5509d5ab983bdd17069135c72ad7",
+    "revision": "fdfea8bce2d2279c4429b97e8927fe03c7201000"
+  },
+  "workers-start": {
+    "url": "https://raw.githubusercontent.com/cloudflare/cloudflare-docs/fdfea8bce2d2279c4429b97e8927fe03c7201000/src/content/docs/workers-ai/get-started/rest-api.mdx",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/cloudflare/cloudflare-docs/fdfea8bce2d2279c4429b97e8927fe03c7201000/src/content/docs/workers-ai/get-started/rest-api.mdx",
+    "utc": "2026-12-13T23:43:10.025747+00:00",
+    "sha256": "3789cbaeb893bc352c07bcc362f0332e28f63895bfb382a7d8b0692171101c37",
+    "revision": "fdfea8bce2d2279c4429b97e8927fe03c7201000"
+  },
+  "groq-sdk": {
+    "url": "https://raw.githubusercontent.com/groq/groq-python/55066d94acca028c3cb74e050f2711b80ade6298/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/groq/groq-python/55066d94acca028c3cb74e050f2711b80ade6298/README.md",
+    "utc": "2026-12-13T23:44:19.509463+00:00",
+    "sha256": "fbe2d274b599ac6cb9bf4a201bd80301f8274edfa3f6e6718da6794afc1473ae",
+    "revision": "55066d94acca028c3cb74e050f2711b80ade6298"
+  },
+  "router-sdk": {
+    "url": "https://raw.githubusercontent.com/OpenRouterTeam/python-sdk/77531278e03ebf746d1ef91e327d49d3d5cc41ad/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/OpenRouterTeam/python-sdk/77531278e03ebf746d1ef91e327d49d3d5cc41ad/README.md",
+    "utc": "2026-12-13T23:44:20.110725+00:00",
+    "sha256": "b0d90ae1d2cfb087984c037f2805a9030c813fecca443ca34ec58f18049bb82f",
+    "revision": "77531278e03ebf746d1ef91e327d49d3d5cc41ad"
+  }
+}

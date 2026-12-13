@@ -1,0 +1,251 @@
+{
+  "repository": "https://github.com/tashfeenahmed/freellmapi",
+  "revision": "dc8228cd45f498ffe37f20920af480207cc3745e",
+  "commit_url": "https://github.com/tashfeenahmed/freellmapi/commit/dc8228cd45f498ffe37f20920af480207cc3745e",
+  "commit_date": "2026-12-11T23:14:01Z",
+  "reachable_commits": 1331,
+  "committer_months_utc": {
+    "2026-04": 12,
+    "2026-05": 68,
+    "2026-06": 236,
+    "2026-07": 149,
+    "2026-08": 183,
+    "2026-09": 182,
+    "2026-10": 212,
+    "2026-11": 183,
+    "2026-12": 106
+  },
+  "recent_merged_tags": [
+    "v0.16.72",
+    "v0.16.71",
+    "v0.16.70",
+    "v0.16.69",
+    "v0.16.68"
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "d32d45dfea4847f158db264ae8afb67f1a390e4f28cf18bf088a564f44c7f0b9",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "sha256": "af19c9f113cc2e2373f53363132b9fd0237221df68640886f945bcd43cfe8913",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/README.md"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "1518ede00214646b674375ec33eac2cdbcf4f45990276928335830e827598d7f",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/SECURITY.md"
+    },
+    {
+      "path": "server/package.json",
+      "sha256": "35da08f20cb79220ce1bf60869ef11a301a082423258fae8d5ad80b961ac0887",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/package.json"
+    },
+    {
+      "path": "server/src/providers/index.ts",
+      "sha256": "d32738c23f048295291b6dc66acde25cd9c0a6bb67cd3642fcb8b82a5aff369a",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/providers/index.ts"
+    },
+    {
+      "path": "server/src/lib/fallback-loop.ts",
+      "sha256": "267302376a86c982b42595f0ad0cd6d13a72652c6bd17b591d03a83589f433ff",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/lib/fallback-loop.ts"
+    },
+    {
+      "path": "server/src/lib/crypto.ts",
+      "sha256": "1c53b628d074a03197f9727ade775ffd88b4064c48d01240665e457ca0bd147e",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/lib/crypto.ts"
+    },
+    {
+      "path": "server/src/lib/served-model.ts",
+      "sha256": "070aec7099bcc8872382b345c24fca094869cfcd48e6cbda153a484254480a0e",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/lib/served-model.ts"
+    },
+    {
+      "path": "server/src/services/ratelimit.ts",
+      "sha256": "f37243589218d079accfbdc88830d81cb99987adbe8cf9f8e2b258d99dac8030",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/services/ratelimit.ts"
+    },
+    {
+      "path": "server/src/services/key-budget.ts",
+      "sha256": "dc7ab08d2b5c26092af386df99d25d3f3c86c0bbda108c1c5c74fe5fc152bca6",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/services/key-budget.ts"
+    },
+    {
+      "path": "server/src/services/model-groups.ts",
+      "sha256": "f13365707d4281e6aaf6a9d27fcea512ca26de7cae9b1c0db2d9e4d7d15bfb7a",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/services/model-groups.ts"
+    },
+    {
+      "path": "server/src/services/cloudflare-daily-quota.ts",
+      "sha256": "3db6762623ca960a096b982063cabb3cd46bb02f0e7f65360ec0e4fb67bb7eb4",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/services/cloudflare-daily-quota.ts"
+    },
+    {
+      "path": "server/src/services/catalog-sync.ts",
+      "sha256": "69649f4c582c97abc788bc73648650ad11bc139ea73da096a66656e28bc871be",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/services/catalog-sync.ts"
+    },
+    {
+      "path": "server/src/providers/cloudflare.ts",
+      "sha256": "de4e937518ce2f4bbb7b84a94af1356848951542d4937d2bb5ca62645062b288",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/providers/cloudflare.ts"
+    },
+    {
+      "path": "server/src/services/model-egress.ts",
+      "sha256": "0ed9c72d5dd40cf4f210f0d25c476fbb7075a2034cde05dc0b0655494747fdd4",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/services/model-egress.ts"
+    },
+    {
+      "path": "server/src/services/model-retirement.ts",
+      "sha256": "0435d17cef4e4c23c0fbc88349ecf33fd9d4933b2d4a2655b3c82e81308c5bec",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/services/model-retirement.ts"
+    },
+    {
+      "path": "server/src/routes/proxy.ts",
+      "sha256": "0dcb9e7e08cc870def47886c710df54a81ff36d9c3153f740a4df267803cd612",
+      "url": "https://github.com/tashfeenahmed/freellmapi/blob/dc8228cd45f498ffe37f20920af480207cc3745e/server/src/routes/proxy.ts"
+    }
+  ],
+  "issues_first_page": {
+    "url": "https://github.com/tashfeenahmed/freellmapi/issues",
+    "sha256": "a3023eef8122ae024dd8204861372abec9d24921330423033116c2767a7c6165",
+    "retrieved_utc": "2026-12-13T06:27:59.416760+00:00",
+    "open_sample": [
+      {
+        "number": 2425,
+        "title": "Feature",
+        "updatedAt": "2026-12-12T15:36:33Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2425"
+      },
+      {
+        "number": 2402,
+        "title": "Retire a model after repeated model_not_found",
+        "updatedAt": "2026-12-11T10:13:21Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2402"
+      },
+      {
+        "number": 2401,
+        "title": "Per-key concurrency setting in the UI",
+        "updatedAt": "2026-12-11T10:13:20Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2401"
+      },
+      {
+        "number": 2388,
+        "title": "Accessibility: on/off switches and two dialogs have no accessible names",
+        "updatedAt": "2026-12-11T05:31:45Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2388"
+      },
+      {
+        "number": 2387,
+        "title": "Desktop: a quit-time update can install without its backup",
+        "updatedAt": "2026-12-10T10:46:16Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2387"
+      },
+      {
+        "number": 2386,
+        "title": "CLI: `--profile` ignored by most generators, and two re-run problems",
+        "updatedAt": "2026-12-10T10:46:14Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2386"
+      },
+      {
+        "number": 2376,
+        "title": "Observability misreports: health checks fill 88.6% of server_logs with ERROR rows for keys they keep as healthy, /v1/models advertises 231 disabled models, and 85% of enabled rows have no context window",
+        "updatedAt": "2026-12-09T21:02:15Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2376"
+      },
+      {
+        "number": 2375,
+        "title": "Model enabled-state lives in three unsynchronized tables; bulk \"Enable all / Disable all\" silently edits one of them, only for filtered rows, with no undo",
+        "updatedAt": "2026-12-09T21:00:10Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2375"
+      },
+      {
+        "number": 2372,
+        "title": "Vercel API",
+        "updatedAt": "2026-12-09T19:52:08Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2372"
+      },
+      {
+        "number": 2370,
+        "title": "Feature: mid-stream failover — continue a committed stream on the next route instead of ending with \"stream interrupted\"",
+        "updatedAt": "2026-12-10T09:49:21Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2370"
+      },
+      {
+        "number": 2326,
+        "title": "Analytics summary double counts savings when custom endpoints share a model id",
+        "updatedAt": "2026-12-06T05:55:23Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2326"
+      },
+      {
+        "number": 2325,
+        "title": "[Suggestion] Add a second ModelScope platform for the international site (modelscope.ai)",
+        "updatedAt": "2026-12-12T09:52:39Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2325"
+      },
+      {
+        "number": 2322,
+        "title": "Offline replay of routing decisions to compare bandit weight vectors",
+        "updatedAt": "2026-12-05T20:39:42Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2322"
+      },
+      {
+        "number": 2313,
+        "title": "Show the \"Claude names are labels\" warning where users pick a model",
+        "updatedAt": "2026-12-07T07:14:57Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2313"
+      },
+      {
+        "number": 2307,
+        "title": "Add configurable provider-wide daily caps",
+        "updatedAt": "2026-12-04T21:42:09Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2307"
+      },
+      {
+        "number": 2306,
+        "title": "Catalog: unify NVIDIA Nemotron 3 Ultra 550B A55B aliases without changing upstream IDs",
+        "updatedAt": "2026-12-04T18:44:21Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2306"
+      },
+      {
+        "number": 2300,
+        "title": "add this provider https://api.tokenlab.amd.com/v1",
+        "updatedAt": "2026-12-05T09:58:46Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2300"
+      },
+      {
+        "number": 2260,
+        "title": "Catalog ships wrong supports_vision / supports_tools flags for many well-known models",
+        "updatedAt": "2026-12-04T13:40:22Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2260"
+      },
+      {
+        "number": 2256,
+        "title": "Native, high-fidelity mathematical formula rendering",
+        "updatedAt": "2026-12-03T18:37:10Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2256"
+      },
+      {
+        "number": 2234,
+        "title": "New 30+ Providers to add for freellmapi",
+        "updatedAt": "2026-12-05T10:05:45Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2234"
+      },
+      {
+        "number": 2211,
+        "title": "feat(fusion): quorum synthesis — fuse the first K answers, cancel the stragglers",
+        "updatedAt": "2026-12-01T20:49:50Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/2211"
+      },
+      {
+        "number": 1958,
+        "title": "support nix by creating a flake flake config",
+        "updatedAt": "2026-11-16T02:54:48Z",
+        "url": "https://github.com/tashfeenahmed/freellmapi/issues/1958"
+      }
+    ]
+  }
+}

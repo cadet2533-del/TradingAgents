@@ -1,0 +1,90 @@
+{
+  "cloudflare": {
+    "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "curl_status": 56,
+    "response": "000 https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "utc": "2026-12-13T06:33:47.917855+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "codex": {
+    "url": "https://developers.openai.com/codex/guides/agents-md/",
+    "curl_status": 56,
+    "response": "000 https://developers.openai.com/codex/guides/agents-md/",
+    "utc": "2026-12-13T06:33:47.980110+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "gemini-limits": {
+    "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+    "curl_status": 56,
+    "response": "000 https://ai.google.dev/gemini-api/docs/rate-limits",
+    "utc": "2026-12-13T06:33:47.882667+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "gemini-pricing": {
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "curl_status": 56,
+    "response": "000 https://ai.google.dev/gemini-api/docs/pricing",
+    "utc": "2026-12-13T06:33:47.858300+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "gemini-regions": {
+    "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+    "curl_status": 56,
+    "response": "000 https://ai.google.dev/gemini-api/docs/available-regions",
+    "utc": "2026-12-13T06:33:47.870440+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "kimi": {
+    "url": "https://platform.moonshot.ai/docs/pricing/chat",
+    "curl_status": 56,
+    "response": "000 https://platform.moonshot.ai/docs/pricing/chat",
+    "utc": "2026-12-13T06:33:47.906126+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "mistral": {
+    "url": "https://docs.mistral.ai/deployment/ai-studio/tier",
+    "curl_status": 56,
+    "response": "000 https://docs.mistral.ai/deployment/ai-studio/tier",
+    "utc": "2026-12-13T06:33:47.894399+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "openrouter": {
+    "url": "https://openrouter.ai/docs/api/reference/limits",
+    "curl_status": 56,
+    "response": "000 https://openrouter.ai/docs/api/reference/limits",
+    "utc": "2026-12-13T06:33:47.930696+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "reddit": {
+    "url": "https://redditinc.com/policies/data-api-terms",
+    "curl_status": 56,
+    "response": "000 https://redditinc.com/policies/data-api-terms",
+    "utc": "2026-12-13T06:33:47.956064+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "x": {
+    "url": "https://developer.x.com/en/developer-terms/agreement-and-policy",
+    "curl_status": 56,
+    "response": "000 https://developer.x.com/en/developer-terms/agreement-and-policy",
+    "utc": "2026-12-13T06:33:47.967644+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  },
+  "youtube": {
+    "url": "https://developers.google.com/youtube/terms/api-services-terms-of-service",
+    "curl_status": 56,
+    "response": "000 https://developers.google.com/youtube/terms/api-services-terms-of-service",
+    "utc": "2026-12-13T06:33:47.943097+00:00",
+    "sha256": null,
+    "reason": "curl 56, CONNECT tunnel failed, response 403, repeat"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "path": "hooks/claude-codex-hooks.json",
+  "events": {
+    "SessionStart": 1,
+    "SubagentStart": 1,
+    "UserPromptSubmit": 1
+  },
+  "host_schema": "9596d6e4c133bab37753d10b1595fc7c8d772d38",
+  "matching_definitions": [
+    "HooksToml"
+  ]
+}

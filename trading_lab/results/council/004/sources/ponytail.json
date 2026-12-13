@@ -1,0 +1,287 @@
+{
+  "repository": "https://github.com/DietrichGebert/ponytail",
+  "revision": "5cc61361772831d090f2f4c37129580d3be692ff",
+  "commit_url": "https://github.com/DietrichGebert/ponytail/commit/5cc61361772831d090f2f4c37129580d3be692ff",
+  "commit_date": "2026-12-13T05:58:39+01:00",
+  "reachable_commits": 395,
+  "committer_months_utc": {
+    "2026-06": 155,
+    "2026-07": 51,
+    "2026-08": 4,
+    "2026-09": 14,
+    "2026-10": 145,
+    "2026-11": 3,
+    "2026-12": 23
+  },
+  "recent_merged_tags": [
+    "v5.4.0",
+    "v5.3.3",
+    "v5.3.2",
+    "v5.3.1",
+    "v5.3.0"
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "sha256": "30068a066262552eefcf2a4d6971a23f42e3a63c272382b306393d00516a1a34",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/README.md"
+    },
+    {
+      "path": "package.json",
+      "sha256": "51a36d713f417556a2bddd8352ae29f45e5c9c08fe6eb2f0e9acc2d73501c2df",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/package.json"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "7f2cb55ab3198b1027a6be4706c0fc994569bbcdb905fd283642b6c5f0962861",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/.codex-plugin/plugin.json"
+    },
+    {
+      "path": "hooks/claude-codex-hooks.json",
+      "sha256": "a8a6a50937e3e4b2bc29db6c5c208ae971a45a525d741791d78820cb8a3501b3",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/hooks/claude-codex-hooks.json"
+    },
+    {
+      "path": "hooks/ponytail-activate.js",
+      "sha256": "f1a40822d33d7fe816f4607ecbc8dba15ed66cd75d7c1efa65defc65b8f306a6",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/hooks/ponytail-activate.js"
+    },
+    {
+      "path": "hooks/ponytail-runtime.js",
+      "sha256": "ef9e59f28cc645b7f232081bb4bacdb88cef758674d187b1f4b77e706b2a6e0b",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/hooks/ponytail-runtime.js"
+    },
+    {
+      "path": "skills/ponytail/SKILL.md",
+      "sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/skills/ponytail/SKILL.md"
+    },
+    {
+      "path": "benchmarks/agentic/README.md",
+      "sha256": "abf4e5e49487dc4eb1b6c4aaac03d3aa12fde159cbb10f5af9237d96eaaa9d38",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/agentic/README.md"
+    },
+    {
+      "path": "benchmarks/agentic/run.py",
+      "sha256": "38f2a9f05a231d6a8d3d8c3f60c55ec4c043392257584cc2bdf0d9ce6f19a20b",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/agentic/run.py"
+    },
+    {
+      "path": "benchmarks/agentic/compare.py",
+      "sha256": "76aec18762f6d9163e375403d50c626a7e330c821272efaa034db7a086afd0f6",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/agentic/compare.py"
+    },
+    {
+      "path": "benchmarks/agentic/judge.py",
+      "sha256": "75445292599972fe7d8fc10d77fce340cf8c5ed55877c9e99da207b54fe9076c",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/agentic/judge.py"
+    },
+    {
+      "path": "benchmarks/agentic/tasks.py",
+      "sha256": "38ca64b184ab322753f5fccfadf807049fd547558f77073865ecd5d47e37decd",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/agentic/tasks.py"
+    },
+    {
+      "path": "benchmarks/results/2026-10-07-agentic.md",
+      "sha256": "a985555ce1835e82c17aa425f2d3743e0373345c8e73ad761923a700dcc341e0",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/results/2026-10-07-agentic.md"
+    },
+    {
+      "path": "benchmarks/results/2026-06-16-correctness-gate-fix.md",
+      "sha256": "9631b5096186db625f0146df14f7b0383e389407dca7c11dd326c3627c539c5f",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/results/2026-06-16-correctness-gate-fix.md"
+    },
+    {
+      "path": "benchmarks/results/2026-06-16-robustness-audit.md",
+      "sha256": "32436f8323a2fb89246a436d07ed9fc6eab780ca0eb93c3937a08747c57f2dd3",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/benchmarks/results/2026-06-16-robustness-audit.md"
+    },
+    {
+      "path": "hooks/ponytail-mode-tracker.js",
+      "sha256": "e0c8648e4f0ea58566e705282750f0195f1f4a9a5751edc48faf603d86c6069c",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/hooks/ponytail-mode-tracker.js"
+    },
+    {
+      "path": "hooks/ponytail-subagent.js",
+      "sha256": "e2cef430619aff95ca26379ef736e16766b26358b69828cc74bc8c78abc70860",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/hooks/ponytail-subagent.js"
+    },
+    {
+      "path": "hooks/ponytail-map.js",
+      "sha256": "c876b087accb6655d04f7f48bda85d8304941d0ac0fb78c0c164eb9ec7d35e69",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/hooks/ponytail-map.js"
+    },
+    {
+      "path": "hooks/ponytail-config.js",
+      "sha256": "c4b3507e5b6b4a3e019f8533bd93710ea0c44bf4ffb116d3bb8718821e1b8a0f",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/hooks/ponytail-config.js"
+    },
+    {
+      "path": "INSTALL.md",
+      "sha256": "fce4f0700981e0ad3a05e6131e7afba6dd5cda585a086653b03ae242964cdbe2",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/5cc61361772831d090f2f4c37129580d3be692ff/INSTALL.md"
+    }
+  ],
+  "issues_first_page": {
+    "url": "https://github.com/DietrichGebert/ponytail/issues",
+    "sha256": "4492abe3c24edc45313f48bfdb3f9681e8d1cb5e5c537088c5901b15b5b1d067",
+    "retrieved_utc": "2026-12-13T06:28:03.667074+00:00",
+    "open_sample": [
+      {
+        "number": 1654,
+        "title": "Band import drops persistent projects whose paths start with the temporary directory name",
+        "updatedAt": "2026-12-13T05:00:28Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1654"
+      },
+      {
+        "number": 1653,
+        "title": "Codex: repeated hook approval prompts on the same Ponytail version; consider a stable release bundle",
+        "updatedAt": "2026-12-13T03:05:33Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1653"
+      },
+      {
+        "number": 1650,
+        "title": "band board: model names lose the minor version for [1m] context ids",
+        "updatedAt": "2026-12-13T00:08:10Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1650"
+      },
+      {
+        "number": 1647,
+        "title": "band import: IDE sessions lose their title when the prompt follows a context block",
+        "updatedAt": "2026-12-12T23:49:03Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1647"
+      },
+      {
+        "number": 1646,
+        "title": "Hermes gateway: /ponytail-* commands are ignored when a newline or tab follows the command",
+        "updatedAt": "2026-12-12T23:49:02Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1646"
+      },
+      {
+        "number": 1644,
+        "title": "OpenCode: /ponytail default crashes when config.json cannot be saved",
+        "updatedAt": "2026-12-12T23:22:24Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1644"
+      },
+      {
+        "number": 1636,
+        "title": "баннер при смене пола \"я ищу\"",
+        "updatedAt": "2026-12-11T21:37:10Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1636"
+      },
+      {
+        "number": 1632,
+        "title": "{\n  \"name\": \"ponytail\",\n  \"description\": \"Lazy senior dev mode for AI agents. The best code is the code you never wrote.\",\n  \"owner\": {\n    \"name\": \"Dietrich Gebert\",\n    \"url\": \"https://github.com/DietrichGebert\"\n  },\n  \"plugins\": [\n    {\n      \"name\": \"ponytail\",\n      \"description\": \"Forces the laziest solution that works. YAGNI, stdlib first, one line over fifty.\",\n      \"source\": \"./\",\n      \"category\": \"productivity\",\n      \"tags\": [\"yagni\", \"minimalism\", \"code-review\", \"productivity\"],\n      \"commands\": \"commands/\",\n      \"skills\": \"skills/\",\n      \"hooks\": \"hooks/copilot-hooks.json\"\n    }\n  ]\n}",
+        "updatedAt": "2026-12-11T14:36:13Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1632"
+      },
+      {
+        "number": 1631,
+        "title": "[FEATURE] Add a setting for the language of review and audit output",
+        "updatedAt": "2026-12-11T09:48:29Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1631"
+      },
+      {
+        "number": 1629,
+        "title": "JavaScript generator declarations are omitted from map and Band indexing",
+        "updatedAt": "2026-12-11T08:17:48Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1629"
+      },
+      {
+        "number": 1627,
+        "title": "docs(benchmarks): dead link to the KuldeepB19 benchmark report (404)",
+        "updatedAt": "2026-12-11T05:09:56Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1627"
+      },
+      {
+        "number": 1620,
+        "title": "What is the point in the core skill to let the LLM to answer what is not (skipped/)checked instead of doing it?",
+        "updatedAt": "2026-12-09T07:30:14Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1620"
+      },
+      {
+        "number": 1617,
+        "title": "Add a ponytail agent that picks the right skill for you (claude --agent ponytail)",
+        "updatedAt": "2026-12-12T21:04:52Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1617"
+      },
+      {
+        "number": 1614,
+        "title": "Band: desktop app sessions are booked under a spare-XXXXXX project, and reuse stays empty",
+        "updatedAt": "2026-12-08T19:04:06Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1614"
+      },
+      {
+        "number": 1610,
+        "title": "need to optimize it for R language",
+        "updatedAt": "2026-12-07T01:41:54Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1610"
+      },
+      {
+        "number": 1596,
+        "title": "Title: Hooks killed by EDR (CrowdStrike Falcon): String.fromCharCode in hook command lines",
+        "updatedAt": "2026-11-30T12:28:44Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1596"
+      },
+      {
+        "number": 1585,
+        "title": "Lazy ladder: add a rung for a maintained, not-yet-installed package before writing lots of own code",
+        "updatedAt": "2026-11-30T18:33:06Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1585"
+      },
+      {
+        "number": 1574,
+        "title": "Hermes: bundled skills register with an empty description, so the index shows bare names and the model loads a wrong one",
+        "updatedAt": "2026-11-28T10:36:48Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1574"
+      },
+      {
+        "number": 1570,
+        "title": "Don't dismiss light mode users, they could be 1/3 of your target audience",
+        "updatedAt": "2026-11-27T18:46:44Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1570"
+      },
+      {
+        "number": 1568,
+        "title": "codex: codebase map trailing newline stripped (.trimEnd), fusing the first user prompt into the last map symbol",
+        "updatedAt": "2026-11-27T08:59:17Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1568"
+      },
+      {
+        "number": 1563,
+        "title": "\"Lazy\" framing leaks beyond code size: projects defer work, thin tests and stretch timescales",
+        "updatedAt": "2026-11-27T15:10:55Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1563"
+      },
+      {
+        "number": 1562,
+        "title": "Band: compact view wraps the Details button onto its own line in VS Code",
+        "updatedAt": "2026-11-25T21:21:32Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1562"
+      },
+      {
+        "number": 1557,
+        "title": "Try SkillOpt-generated rule edits with the existing three-arm benchmark",
+        "updatedAt": "2026-11-24T16:05:42Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1557"
+      },
+      {
+        "number": 1550,
+        "title": "docs/cursor-hooks.md overstates the per-switch ruleset size (5,300 vs ~3,000 chars)",
+        "updatedAt": "2026-11-24T00:43:10Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1550"
+      },
+      {
+        "number": 1548,
+        "title": "OpenCode lists /ponytail-debt's description with literal quotes",
+        "updatedAt": "2026-11-24T00:18:30Z",
+        "url": "https://github.com/DietrichGebert/ponytail/issues/1548"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "codex-schema": {
+    "url": "https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/codex-rs/core/config.schema.json",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/codex-rs/core/config.schema.json",
+    "utc": "2026-12-13T23:47:29.284925+00:00",
+    "sha256": "83cd1b248e191bb1238a42f930af1e1ccd69d0172e2c72f2cdf66d529dd1997b",
+    "revision": "9596d6e4c133bab37753d10b1595fc7c8d772d38"
+  },
+  "codex-hooks": {
+    "url": "https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/codex-rs/hooks/src/lib.rs",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/codex-rs/hooks/src/lib.rs",
+    "utc": "2026-12-13T23:47:29.075914+00:00",
+    "sha256": "222e52b67e9e4752d494d075d191ad004e95fa4f93ce83dd8e79030f399994df",
+    "revision": "9596d6e4c133bab37753d10b1595fc7c8d772d38"
+  },
+  "codex-plugin": {
+    "url": "https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/codex-rs/core/src/plugins/mod.rs",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/codex-rs/core/src/plugins/mod.rs",
+    "utc": "2026-12-13T23:47:29.695782+00:00",
+    "sha256": "da1659191c67fbe3ef38ee7e5e364934de473c809e3117fa8401f46e4b873502",
+    "revision": "9596d6e4c133bab37753d10b1595fc7c8d772d38"
+  }
+}

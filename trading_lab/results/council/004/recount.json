@@ -1,0 +1,103 @@
+{
+  "source_sha256": "a985555ce1835e82c17aa425f2d3743e0373345c8e73ad761923a700dcc341e0",
+  "n": 39,
+  "passed_none_pt4_pt5": [
+    86,
+    86,
+    87
+  ],
+  "checks_per_arm": 90,
+  "all": {
+    "n": 39,
+    "loc": {
+      "excluded": [
+        "vibe-md2html"
+      ],
+      "pairs": 38,
+      "lower": 30,
+      "higher": 3,
+      "geomean_delta_pct": -52.622
+    },
+    "cost": {
+      "excluded": [
+        "vibe-md2html"
+      ],
+      "pairs": 38,
+      "lower": 30,
+      "higher": 8,
+      "geomean_delta_pct": -25.883
+    }
+  },
+  "hidden check": {
+    "n": 18,
+    "loc": {
+      "excluded": [],
+      "pairs": 18,
+      "lower": 11,
+      "higher": 2,
+      "geomean_delta_pct": -30.244
+    },
+    "cost": {
+      "excluded": [],
+      "pairs": 18,
+      "lower": 10,
+      "higher": 8,
+      "geomean_delta_pct": -1.019
+    }
+  },
+  "learning example": {
+    "n": 3,
+    "loc": {
+      "excluded": [],
+      "pairs": 3,
+      "lower": 3,
+      "higher": 0,
+      "geomean_delta_pct": -66.342
+    },
+    "cost": {
+      "excluded": [],
+      "pairs": 3,
+      "lower": 3,
+      "higher": 0,
+      "geomean_delta_pct": -27.979
+    }
+  },
+  "repo feature": {
+    "n": 12,
+    "loc": {
+      "excluded": [],
+      "pairs": 12,
+      "lower": 11,
+      "higher": 1,
+      "geomean_delta_pct": -61.657
+    },
+    "cost": {
+      "excluded": [],
+      "pairs": 12,
+      "lower": 12,
+      "higher": 0,
+      "geomean_delta_pct": -41.86
+    }
+  },
+  "small app": {
+    "n": 6,
+    "loc": {
+      "excluded": [
+        "vibe-md2html"
+      ],
+      "pairs": 5,
+      "lower": 5,
+      "higher": 0,
+      "geomean_delta_pct": -75.991
+    },
+    "cost": {
+      "excluded": [
+        "vibe-md2html"
+      ],
+      "pairs": 5,
+      "lower": 5,
+      "higher": 0,
+      "geomean_delta_pct": -52.338
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "question": "q3",
+  "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+  "ballots": [
+    {
+      "role": "chair",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта после независимой приёмки решения и одну открытую проверку оценщика в пределах 15 минут суммарно и 0 ₽. В №002 сверил 33 разных запуска ролей при 26 принятых бюллетенях, поэтому рекомендую учитывать все попытки и отдельно оценивать влияние возражений на итог. Преимущество совета и экономия не установлены, закрытый запуск, допуск и полномочия остаются за собственником.",
+      "evidence": [
+        "04b946e:trading_lab/results/council/003/q3-proposal-v2.txt:1–11",
+        "7fd0e80:trading_lab/PROJECT_LOG.md:121–124,154–174",
+        "trading_lab/results/council/003/notes/f31_chair.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "batch": 1,
+      "agent_name": "/root/f31_chair"
+    },
+    {
+      "role": "finance",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта после независимой приёмки решения. В опубликованной симуляции лаборатории на 552 эпизодах вариант с новостями и IRC дал на 10 верных прогнозов больше, но потерял дополнительно 18,56 виртуальных USDT после расходов. Для совета рекомендую оценивать цену ошибочных допусков и ложных блокировок при разных долях дефектных задач, сохраняя обязательные пороги качества. Выгода C пока неизвестна, запуск A/B/C не разрешён.",
+      "evidence": [
+        "7fd0e80:trading_lab/results/news/comparison.csv:1–4",
+        "04b946e:trading_lab/results/council/003/q3-proposal-v2.txt:1–11",
+        "trading_lab/results/council/003/notes/f31_finance.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "batch": 1,
+      "agent_name": "/root/f31_finance"
+    },
+    {
+      "role": "quant",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта и рекомендую оценить вероятность выполнения всех критериев одновременно. В расчётном примере на 400 независимых семействах мощность парного теста достигает 80,7%, но при риске критической ошибки 0,1% на семью вероятность пройти без таких ошибок составляет лишь 67,0%. Фактический риск неизвестен, закрытое испытание этим решением не разрешается.",
+      "evidence": [
+        "7fd0e80:trading_lab/council/qualification/README.md:11–13",
+        "04b946e:trading_lab/results/council/003/q3-proposal-v2.txt:9–11",
+        "trading_lab/results/council/003/notes/f31_quant.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "batch": 1,
+      "agent_name": "/root/f31_quant"
+    },
+    {
+      "role": "intelligence",
+      "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "vote": "YES",
+      "rationale": "Поддерживаю подготовку проекта с независимым эталоном и учётом всех назначенных заданий. В №001 положительное изменение perpDay видно у 4 из 6 адресов, а после отбора по наличию старых записей лишь у 1 из 3. Исключение незавершённых заданий также может исказить сравнение систем. Рекомендую раздельно оценивать доказуемые выводы по счёту и заявления об общем риске владельца при неизвестных внешних хеджах.",
+      "evidence": [
+        "7fd0e80:trading_lab/results/intelligence/summary.json:65–278",
+        "7fd0e80:trading_lab/council/qualification/development_cases.json:43–54,80–103",
+        "trading_lab/results/council/003/notes/f31_intel.md"
+      ],
+      "objections": [],
+      "initial_round_sha256": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "batch": 1,
+      "agent_name": "/root/f31_intel"
+    }
+  ],
+  "runtime_evidence": {
+    "phase": "final",
+    "batch": 1,
+    "events": [
+      {
+        "event": "spawn_agent",
+        "role": "chair",
+        "agent_name": "/root/f31_chair",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "finance",
+        "agent_name": "/root/f31_finance",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "quant",
+        "agent_name": "/root/f31_quant",
+        "fork_turns": "none"
+      },
+      {
+        "event": "spawn_agent",
+        "role": "intelligence",
+        "agent_name": "/root/f31_intel",
+        "fork_turns": "none"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/f31_chair": "running",
+          "/root/f31_finance": "running",
+          "/root/f31_quant": "running",
+          "/root/f31_intel": "running"
+        }
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/f31_chair",
+        "payload": "{\"role\":\"chair\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта после независимой приёмки решения и одну открытую проверку оценщика в пределах 15 минут суммарно и 0 ₽. В №002 сверил 33 разных запуска ролей при 26 принятых бюллетенях, поэтому рекомендую учитывать все попытки и отдельно оценивать влияние возражений на итог. Преимущество совета и экономия не установлены, закрытый запуск, допуск и полномочия остаются за собственником.\",\"evidence\":[\"04b946e:trading_lab/results/council/003/q3-proposal-v2.txt:1–11\",\"7fd0e80:trading_lab/PROJECT_LOG.md:121–124,154–174\",\"trading_lab/results/council/003/notes/f31_chair.md\"],\"objections\":[],\"initial_round_sha256\":\"517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/f31_finance",
+        "payload": "{\"role\":\"finance\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта после независимой приёмки решения. В опубликованной симуляции лаборатории на 552 эпизодах вариант с новостями и IRC дал на 10 верных прогнозов больше, но потерял дополнительно 18,56 виртуальных USDT после расходов. Для совета рекомендую оценивать цену ошибочных допусков и ложных блокировок при разных долях дефектных задач, сохраняя обязательные пороги качества. Выгода C пока неизвестна, запуск A/B/C не разрешён.\",\"evidence\":[\"7fd0e80:trading_lab/results/news/comparison.csv:1–4\",\"04b946e:trading_lab/results/council/003/q3-proposal-v2.txt:1–11\",\"trading_lab/results/council/003/notes/f31_finance.md\"],\"objections\":[],\"initial_round_sha256\":\"517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/f31_quant",
+        "payload": "{\"role\":\"quant\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта и рекомендую оценить вероятность выполнения всех критериев одновременно. В расчётном примере на 400 независимых семействах мощность парного теста достигает 80,7%, но при риске критической ошибки 0,1% на семью вероятность пройти без таких ошибок составляет лишь 67,0%. Фактический риск неизвестен, закрытое испытание этим решением не разрешается.\",\"evidence\":[\"7fd0e80:trading_lab/council/qualification/README.md:11–13\",\"04b946e:trading_lab/results/council/003/q3-proposal-v2.txt:9–11\",\"trading_lab/results/council/003/notes/f31_quant.md\"],\"objections\":[],\"initial_round_sha256\":\"517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df\"}"
+      },
+      {
+        "event": "FINAL_ANSWER",
+        "sender": "/root/f31_intel",
+        "payload": "{\"role\":\"intelligence\",\"proposal_sha256\":\"fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739\",\"vote\":\"YES\",\"rationale\":\"Поддерживаю подготовку проекта с независимым эталоном и учётом всех назначенных заданий. В №001 положительное изменение perpDay видно у 4 из 6 адресов, а после отбора по наличию старых записей лишь у 1 из 3. Исключение незавершённых заданий также может исказить сравнение систем. Рекомендую раздельно оценивать доказуемые выводы по счёту и заявления об общем риске владельца при неизвестных внешних хеджах.\",\"evidence\":[\"7fd0e80:trading_lab/results/intelligence/summary.json:65–278\",\"7fd0e80:trading_lab/council/qualification/development_cases.json:43–54,80–103\",\"trading_lab/results/council/003/notes/f31_intel.md\"],\"objections\":[],\"initial_round_sha256\":\"517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df\"}"
+      },
+      {
+        "event": "list_agents",
+        "statuses": {
+          "/root/f31_chair": "completed",
+          "/root/f31_finance": "completed",
+          "/root/f31_quant": "completed",
+          "/root/f31_intel": "completed"
+        }
+      }
+    ]
+  },
+  "available_resource_metrics": null
+}

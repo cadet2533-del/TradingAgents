@@ -1,0 +1,44 @@
+{
+  "billing": {
+    "url": "https://raw.githubusercontent.com/github/docs/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/billing/concepts/product-billing/github-actions.md",
+    "sha256": "1eb412764f4d7f100d3cfe923ef85d447c06c7b6dd9df78966dfe6b9b4fbd9db",
+    "utc": "2026-12-13T23:38:27.573226+00:00",
+    "status": 200
+  },
+  "hosted": {
+    "url": "https://raw.githubusercontent.com/github/docs/670f79d1998c3d8f0ad13a6c890e88ad0a85e68b/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md",
+    "sha256": "8469de040e283fea4a065f005b5d34422265313175e0c4b8101abe03daee6749",
+    "utc": "2026-12-13T23:38:27.766969+00:00",
+    "status": 200
+  },
+  "voice-model": {
+    "url": "https://raw.githubusercontent.com/QwenLM/Qwen3.5/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md",
+    "sha256": "a71ec46607f81d6056336fb0a8431a26a1c7d8db6ac568a0c021c36f1ed3c92e",
+    "utc": "2026-12-13T23:37:50.341007+00:00",
+    "status": 200
+  },
+  "asset-build": {
+    "url": "https://raw.githubusercontent.com/9darlen/llm-model-assets/9404841d75384c77b9b65c7ab6728b3ad3f3888b/.github/workflows/fetch-models.yml",
+    "sha256": "cfd47b292650b75e3b000d462b970dfe3180685b1102c58c7b34062efb70f99c",
+    "utc": "2026-12-13T23:37:50.591946+00:00",
+    "status": 200
+  },
+  "mirror-list": {
+    "url": "https://github.com/9darlen/llm-model-assets/releases/download/models-v1/SOURCES.json",
+    "sha256": "b7d20c305599cdfc1da11175582d07ddf51bd956e3bb37a6c88c5868e5c84fcd",
+    "utc": "2026-12-13T23:37:50.928681+00:00",
+    "status": 200
+  },
+  "llama-assets": {
+    "url": "https://github.com/ggml-org/llama.cpp/releases/expanded_assets/b13120",
+    "sha256": "427d8386b835fe19640c80baedd12ef97d5b646ed26ec0238e432ee9b18e568d",
+    "utc": "2026-12-13T23:37:51.253035+00:00",
+    "status": 200
+  },
+  "llama-rights": {
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b13120/LICENSE",
+    "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "utc": "2026-12-13T23:37:51.534619+00:00",
+    "status": 200
+  }
+}

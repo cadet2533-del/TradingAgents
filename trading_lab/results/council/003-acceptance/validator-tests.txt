@@ -1,0 +1,26 @@
+test_changed_initial_packet (trading_lab.council.test_validate.CouncilTest.test_changed_initial_packet) ... ok
+test_changed_proposal_or_role (trading_lab.council.test_validate.CouncilTest.test_changed_proposal_or_role) ... ok
+test_dissent (trading_lab.council.test_validate.CouncilTest.test_dissent) ... ok
+test_early_final (trading_lab.council.test_validate.CouncilTest.test_early_final) ... ok
+test_missing_duplicate (trading_lab.council.test_validate.CouncilTest.test_missing_duplicate) ... ok
+test_nonparallel (trading_lab.council.test_validate.CouncilTest.test_nonparallel) ... ok
+test_old_protocol (trading_lab.council.test_validate.CouncilTest.test_old_protocol) ... ok
+test_overlapping_batches (trading_lab.council.test_validate.CouncilTest.test_overlapping_batches) ... ok
+test_thread_reuse (trading_lab.council.test_validate.CouncilTest.test_thread_reuse) ... ok
+test_unanimous (trading_lab.council.test_validate.CouncilTest.test_unanimous) ... ok
+test_unresolved_objection (trading_lab.council.test_validate.CouncilTest.test_unresolved_objection) ... ok
+test_wrong_batch (trading_lab.council.test_validate.CouncilTest.test_wrong_batch) ... ok
+test_changed_initial_packet (trading_lab.council.test_validate.RuntimeTest.test_changed_initial_packet) ... ok
+test_dissent_and_abstention (trading_lab.council.test_validate.RuntimeTest.test_dissent_and_abstention) ... ok
+test_inherited_context (trading_lab.council.test_validate.RuntimeTest.test_inherited_context) ... ok
+test_invalid_sender_or_modified_ballot (trading_lab.council.test_validate.RuntimeTest.test_invalid_sender_or_modified_ballot) ... ok
+test_missing_ballot (trading_lab.council.test_validate.RuntimeTest.test_missing_ballot) ... ok
+test_missing_completion_or_wrong_batch_order (trading_lab.council.test_validate.RuntimeTest.test_missing_completion_or_wrong_batch_order) ... ok
+test_no_parallel_snapshot (trading_lab.council.test_validate.RuntimeTest.test_no_parallel_snapshot) ... ok
+test_real_interface_shape_unanimous (trading_lab.council.test_validate.RuntimeTest.test_real_interface_shape_unanimous) ... ok
+test_reused_name (trading_lab.council.test_validate.RuntimeTest.test_reused_name) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.022s
+
+OK

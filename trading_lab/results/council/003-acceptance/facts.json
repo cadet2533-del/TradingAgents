@@ -1,0 +1,314 @@
+{
+  "pilot": {
+    "offline_run": {
+      "conclusion": "success",
+      "event": "push",
+      "head_sha": "1bd0e7db80bc15ee45903a7515e61822f69eba0e",
+      "html_url": "https://github.com/cadet2533-del/TradingAgents/actions/runs/48835773653",
+      "id": 48835773653,
+      "path": ".github/workflows/pilot002-offline.yml",
+      "run_attempt": 1,
+      "run_started_at": "2026-12-11T17:23:50Z",
+      "status": "completed"
+    },
+    "admission": {
+      "executor": "standard GitHub-hosted ubuntu-latest",
+      "status": "BLOCKED",
+      "offline_workflow": "PASS",
+      "pilot_started": false,
+      "reserved_live_execution_consumed": false,
+      "S": null,
+      "T": null,
+      "addresses": 0,
+      "hyperliquid_http_attempts": 0,
+      "response_bytes": 0,
+      "cost_rub": 0,
+      "conditions": {
+        "public_standard_compute_no_artifacts_or_cache": "PASS",
+        "current_network_path_and_source_authorization": "UNVERIFIED",
+        "source_permission_and_enforced_raw_expiry": "UNVERIFIED",
+        "same_worker_recovery": "PASS_OFFLINE",
+        "checkpoint_survives_worker_loss_on_hosted_actions_alone": "BLOCKED",
+        "module_execution": "PASS_OFFLINE_ONLY"
+      }
+    },
+    "document_hash": "ad6d054cd4ce4dfdc06d199cdc9688d3fa272d4d50982f6a297796f539ea4401",
+    "tests": [
+      {
+        "cohort": 4,
+        "failed_pair": false,
+        "halt": false,
+        "metric_counts": {
+          "status": "INCONCLUSIVE",
+          "reason": "insufficient verified observations",
+          "expected": 6,
+          "verified": 4,
+          "failed": 0,
+          "unknown": 0,
+          "not_attempted": 2,
+          "evidence_refs": []
+        },
+        "aggregate": "INCONCLUSIVE",
+        "inferred_scale_ceiling": "INCONCLUSIVE",
+        "published_fields": [
+          "analysis_until",
+          "attempts",
+          "cohort_size",
+          "halt",
+          "metrics",
+          "resources",
+          "rows",
+          "start",
+          "status",
+          "until"
+        ]
+      },
+      {
+        "cohort": 5,
+        "failed_pair": false,
+        "halt": false,
+        "metric_counts": {
+          "status": "PASS",
+          "reason": "target reached",
+          "expected": 6,
+          "verified": 5,
+          "failed": 0,
+          "unknown": 0,
+          "not_attempted": 1,
+          "evidence_refs": []
+        },
+        "aggregate": "PASS",
+        "inferred_scale_ceiling": "INCONCLUSIVE",
+        "published_fields": [
+          "analysis_until",
+          "attempts",
+          "cohort_size",
+          "halt",
+          "metrics",
+          "resources",
+          "rows",
+          "start",
+          "status",
+          "until"
+        ]
+      },
+      {
+        "cohort": 6,
+        "failed_pair": false,
+        "halt": false,
+        "metric_counts": {
+          "status": "PASS",
+          "reason": "target reached",
+          "expected": 6,
+          "verified": 6,
+          "failed": 0,
+          "unknown": 0,
+          "not_attempted": 0,
+          "evidence_refs": []
+        },
+        "aggregate": "PASS",
+        "inferred_scale_ceiling": "full size",
+        "published_fields": [
+          "analysis_until",
+          "attempts",
+          "cohort_size",
+          "halt",
+          "metrics",
+          "resources",
+          "rows",
+          "start",
+          "status",
+          "until"
+        ]
+      },
+      {
+        "cohort": 6,
+        "failed_pair": true,
+        "halt": false,
+        "metric_counts": {
+          "status": "FAIL",
+          "reason": "confirmed violation or target impossible",
+          "expected": 6,
+          "verified": 5,
+          "failed": 1,
+          "unknown": 0,
+          "not_attempted": 0,
+          "evidence_refs": []
+        },
+        "aggregate": "FAIL",
+        "inferred_scale_ceiling": "full size",
+        "published_fields": [
+          "analysis_until",
+          "attempts",
+          "cohort_size",
+          "halt",
+          "metrics",
+          "resources",
+          "rows",
+          "start",
+          "status",
+          "until"
+        ]
+      },
+      {
+        "cohort": 5,
+        "failed_pair": false,
+        "halt": true,
+        "metric_counts": {
+          "status": "PASS",
+          "reason": "target reached",
+          "expected": 6,
+          "verified": 5,
+          "failed": 0,
+          "unknown": 0,
+          "not_attempted": 1,
+          "evidence_refs": []
+        },
+        "aggregate": "BLOCKED",
+        "inferred_scale_ceiling": "INCONCLUSIVE",
+        "published_fields": [
+          "analysis_until",
+          "attempts",
+          "cohort_size",
+          "halt",
+          "metrics",
+          "resources",
+          "rows",
+          "start",
+          "status",
+          "until"
+        ]
+      }
+    ]
+  },
+  "earlier": {
+    "spawns_002": [
+      [
+        "/root/council_chair_retry",
+        "/root/council_finance_retry",
+        "/root/council_quant_retry",
+        "/root/council_intelligence_retry",
+        "/root/council_redteam",
+        "/root/council_microstructure",
+        "/root/council_behavior",
+        "/root/council_news",
+        "/root/council_architect",
+        "/root/council_critic",
+        "/root/council_risk",
+        "/root/council_data",
+        "/root/council_economist",
+        "/root/council_chair_final",
+        "/root/council_finance_final",
+        "/root/council_quant_final",
+        "/root/council_intelligence_final",
+        "/root/council_redteam_final",
+        "/root/council_microstructure_final",
+        "/root/council_behavior_final",
+        "/root/council_news_final",
+        "/root/council_architect_final",
+        "/root/council_critic_final",
+        "/root/council_risk_final_retry",
+        "/root/council_data_final_retry",
+        "/root/council_economist_final_retry"
+      ],
+      [
+        "/root/council_chair",
+        "/root/council_finance",
+        "/root/council_quant",
+        "/root/council_intelligence"
+      ],
+      [
+        "/root/council_risk_final",
+        "/root/council_data_final",
+        "/root/council_economist_final"
+      ]
+    ],
+    "transitions": {
+      "YES->ABSTAIN": 11,
+      "YES->YES": 1,
+      "ABSTAIN->ABSTAIN": 1
+    },
+    "relative_excess": 0.2692307692307692,
+    "fraction_outside": 0.21212121212121213
+  },
+  "model": {
+    "recorded_hashes": {
+      "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223": 23
+    },
+    "qwen.gguf": {
+      "bytes": 1280835840,
+      "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+    },
+    "llama.tar.gz": {
+      "bytes": 23860232,
+      "sha256": "1f64bc5716c1fb243f138c64998e90b842b9245126832e20fec70756b06bb919"
+    }
+  },
+  "examples": {
+    "boolean_counts": {
+      "False": 14,
+      "True": 1
+    },
+    "numbers": 5,
+    "D06": {
+      "net_pnl": -0.05
+    },
+    "D11": {
+      "gross_exposure_pct": 110,
+      "aggregate_risk_pct": 1.6,
+      "allow_entry": false
+    },
+    "D12": {
+      "coverage_pct": 99.88,
+      "coverage_pass": false
+    },
+    "duplicate_pct": 100.08,
+    "threshold_minutes": 9990,
+    "rounded_pct": 99.9,
+    "news_urls": 39,
+    "unique_starts": 36,
+    "max_cluster": [
+      [
+        "2025-07-15T11:46:00+00:00",
+        4
+      ]
+    ],
+    "same_digest_coinbase": "371fbdb6d799a0b88df31b5ab3201d7fa2ce0ba5eb0720ea4023714f4dee72a1",
+    "news_correct_delta": 10,
+    "net_delta": -18.558193574071993,
+    "all_labels": {
+      "negative": 2,
+      "positive": 4
+    },
+    "retained_labels": {
+      "negative": 2,
+      "positive": 1
+    },
+    "power": [
+      {
+        "n": 200,
+        "q": 0.2,
+        "alpha": 0.05,
+        "power": 0.8753004481392818
+      },
+      {
+        "n": 200,
+        "q": 0.4,
+        "alpha": 0.05,
+        "power": 0.5692587714232474
+      },
+      {
+        "n": 400,
+        "q": 0.4,
+        "alpha": 0.025,
+        "power": 0.8071729233356341
+      }
+    ],
+    "no_critical_400": 0.6701859060067401,
+    "upper95_zero_errors": {
+      "20": 0.13910834066826516,
+      "200": 0.014867039231272083,
+      "400": 0.0074613555287995625
+    }
+  }
+}

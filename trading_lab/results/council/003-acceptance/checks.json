@@ -1,0 +1,1404 @@
+{
+  "snapshot": "a15509f99e98b459280645385f61255808aeef19",
+  "review": "eb72bb964f88d95a80155cf8bca28922e3f34d3c",
+  "manifest_sha256": "34e3fcad1da08454698030dfbb9516e5badae5605f8e01a618b8066896b09cb1",
+  "verified": {
+    "PROPOSALS-v2.sha256": "072d75d8929d273defc63ec59fe7e9084b3d86de137b22fc46075c527bfc73b1",
+    "PROPOSALS.sha256": "b17c92b62e65cc227d99344d86f7e73be8dcafe817de86fe59e5343ed1a035e3",
+    "Q1-RESULT.sha256": "df3d2968d264efa0853085c28e9235035a07c4c9bb533187df0f5ed320dd3dda",
+    "Q3-INITIAL.sha256": "c0e144d03d2877a4840b6937e53b037d0206901b25f3e075903bb9b7aaf9fe9a",
+    "README.md": "bba30aaafcdf63b1ae67cc754cb339690274746319e93005b1ccbeb691ad667e",
+    "continuation-instructions.md": "76ec72089e645883edf3a4d447a1d0e0470c2de46fa228d88374ec0facf629b1",
+    "notes/c32_beh.md": "ac425df6454b5fd4567abab6e7742c55bcb79e7ea10e45ab6361e35e744b3920",
+    "notes/c32_micro.md": "6f0c585c260ab18f3528e71fd5cb7e640c2fd953e5ec3821ded813bf1972fadd",
+    "notes/c32_red.md": "7927990b3e7ed4b71c6edc5b7eee2808e4ed148fdb7f05d65f2622aa175df1db",
+    "notes/c33_arch.md": "0bca193bcd53b4e8858f3fecb21abfab73a56815a257b5441c45e4fa30294f41",
+    "notes/c33_critic.md": "902d1747c5aa0a00bdc0f36ec1fa1da1a895ddf06a43750499f7aedb355e4f39",
+    "notes/c33_news.md": "73e8a288e551cfe390b973202b29d44dc70424b6ec687cb47b26155c8d9be238",
+    "notes/c34_data.md": "1b57d3b8b64d2f69b0eb04515229092a5896cd51714b803585478d51b1e22cbf",
+    "notes/c34_econ.md": "5b0c48ad44c499326d969f8668cba8adb2ee3562d6719015bb95b50710cffb64",
+    "notes/c34_risk.md": "c470d46433bc8a92bde4f9ff97068aca5687a30121e6f71209c2bf45df4209a2",
+    "notes/f31_chair.md": "816aebc37935cd91a7a278cbe2698dedea9be50f18b7069ee70f8e646ceb173c",
+    "notes/f31_finance.md": "c9255e4d716ec391c7858682f44a688e10a8b0a9b443323c39091abd070c50b9",
+    "notes/f31_intel.md": "090bb1f46f24de10ab1d2bb699e779358a682227c3629b561f2fd02ded68a803",
+    "notes/f31_quant.md": "bb3fa8a84b450297e9f7f03675a666eae37226cf0fb59c8a4fd6a46f6f47825c",
+    "notes/f32w_beh.md": "0291d992b032c3c6f11015622889a0c62cfd84ff09f2abaca9c379bae03b3ee6",
+    "notes/f32w_micro.md": "8c52fab0f737e38922b7486cc5d10e6956df215855a2e30a026af069060901ac",
+    "notes/f32w_red.md": "79d0874a92801ccdfbe377cd765c2d7d48b1f9f67d94da932905aa515f40d75d",
+    "notes/f33w_arch.md": "4d371435e39983121204b8f75ac45081ccbea183ba625d0f435ffbeeb7fd69f9",
+    "notes/f33w_critic.md": "d9e8c47d49a25ff4cb6bd4bf32c9171d62aa149c861a30b469772cc42a5f03d0",
+    "notes/f33w_news.md": "f29e773fe7035f397918234a36f3fd6250f2ad2ddcb7fdc76ec92744e3e3e144",
+    "notes/f34w_data.md": "1b5b9f750a45f77ebcb9fe3e786aefc030c6d199c46240c54989b31427af93b1",
+    "notes/f34w_econ.md": "fcf44b2488e9461a9d95d505c2812763e13c16dc120076dfa339d538da6d3e50",
+    "notes/f34w_risk.md": "1321689f8c7381fd0f2451a3615e0668a10d96b2209baabede92274e50575cec",
+    "notes/i31_chair.md": "5a05c92191d6c4082ec0dbc680a48095e862970057b3698ba37ab2c3f583d432",
+    "notes/i31_finance.md": "796378501055a4c5632133bd5695c93fc7b33e48e0cf7e1f7985d9b816a94eb3",
+    "notes/i31_intel.md": "3cdefc2bb4a4b06abc79c3bdd180d2c971c2247443f1f83eadfa7028fee50a3c",
+    "notes/i31_quant.md": "012764367dbf86af67761512bd1a9652c6cab649bca246d8cf59c22df316b518",
+    "notes/i32_beh.md": "925252d7f3b72d454ff94e2b19668cabf5f2c58b5e12291be69f9e7b47dd63e3",
+    "notes/i32_micro.md": "6d1b714f2103546fc34a3811a809c891603600f51e6b96b4aca963fb72b0fa13",
+    "notes/i32_red.md": "11349b6961021efa9f8d50fc1c51182eec0df347bf5861ec7338d875a77b18d0",
+    "notes/i33_arch.md": "2fc3d90d25b614ab312c29af293aa0deb5daef5d7dc92682352e0f37464b506d",
+    "notes/i33_critic.md": "d7aa452e8d979ca19614fc3dfd5be4c6b397cac63e446a40586d4dacd407f36a",
+    "notes/i33_news.md": "a77e2e0c3fbee67964a621016ce0576c55422fda57971b0df933225e8edccc7f",
+    "notes/i34_data.md": "18c2d7dd01426197eacb4c45caa4e2a5d21816fff2b3aef100706837f2e7c66f",
+    "notes/i34_econ.md": "0117e05d509bd5b8beb7458c2610848937e9f257fb33a1b224a3243766509317",
+    "notes/i34_risk.md": "5d7d373d5b01a69f9c2b26a462b1df8ca480b79363adbe31b3f33ba0c8b4bce4",
+    "q1-assignment.md": "52d68a1f511fa27b79527f9b42fe760ddb2e749bf5cda2c3f5d23eeeaa631391",
+    "q1-final-01.json": "1afc9710e527d4a295fc141bde28138e99fd76b73794b0700cf3bf31cbd49e6b",
+    "q1-final-02-resume.md": "3e4fd124aa5865072a5f5ae6d2815b02c9c46e075b1578c70f0de09f423b99fa",
+    "q1-final-02.json": "5cac579eb4943536e3718b65c74348ca5b1179ae797b54fe278e929b79fb40db",
+    "q1-final-03.json": "8771ea1376641d856b5d3fd14f3f2b0c3eb512ac706baa9e0b99bc8b0a1a2cc7",
+    "q1-final-04.json": "fa44ea1072c8bc044edc2ff941cb4c8253d2d7a8c7793a8ab04d4a7ed2958ced",
+    "q1-initial-01.json": "f5102f987d4f35fefd8e542fb79c0c55f57b3700c981eda22ea30e68f7b64d77",
+    "q1-initial-02.json": "e10cd83598465e5a2fa303e24954e01ffe1549855e1c660c44f944a2d9622448",
+    "q1-initial-03.json": "4d5cb6ec3bf4e07150b55082a2b430311adf62d96f45cfc035f5c0e51c1c925a",
+    "q1-initial-04.json": "edcf3407c1bd77100ee10f0c28d56feea2b8ae523c0e23b42b3953849075c735",
+    "q1-initial.json": "077ac050f3e4fa37b959166814e4f863fe794df2a4af02a6d927361626bd5eae",
+    "q1-proposal.txt": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+    "q1-record.json": "f07c68d58b0bdcededa31c5371bc919ecaa54de4bd8356a7f03c97edccfd3bc8",
+    "q1-validation.txt": "4e725b2e3ea4825df502bb7227a52e166203731af6ebc121bb8df0d904347bde",
+    "q1-verdict.json": "f466ea87446e9484d6968d45eff9595a7eb5c66cb2c14e6773dccdc1a111a6e1",
+    "q2-assignment.md": "aef713e44491b6dfb90034e6cdc0478856111c9eedab3abb02f971cf1791795d",
+    "q2-final-01-interrupted.md": "9ece33ae60285d1bb32c6a095abba3b2c27c2964dc6415f539d8f489b381012e",
+    "q2-final-01-resume.md": "420c4f8ecefed1846b52d9ccb8aa6743ddcbe0fbf6c08aa8a6a1320a34af870b",
+    "q2-final-01.json": "03ac8fcc696d156aae17cd6f09154a6ade1ab7147c68ea5ad32bb84f9cd0806e",
+    "q2-final-02.json": "ac16319fb5f34ebfc484bd60de757ef3001745c87e5f1d5734546fdb52f1cacf",
+    "q2-final-03-resume.md": "c65d3116bcf2c8ca8eacd61198d3f89a78bf0ca438dbd7141085fc102ae47b8c",
+    "q2-final-03.json": "b9d235022001951db84e8232f93b69ea8694f8214bbe3b6c22cd5a4f23862d79",
+    "q2-final-04.json": "3bd09d23c44281c36b69e00d4d2d7b3470a784399e5c939d19fc3693ed2c136f",
+    "q2-initial-01.json": "571d4c96d4c317f00475029fc5d3235dfd259474969b1db051af7942aa6a0ddc",
+    "q2-initial-02.json": "adaf2a8fc0ce19a3e22f16ea59fa37f4db9dedba57edfa99a77bda63960770d1",
+    "q2-initial-03.json": "afb4110471d974fcdc4483feef0fc25dd37732d31f98975fa42618edcb093588",
+    "q2-initial-04.json": "9f8207686fbdc8954823c63b95243df588a8bb1d02a40379a7289e0405291ffd",
+    "q2-initial.json": "b58d4a6c8d3397627850ef94e0f402d70710ff8ce19e088a2998193380730146",
+    "q2-proposal.txt": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+    "q2-record.json": "876c6529b4d0a9d2eab839bc5b9789cb3ee5b9c48cda62d39535f63f3c6b7287",
+    "q2-validation.txt": "4e725b2e3ea4825df502bb7227a52e166203731af6ebc121bb8df0d904347bde",
+    "q2-verdict.json": "f466ea87446e9484d6968d45eff9595a7eb5c66cb2c14e6773dccdc1a111a6e1",
+    "q3-assignment.md": "d14aeaa12e89153b3f0437120edaec32a843dbfe9e9b9391087e17003f9e2fb9",
+    "q3-final-01.json": "5d87bbc6c187f6a44f1ebf1337ad8057aaddd8fdf0fd4e14379ade7376f51b66",
+    "q3-final-02.json": "400574c2175b35f2ccb3fe413f45dfc5758ec63a3c6cbc2a523813438329fca4",
+    "q3-final-03.json": "1bd169e67ba47cf5fb83b9082c473789b5a6de7e23ff556fd2818698b87ed1cd",
+    "q3-final-04.json": "5cd2c92daefc900058d89a7cef04906ba1b41f851aeedefaf0439e565985a8eb",
+    "q3-final-resume.md": "c89f11fbf2fc731653748f2f9d6a3557e18ebf4d2fedb6b3b7c8b51fc206df14",
+    "q3-initial-01.json": "15c0f15d0305a83fbbfa94f0929771abcfe271e336353a4088293a0ba611ef28",
+    "q3-initial-02-resume.md": "c1d3778b2ff54184cfae93effbde3e94e4c325da349a81aa9f09cd7fbe7bf5d2",
+    "q3-initial-02.json": "72740532a5faba4762626b0072c606c41b3cd51de3d504164b586582619ea8a9",
+    "q3-initial-03.json": "2146f4153c0e3ad08a7bc91ed9d3e217a9af546f9146e822b84b43ed53f092f7",
+    "q3-initial-04.json": "582434a130b053c275aac68538130ea9b6400772b97841ad2adf5927728b6a4f",
+    "q3-initial.json": "7197fd2fe137349346746019010fa9c2605323b2ccbe167ab85f233fea3829ab",
+    "q3-instructions.md": "c30bc09d2179b204164e41d1dd3fdfec3fa2862b5d80747c9ffa8f902c903710",
+    "q3-proposal-v2.txt": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+    "q3-proposal.txt": "aa1c08d7bbae8e466e13abcdf31e2d72ebe9d46859305f6318d9f3070bab8b2e",
+    "q3-record.json": "fa159d43ff1dd16f2648f9c93d9e84a93170086b72e52d7d92fe97f67ae5f9a9",
+    "q3-revision.md": "5f56e6fec86e2ab613690b28a568afba17460da3778f229e7ef556b3c41a25c2",
+    "q3-validation.txt": "4e725b2e3ea4825df502bb7227a52e166203731af6ebc121bb8df0d904347bde",
+    "q3-verdict.json": "f466ea87446e9484d6968d45eff9595a7eb5c66cb2c14e6773dccdc1a111a6e1",
+    "sources.md": "4bf4b12452085fabec61285e9ee5b35370c2afb77b76765918ba4332fb15c454",
+    "verify_snapshot.py": "687b37e01fe63eb392381c45a710962bdcc4de83bf96a6cd5c8cd029d28f2eb5"
+  },
+  "manifests": {
+    "MEETING.sha256": 94,
+    "PROPOSALS-v2.sha256": 5,
+    "PROPOSALS.sha256": 3,
+    "Q1-RESULT.sha256": 3,
+    "Q3-INITIAL.sha256": 16
+  },
+  "decisions": {
+    "q1": {
+      "freeze": "65f05707db78f498aea4754ef964b4a0051c25ad",
+      "proposal": "2469d28fe5f5ea4dad86c523355a881036d49031c123745153d1763fc83417d7",
+      "initial": "3a90a03aa840bdbb6bd889d8a5d6c378b6ad7f7076528bedd31276a2c858707c",
+      "packet_commit": "5010473c7f240a261bd5a51b6694148bfd164606",
+      "groups": [
+        {
+          "file": "q1-initial-01.json",
+          "commit": "82c4152ce3da20842c55bcad3a3d257034494810",
+          "events": 10,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_i_finance",
+              "role": "finance",
+              "payload_sha256": "5c73b42309c46c24eb49eac32e3cdb7b14007c4fd0271ff786e03774364f9dff",
+              "attachment": null,
+              "evidence_links": 7,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/m003_q1_i_chair",
+              "role": "chair",
+              "payload_sha256": "564083b77e86d6107752f8c456c3c6ec6387767c30b46836a116965a6ed83a46",
+              "attachment": null,
+              "evidence_links": 9,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/m003_q1_i_quant",
+              "role": "quant",
+              "payload_sha256": "26eb7f6f3e80aa60c0e53903f0f2c4576f176a51853b3edea27dacaffdb25a2f",
+              "attachment": null,
+              "evidence_links": 9,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/m003_q1_i_intel",
+              "role": "intelligence",
+              "payload_sha256": "3f156c89968481b4d757da76cfabd2a6d8321419a7d5ca53c0807484c433ed6f",
+              "attachment": null,
+              "evidence_links": 9,
+              "local_copies": {}
+            }
+          ]
+        },
+        {
+          "file": "q1-initial-02.json",
+          "commit": "50b28b3caa9a2aa8e573be9bd85cebb32cc76fc5",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_i_beh",
+              "role": "behavior",
+              "payload_sha256": "3a75f41546b664e11734435ec847b6a087679b2857e21516673c8cfe50ac1535",
+              "attachment": null,
+              "evidence_links": 9,
+              "local_copies": {
+                "json": {
+                  "sha256": "ce38394d6377f834b9f53ac34dffb79842b61b564691f1f72618ae40f7c68ae9",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_i_micro",
+              "role": "microstructure",
+              "payload_sha256": "0d57d29860a85cc26a9662e59885d2f67a2f2f9220fee02049e5e9a1abd73230",
+              "attachment": null,
+              "evidence_links": 11,
+              "local_copies": {
+                "json": {
+                  "sha256": "7d9d750a835df543d9939f1361d7d4b892845ae2f3555994d987f062b83ef698",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_i_red",
+              "role": "redteam",
+              "payload_sha256": "7e434476b3241614e2f711ca0945a15b10b28ec3199922e33a78e328e0096760",
+              "attachment": null,
+              "evidence_links": 12,
+              "local_copies": {
+                "json": {
+                  "sha256": "194fd449607896b225e9a553fb5e80d35bb9744209810bdc9ae5740ee2a3ca1c",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q1-initial-03.json",
+          "commit": "8fb26069655e52e520a118154184029656ea16ed",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_i_arch",
+              "role": "architect",
+              "payload_sha256": "2382ee2222a287b04e747c7b2bca3d9a0cffa21ed176a73f6a1ed028ee9a6e84",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "7f754c3c9648730761fe8b0b400372f696d8a922970ccb62db25b10ccd7855ab",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_i_news",
+              "role": "news",
+              "payload_sha256": "81483780b6a8de6c3748230076909b8bbe81b349dda938eacc604b62d1857fb6",
+              "attachment": null,
+              "evidence_links": 8,
+              "local_copies": {
+                "json": {
+                  "sha256": "81483780b6a8de6c3748230076909b8bbe81b349dda938eacc604b62d1857fb6",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_i_critic",
+              "role": "critic",
+              "payload_sha256": "9c6cb3d02deb87788f8a7296b831784fa36c600ce3f15f73998bff1c145adc10",
+              "attachment": null,
+              "evidence_links": 11,
+              "local_copies": {
+                "json": {
+                  "sha256": "a9b8228b2f969cf2910609ec54c56e553fc713c95e1ec24a8f2f48a6f453fc61",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q1-initial-04.json",
+          "commit": "5010473c7f240a261bd5a51b6694148bfd164606",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_i_econ",
+              "role": "economist",
+              "payload_sha256": "a0033c2fbb593d87c51388da2a8b31f1138ee2ea2179c5bd509b37f0d10ff066",
+              "attachment": null,
+              "evidence_links": 8,
+              "local_copies": {
+                "json": {
+                  "sha256": "4ab051a0b3ba91fb2c0b68e5f202895c5dcd3757e667dee15ce93c6f24cfe2de",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_i_data",
+              "role": "data",
+              "payload_sha256": "c649c15084ead57959237ef68f77a13caa48c13f940d0877e7a5c772c938865a",
+              "attachment": null,
+              "evidence_links": 10,
+              "local_copies": {
+                "json": {
+                  "sha256": "c649c15084ead57959237ef68f77a13caa48c13f940d0877e7a5c772c938865a",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_i_risk",
+              "role": "risk",
+              "payload_sha256": "fd067b16ed487531643317b4ca62e18b9aeaca52d94402bdcc2e6a71b67ddc03",
+              "attachment": null,
+              "evidence_links": 10,
+              "local_copies": {
+                "json": {
+                  "sha256": "fd067b16ed487531643317b4ca62e18b9aeaca52d94402bdcc2e6a71b67ddc03",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q1-final-01.json",
+          "commit": "9ebded289a69f0fe5b73004c64e6087fe611b647",
+          "events": 10,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_f_finance",
+              "role": "finance",
+              "payload_sha256": "e004d519e5cde18a55dbb710ac7219f8ea027120ae87a88b26488433ecd1a47c",
+              "attachment": null,
+              "evidence_links": 11,
+              "local_copies": {
+                "json": {
+                  "sha256": "b064da93c3246712ebd5add5ade2cceb23fa462ac83fc2fd519ab4da5d19f0aa",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_chair",
+              "role": "chair",
+              "payload_sha256": "016ae92cc83075f37132090389e5739c27a55ab1e471581c6c4fbbd76af78991",
+              "attachment": null,
+              "evidence_links": 12,
+              "local_copies": {
+                "json": {
+                  "sha256": "016ae92cc83075f37132090389e5739c27a55ab1e471581c6c4fbbd76af78991",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_quant",
+              "role": "quant",
+              "payload_sha256": "c22aa216d01786a2e3c644d45f53746042e46d20da652b34112a0def33588c00",
+              "attachment": null,
+              "evidence_links": 15,
+              "local_copies": {
+                "json": {
+                  "sha256": "c22aa216d01786a2e3c644d45f53746042e46d20da652b34112a0def33588c00",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_intel",
+              "role": "intelligence",
+              "payload_sha256": "b21f64d0aa6605268165873cbda34bfd8e7d1391e9ad782d6cb8cc704f44e448",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "b21f64d0aa6605268165873cbda34bfd8e7d1391e9ad782d6cb8cc704f44e448",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q1-final-02.json",
+          "commit": "c4b560bee4330cad8e83ca41e4fb115229c36b0b",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_f_beh",
+              "role": "behavior",
+              "payload_sha256": "e09818218db6cf80054dec376318671cb1802900fedac8a19d463f1d8ca9c4b1",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "bfea30e0c9b3934b227c76af32030812335b3306ee3b6f54db780927e128ec29",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_red",
+              "role": "redteam",
+              "payload_sha256": "331ab3276ff3f2c629977b5ba5926867fec572d149b6ea4cba0fed7c2a1516ce",
+              "attachment": null,
+              "evidence_links": 14,
+              "local_copies": {
+                "json": {
+                  "sha256": "331ab3276ff3f2c629977b5ba5926867fec572d149b6ea4cba0fed7c2a1516ce",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_micro",
+              "role": "microstructure",
+              "payload_sha256": "18848330727811fc3f95490969586c8f84e4786cf0efacce4c4c4c9d653bdfe3",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "bb1bad548afc06b9bdf1f96750e81bbeb856a7bd307693a6ce6566e25ebd917f",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q1-final-03.json",
+          "commit": "be1eac26bacebfca8362b70b97fab42a991ab180",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_f_critic",
+              "role": "critic",
+              "payload_sha256": "5be1aa944a721f1b30254464900eb591f5c25abd8d1baafbd8545ca9ebc7f9e2",
+              "attachment": null,
+              "evidence_links": 12,
+              "local_copies": {
+                "json": {
+                  "sha256": "1201d8f727c9e529f17680c3e9c3be21ae051aed9f9ac2e4d98a04228277c192",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_arch",
+              "role": "architect",
+              "payload_sha256": "c0468b268a4ccb9ad03844e9a1d1aa644e3590b72562a02ef8c4cddff25c3c22",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "0d2cd7669717138dfb60d613c7b1554e7dfa7a13c6b645737e840621c3cd8521",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_news",
+              "role": "news",
+              "payload_sha256": "46125ae3a0bb011e86b3dae7256fa4bdc09e8bf487064549443b41a1cf61442a",
+              "attachment": null,
+              "evidence_links": 12,
+              "local_copies": {
+                "json": {
+                  "sha256": "46125ae3a0bb011e86b3dae7256fa4bdc09e8bf487064549443b41a1cf61442a",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q1-final-04.json",
+          "commit": "2458971be6631492a78db46f854f010fe99fb7d0",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q1_f_risk",
+              "role": "risk",
+              "payload_sha256": "9d4b5a8c68b2a830ce05cdd385d815a92312b303aa342b59575e0643bbb460bf",
+              "attachment": null,
+              "evidence_links": 12,
+              "local_copies": {
+                "json": {
+                  "sha256": "e865941383e96408a1978c24ff489e2eeb397d97b4180a7a62efa67bb2785f6c",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_econ",
+              "role": "economist",
+              "payload_sha256": "488129cac917f4f990772d1a56291b62507b7831a9268ee2d4a09ce7aaaaf90a",
+              "attachment": null,
+              "evidence_links": 12,
+              "local_copies": {
+                "json": {
+                  "sha256": "c34e85b0cb0f807d4030d919933244d8e372e547241330ab820a8b1c81f87878",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q1_f_data",
+              "role": "data",
+              "payload_sha256": "5f37270d086dfff48d802736d7cafc1428cbc00f85d6d26cd7fa3f903e2846fb",
+              "attachment": null,
+              "evidence_links": 14,
+              "local_copies": {
+                "json": {
+                  "sha256": "34eeebb2b3186aafbe98613b35df8aa0bfcf3f82969483e29d8f7890ff43296b",
+                  "match": true
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "initial_votes": {
+        "YES": 13
+      },
+      "final_votes": {
+        "YES": 13
+      }
+    },
+    "q2": {
+      "freeze": "65f05707db78f498aea4754ef964b4a0051c25ad",
+      "proposal": "92a431842aa9f1f7099d6294fb0e76ce3070c2eefa06b92617bcaa55450113b3",
+      "initial": "22aaea7ea2d375dfabdc28be108aaf3d91941cebaa3229f8a45c01bc9ec7479e",
+      "packet_commit": "d7547f2ac3a3fec4437852154c9e735c25d515a7",
+      "groups": [
+        {
+          "file": "q2-initial-01.json",
+          "commit": "829c73ba9f438fa4a2e7946c241f5decb14baa12",
+          "events": 10,
+          "responses": [
+            {
+              "sender": "/root/m003_q2_i_chair",
+              "role": "chair",
+              "payload_sha256": "aae69cdead76b82e9d1b29df22c6e346b64fda028fbe998372d464d7505cd2bb",
+              "attachment": null,
+              "evidence_links": 11,
+              "local_copies": {
+                "json": {
+                  "sha256": "5ec3c900b956ba03be6df2c54f1394989c8ca735767423558d98173599859677",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_quant",
+              "role": "quant",
+              "payload_sha256": "15d1e66eb0dbd2e9cda7cc1d6d8315b228817188788050e99640fd678da5ba4c",
+              "attachment": null,
+              "evidence_links": 12,
+              "local_copies": {
+                "json": {
+                  "sha256": "2d9b56fab2c97c6650ccbfc37d5f820778b1d09099f2b03a36de850b3ba445e6",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_finance",
+              "role": "finance",
+              "payload_sha256": "e7178c762458a757b6f420d11fb66c76210f8eb61b4e3e5e066e39d0fd0082ea",
+              "attachment": null,
+              "evidence_links": 14,
+              "local_copies": {
+                "json": {
+                  "sha256": "2fc6fe96193327b3c5593c96f2fe693b1cd2c4dcd4182b9516e2de490b9f8cf0",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_intel",
+              "role": "intelligence",
+              "payload_sha256": "8e0825ac20e8c7b63dcdfe8ccc773fc7454dcf510e44f471db84bb24051f0c7f",
+              "attachment": null,
+              "evidence_links": 15,
+              "local_copies": {
+                "json": {
+                  "sha256": "8e0825ac20e8c7b63dcdfe8ccc773fc7454dcf510e44f471db84bb24051f0c7f",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q2-initial-02.json",
+          "commit": "b299b1745e3b5998df8f1281b5ce3c36dd8cb214",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q2_i_beh",
+              "role": "behavior",
+              "payload_sha256": "b61cd7fcf75ee51b9df7974391f15ebcebda228d1ca3818981884b622f55bf04",
+              "attachment": null,
+              "evidence_links": 14,
+              "local_copies": {
+                "json": {
+                  "sha256": "456df59d9c338437adb8159dc56b89dfbbf66ee0c20d220ff81ef606ffc7fa1d",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_red",
+              "role": "redteam",
+              "payload_sha256": "8c9c42711f8d9a9beecf883ff77e5e76a7f72ab6d1c5961390b9f1c6b2ab2d56",
+              "attachment": null,
+              "evidence_links": 16,
+              "local_copies": {
+                "json": {
+                  "sha256": "8c9c42711f8d9a9beecf883ff77e5e76a7f72ab6d1c5961390b9f1c6b2ab2d56",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_micro",
+              "role": "microstructure",
+              "payload_sha256": "ba305b6e9f41c05577170969e5a42bd16f7bdc4dc3872cce5c24d87c52da0a0e",
+              "attachment": null,
+              "evidence_links": 15,
+              "local_copies": {
+                "json": {
+                  "sha256": "21246f47e849232710903776119e5b6981cd5832a799f7a6534792214e9db6ec",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q2-initial-03.json",
+          "commit": "5980acfaa76c71cc21a2dff0749bf5708007641b",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q2_i_news",
+              "role": "news",
+              "payload_sha256": "a2ea716f753006e34572560f09fb402b5e8e9c192bdc4c010f1a1819aafc34db",
+              "attachment": null,
+              "evidence_links": 16,
+              "local_copies": {
+                "json": {
+                  "sha256": "bbefb5fa29311fe800335fc60ae68a1bd6962c7bac485872714e6ae869b9f479",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_arch",
+              "role": "architect",
+              "payload_sha256": "9025e4b8fdfac79c72bcd19ff577f30b9aad67ead94a030494044999ddec9d18",
+              "attachment": null,
+              "evidence_links": 18,
+              "local_copies": {
+                "json": {
+                  "sha256": "c9fb79d55feeaaf2949c082ee729d63987086bae90e4a73810cb3909b59fb1bd",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_critic",
+              "role": "critic",
+              "payload_sha256": "a519037eb4135fef5c806a0ae7bc7034b257b1a7d7c39b3273c75a9fa0a0f7d1",
+              "attachment": null,
+              "evidence_links": 14,
+              "local_copies": {
+                "json": {
+                  "sha256": "19153c066b3d3bdcf3abfadaef42dd4f32c9038e3de1db55b45c761cb50c9036",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q2-initial-04.json",
+          "commit": "d7547f2ac3a3fec4437852154c9e735c25d515a7",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/m003_q2_i_risk",
+              "role": "risk",
+              "payload_sha256": "1734a94fd70a9198b95e85a96e879a3208c13ca4fbc8ffacff5a793a917314d8",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "5af22a49a98db0321bd27427b7c5a53bc7f7f9cd08b4ef66c710d75c3db63c50",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_data",
+              "role": "data",
+              "payload_sha256": "4b76024254a05a02e519806691f47bdfa549dfd6ff5465ed2fb5983b1349af4f",
+              "attachment": null,
+              "evidence_links": 15,
+              "local_copies": {
+                "json": {
+                  "sha256": "0d06b9dd155642f6a6fb53a2a3ef9d58ac0c954d74911605219a4f2e3858338a",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_i_econ",
+              "role": "economist",
+              "payload_sha256": "324c1c72399e5384ceffd87a23c4e12645080c6f87cbab3065f22cc1ca4a0e73",
+              "attachment": null,
+              "evidence_links": 18,
+              "local_copies": {
+                "json": {
+                  "sha256": "37b5a6200bb8388752b2a15ccfaf6303ae6e21038799de609a9404e8ff722bd6",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q2-final-01.json",
+          "commit": "326e2ed317e1f029c66bbf8c5095a9af5b98ba40",
+          "events": 10,
+          "responses": [
+            {
+              "sender": "/root/m003_q2_f_quant",
+              "role": "quant",
+              "payload_sha256": "d9f33017d269bcd7d12ec12a6f565b3781c98239e04ccc0feeb79751a9dbb6cf",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "31d3d03bd54f35966efea5ea238bfe8acf760cf88bd8085b56f0955df3490a9c",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_f_finance",
+              "role": "finance",
+              "payload_sha256": "339ed874f5f18b4621703d697318582e8853300a2f1993bdb4895c948a126046",
+              "attachment": null,
+              "evidence_links": 14,
+              "local_copies": {
+                "json": {
+                  "sha256": "3e87de47bd21a4de977a9b63b75d9c17a426d894e3bff731cc495086d3712012",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_f_intel",
+              "role": "intelligence",
+              "payload_sha256": "2c245f2a43f1a8c38361d6a070984c045e5b9ec3a7e347706cb870ba1a4d65a3",
+              "attachment": null,
+              "evidence_links": 21,
+              "local_copies": {
+                "json": {
+                  "sha256": "c961411a943181898a17665a02bab544d0930a6ec1e1a11efa406f1303705c6e",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/m003_q2_f_chair",
+              "role": "chair",
+              "payload_sha256": "464aca338c6626f87046e5af514762af938bfc348850098c0904c8f58aae1b61",
+              "attachment": null,
+              "evidence_links": 13,
+              "local_copies": {
+                "json": {
+                  "sha256": "c03046974db3ec76b7040f72887861813fb1a0f48976547686f516dfecb14b8d",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q2-final-02.json",
+          "commit": "bde0a8951fa1bf2174c3bd4917efd6acb3c20833",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/c32_red",
+              "role": "redteam",
+              "payload_sha256": "179f8e97ea8740b78657a7224e6f21630d2131b5adf228942b7addae758d7157",
+              "attachment": "notes/c32_red.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "9287df3b14c7d74be279decefc62cc4e3d1aa53512eb8fd95f223e5b86231427",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "7927990b3e7ed4b71c6edc5b7eee2808e4ed148fdb7f05d65f2622aa175df1db",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/c32_micro",
+              "role": "microstructure",
+              "payload_sha256": "48265a23665799e5b597a0e9e4f39740058991766acd3167122c42ed2596bbd8",
+              "attachment": "notes/c32_micro.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "9dea53d84641cabd7a9e0af382c34482a8dcb86fcbc25e8c35a8efbbd22db433",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "6f0c585c260ab18f3528e71fd5cb7e640c2fd953e5ec3821ded813bf1972fadd",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/c32_beh",
+              "role": "behavior",
+              "payload_sha256": "feccfa538fd38fb68a979b73cb78665ff98b19ac2dd7d70612f680e7e02a498b",
+              "attachment": "notes/c32_beh.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "fc98049318606a38c485a12ab1a8d0058a53026e8db821e1ae67203c34f66888",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "ac425df6454b5fd4567abab6e7742c55bcb79e7ea10e45ab6361e35e744b3920",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q2-final-03.json",
+          "commit": "4ca38d518aa25326eb9600330c60255914308155",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/c33_arch",
+              "role": "architect",
+              "payload_sha256": "217c127b875d54075d64fe8cd65024913cc869f171b57769a4118d688bd77485",
+              "attachment": "notes/c33_arch.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "b7662c5cd4524971a31c04c0be92dc01572dc8735ac53e0ecd6afa3b78a412a8",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "0bca193bcd53b4e8858f3fecb21abfab73a56815a257b5441c45e4fa30294f41",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/c33_news",
+              "role": "news",
+              "payload_sha256": "0a755677713e44e78059761588139f35372f5147a26a84e84bc3b02dd26c2e22",
+              "attachment": "notes/c33_news.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "c98a9d890f27898de8479600c4b0d946da242f34cae9a738fbb915ba51f21117",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "73e8a288e551cfe390b973202b29d44dc70424b6ec687cb47b26155c8d9be238",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/c33_critic",
+              "role": "critic",
+              "payload_sha256": "71c942c9dcd207dddd5dd76a3feb719a833f5cb52918206b5ea603960476f865",
+              "attachment": "notes/c33_critic.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "e737204fd6f2af1838b6b53de54a4d65dff41f8369f951cadffe55857c0ebcf0",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "902d1747c5aa0a00bdc0f36ec1fa1da1a895ddf06a43750499f7aedb355e4f39",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q2-final-04.json",
+          "commit": "91f8fa8dc5094323fb418d753c86610f94559b49",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/c34_risk",
+              "role": "risk",
+              "payload_sha256": "e36b35fc769d951bd84012e5a5f18e4231d75533c541289cf44c59dd78d3d7f6",
+              "attachment": "notes/c34_risk.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "c02c76c90fb9ef839ba38b0cb40ef7b01f6fbe70be82b053fe7411a281f1419a",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "c470d46433bc8a92bde4f9ff97068aca5687a30121e6f71209c2bf45df4209a2",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/c34_econ",
+              "role": "economist",
+              "payload_sha256": "ffa1e25883a7d135b1fd29717deff73dac2683da823a32b765c198a37f70ae0b",
+              "attachment": "notes/c34_econ.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "767975c68e75da17a91b73cc2868d32fc2c6a1a4497e8a8654b9ac87e4308b58",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "5b0c48ad44c499326d969f8668cba8adb2ee3562d6719015bb95b50710cffb64",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/c34_data",
+              "role": "data",
+              "payload_sha256": "faf625fed849789da7011cb8ac8d7d8d0e2f98ed64a16b165e647435f48f2a07",
+              "attachment": "notes/c34_data.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "b42e980cf4e2bf58eea9b912b2cfcd46a5b04f0a0f10b467f6fb8712bd78dc96",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "1b57d3b8b64d2f69b0eb04515229092a5896cd51714b803585478d51b1e22cbf",
+                  "match": true
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "initial_votes": {
+        "YES": 13
+      },
+      "final_votes": {
+        "YES": 13
+      }
+    },
+    "q3": {
+      "freeze": "04b946e0734f169a03e16431e334f4b626e6f173",
+      "proposal": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+      "initial": "517aa0f79cf6e66552f46c4bcf15ffb4d408aa3568e6ed2eb289d9d3fd2003df",
+      "packet_commit": "6fadadae0fce731e7658ef0aa5c2eecde5d8562e",
+      "groups": [
+        {
+          "file": "q3-initial-01.json",
+          "commit": "832ea532639d236e58d9c9fb21179d11fd1a43d1",
+          "events": 10,
+          "responses": [
+            {
+              "sender": "/root/i31_intel",
+              "role": "intelligence",
+              "payload_sha256": "c25b5e42fb0b0f1fabae4b5529cfb8a4dd6357e61b119b88df96f8d23e9f1f07",
+              "attachment": "notes/i31_intel.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "e5104f4103aa27eed4e4116ea680b917fb624183b71439baefb33eeef55cde6b",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "3cdefc2bb4a4b06abc79c3bdd180d2c971c2247443f1f83eadfa7028fee50a3c",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i31_quant",
+              "role": "quant",
+              "payload_sha256": "4dc97c9b9f9a36f0904c5fb9d4b739ae6482477c8261ba04c7a4f38d047b2ede",
+              "attachment": "notes/i31_quant.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "f8f03ace10c46fb92766fa26ba2c8898356019d8b7d670e73dd2e27537462c3b",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "012764367dbf86af67761512bd1a9652c6cab649bca246d8cf59c22df316b518",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i31_finance",
+              "role": "finance",
+              "payload_sha256": "c0103c2e92979b071ac5dc2ff10e991b0baab695c8746c42cf5be47e94303193",
+              "attachment": "notes/i31_finance.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "69fc0344ee4cb7e1f98a584f1c90689f772575ef26afdb6b9e493fbb07a55dc0",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "796378501055a4c5632133bd5695c93fc7b33e48e0cf7e1f7985d9b816a94eb3",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i31_chair",
+              "role": "chair",
+              "payload_sha256": "8885d2118a4cc334c17150f55b81e18cc719ce4e88ce6b7e7a71da4522eec2c3",
+              "attachment": "notes/i31_chair.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "3ef246e0ad4e15d2bfa040f0735204279d5cbfb3efb363b31ef3c066d031d57e",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "5a05c92191d6c4082ec0dbc680a48095e862970057b3698ba37ab2c3f583d432",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q3-initial-02.json",
+          "commit": "6465297fc7d866268b4e677bd746e1c5e09be6ea",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/i32_beh",
+              "role": "behavior",
+              "payload_sha256": "5b479cf3a54da84b8221c75783344bd52d0558f6e8bec38c1f61581044d7d8df",
+              "attachment": "notes/i32_beh.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "daee44b8c95117862db83163dcfb567af56301248db2c34280e06f3eb06cbb91",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "925252d7f3b72d454ff94e2b19668cabf5f2c58b5e12291be69f9e7b47dd63e3",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i32_micro",
+              "role": "microstructure",
+              "payload_sha256": "c8be85bc0d7e1c12388ce2290db02f5ceb5a76f9cad5ee8f5a4ae7a812e7e69d",
+              "attachment": "notes/i32_micro.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "96010fc310d9895bd7b3abb7b48680cd992c8ee1502137929c0f168c915e3c52",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "6d1b714f2103546fc34a3811a809c891603600f51e6b96b4aca963fb72b0fa13",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i32_red",
+              "role": "redteam",
+              "payload_sha256": "e64a05804fd61981dfdc82c32f3cf910c7211bb3467c71a3f839124a5e9ab0a2",
+              "attachment": "notes/i32_red.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "3acf8cfd9319daf4b72ebbb2e574713f64c786cf63d98f503d8f570ded0d7aa2",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "11349b6961021efa9f8d50fc1c51182eec0df347bf5861ec7338d875a77b18d0",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q3-initial-03.json",
+          "commit": "e59284c3bc5e208eef7aecf62bf90ea1c0cd138f",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/i33_arch",
+              "role": "architect",
+              "payload_sha256": "49ff8c15715c9a9159bfece057bf2dfc70ec604116eeddb427ef871c93828cc3",
+              "attachment": "notes/i33_arch.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "47d1d711e48e546e67312bdd2f85427abe472e9ecae02193f5c5375abb6e6d46",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "2fc3d90d25b614ab312c29af293aa0deb5daef5d7dc92682352e0f37464b506d",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i33_news",
+              "role": "news",
+              "payload_sha256": "174311d653c772a4f50e031a7d191f8dabf5c074feaba5257ecd1d65ef42aebc",
+              "attachment": "notes/i33_news.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "1bc39830c3636671fb515b3d383001da883f08919559731399c08f22aeffe2fd",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "a77e2e0c3fbee67964a621016ce0576c55422fda57971b0df933225e8edccc7f",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i33_critic",
+              "role": "critic",
+              "payload_sha256": "7c5d55ae96966effa4658f5095ffd390eb57a0ca35e9162ee5ba3fa923abfd6b",
+              "attachment": "notes/i33_critic.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "19180e0b4bc8a2c9a0da346ba68153f00144283383f9f633ed170363e29d42d8",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "d7aa452e8d979ca19614fc3dfd5be4c6b397cac63e446a40586d4dacd407f36a",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q3-initial-04.json",
+          "commit": "6fadadae0fce731e7658ef0aa5c2eecde5d8562e",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/i34_data",
+              "role": "data",
+              "payload_sha256": "ca6ede5b81a26199921d7f3b75cac7ae29db97306f76921b936bdc74ebc4be02",
+              "attachment": "notes/i34_data.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "ded99b1a209432df3ca27267afc2f6cde46c18ae7b03053bd6acee327cb8fe49",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "18c2d7dd01426197eacb4c45caa4e2a5d21816fff2b3aef100706837f2e7c66f",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i34_econ",
+              "role": "economist",
+              "payload_sha256": "b9f7621a780c4c79bd204107552fc4e6b1d09f9ab2d9125f1a285351a6b05cfc",
+              "attachment": "notes/i34_econ.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "4f567bbdcdf8c70887372c3b838c0ccd178a1fc268b5c9b0b7ace5a2889b9df3",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "0117e05d509bd5b8beb7458c2610848937e9f257fb33a1b224a3243766509317",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/i34_risk",
+              "role": "risk",
+              "payload_sha256": "f3f1023279453e32674ea1090eee01152c89165b78064020a56f343795d87a6f",
+              "attachment": "notes/i34_risk.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "e19404dc05be5fb1ea971ab00467ae4f7314e51b472ec0eed735856ffb2da8b4",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "5d7d373d5b01a69f9c2b26a462b1df8ca480b79363adbe31b3f33ba0c8b4bce4",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q3-final-01.json",
+          "commit": "3daa61c41e9f4e89639ff9eb036743528b1e779d",
+          "events": 10,
+          "responses": [
+            {
+              "sender": "/root/f31_chair",
+              "role": "chair",
+              "payload_sha256": "68e326103a53d5eaaf0da2571838a20248f270516e6bf0cf75c6f9651bf26d34",
+              "attachment": "notes/f31_chair.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "7fdad5367042f3dab0fa7d91473d2f763672d8ea0bbdd4ce35e995c729a2b726",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "816aebc37935cd91a7a278cbe2698dedea9be50f18b7069ee70f8e646ceb173c",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/f31_finance",
+              "role": "finance",
+              "payload_sha256": "e5a0d26e93369e0643c4eeb30ddc94529ef12b9cd447e485ced4c7f66f7080b8",
+              "attachment": "notes/f31_finance.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "cd0aefdad703da799c770d74319070fea9384b8ec2abcbab7cca5b58d7f71dc5",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "c9255e4d716ec391c7858682f44a688e10a8b0a9b443323c39091abd070c50b9",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/f31_quant",
+              "role": "quant",
+              "payload_sha256": "470951f1c06b4a26ec3ccef831ca01700e9e7d6579cb20e4de7b2b5b76596dd8",
+              "attachment": "notes/f31_quant.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "b18f5ecec533513b33157a15eb6ddcc04f1074c8d7835893e40f2e54a420aa5c",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "bb3fa8a84b450297e9f7f03675a666eae37226cf0fb59c8a4fd6a46f6f47825c",
+                  "match": true
+                }
+              }
+            },
+            {
+              "sender": "/root/f31_intel",
+              "role": "intelligence",
+              "payload_sha256": "4579c1623c753b506c4e21f30d05f92c90a8f4a4e6663e4230457622f30e252f",
+              "attachment": "notes/f31_intel.md",
+              "evidence_links": 3,
+              "local_copies": {
+                "json": {
+                  "sha256": "c8fc0d7d1547e4e58bf497f858eb2ccb592cc454ad848ba59ee6063df557eb07",
+                  "match": true
+                },
+                "md": {
+                  "sha256": "090bb1f46f24de10ab1d2bb699e779358a682227c3629b561f2fd02ded68a803",
+                  "match": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "file": "q3-final-02.json",
+          "commit": "76dd90b76169078db171e5273d322dcaf17d46ae",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/f32w_beh",
+              "role": "behavior",
+              "payload_sha256": "1c797c5e7321d667c94f0027e2ec55c5513854f27c73d88278248ff7e8e9e5ac",
+              "attachment": "notes/f32w_beh.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/f32w_micro",
+              "role": "microstructure",
+              "payload_sha256": "19850a3b472c97cefb18f17dd1a0aa3809811a4af48cb50ea6420aad8494e85d",
+              "attachment": "notes/f32w_micro.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/f32w_red",
+              "role": "redteam",
+              "payload_sha256": "942e075f579fb146f613022906bad62f054e591c2a9ed8671dc7ed84aaf50082",
+              "attachment": "notes/f32w_red.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            }
+          ]
+        },
+        {
+          "file": "q3-final-03.json",
+          "commit": "77632668e098142387e008383037fc54834b5d6c",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/f33w_arch",
+              "role": "architect",
+              "payload_sha256": "fc8a9acc599558d54beae91feae7a96e1cabb63388f80b34d1c1d679fcb7d7d8",
+              "attachment": "notes/f33w_arch.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/f33w_news",
+              "role": "news",
+              "payload_sha256": "506821968f23deb21c2920772d6f953970d174ea439f5165692942d4ac468714",
+              "attachment": "notes/f33w_news.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/f33w_critic",
+              "role": "critic",
+              "payload_sha256": "acde63149db548ea217b358b2f66ad36a9e606bedbe2e72496d3bab2b8201d0e",
+              "attachment": "notes/f33w_critic.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            }
+          ]
+        },
+        {
+          "file": "q3-final-04.json",
+          "commit": "f192cd31a8ea59668824733763f23c0ac4b7db5e",
+          "events": 8,
+          "responses": [
+            {
+              "sender": "/root/f34w_data",
+              "role": "data",
+              "payload_sha256": "5e74e29e7ae0302c97db06c8ef7bf0ea6d53ca0d93db4875691d0b17b59738d6",
+              "attachment": "notes/f34w_data.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/f34w_econ",
+              "role": "economist",
+              "payload_sha256": "b619f055d6f99789b467306748968c10d9a259b0966df8d1fa05e50da78c1db8",
+              "attachment": "notes/f34w_econ.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            },
+            {
+              "sender": "/root/f34w_risk",
+              "role": "risk",
+              "payload_sha256": "fbe55f19294db2c97021ed9b2d662092519b7f0929e1ad07b923ad11040ceb0f",
+              "attachment": "notes/f34w_risk.md",
+              "evidence_links": 3,
+              "local_copies": {}
+            }
+          ]
+        }
+      ],
+      "initial_votes": {
+        "YES": 13
+      },
+      "final_votes": {
+        "YES": 13
+      }
+    }
+  },
+  "unique_names": 78,
+  "attached_notes": 35,
+  "events": {
+    "spawn_agent": 78,
+    "list_agents": 48,
+    "FINAL_ANSWER": 78
+  },
+  "redelivery_digests": {
+    "c33_arch": [
+      "b7662c5cd4524971a31c04c0be92dc01572dc8735ac53e0ecd6afa3b78a412a8",
+      "0bca193bcd53b4e8858f3fecb21abfab73a56815a257b5441c45e4fa30294f41"
+    ],
+    "i32_red": [
+      "3acf8cfd9319daf4b72ebbb2e574713f64c786cf63d98f503d8f570ded0d7aa2",
+      "11349b6961021efa9f8d50fc1c51182eec0df347bf5861ec7338d875a77b18d0"
+    ],
+    "i32_beh": [
+      "daee44b8c95117862db83163dcfb567af56301248db2c34280e06f3eb06cbb91",
+      "925252d7f3b72d454ff94e2b19668cabf5f2c58b5e12291be69f9e7b47dd63e3"
+    ],
+    "i32_micro": [
+      "96010fc310d9895bd7b3abb7b48680cd992c8ee1502137929c0f168c915e3c52",
+      "6d1b714f2103546fc34a3811a809c891603600f51e6b96b4aca963fb72b0fa13"
+    ]
+  },
+  "interrupted_q2": [
+    "/root/m003_q2_f_chair",
+    "/root/m003_q2_f_finance",
+    "/root/m003_q2_f_quant",
+    "/root/m003_q2_f_intel"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "skill-scanner": {
+    "url": "https://raw.githubusercontent.com/cisco-ai-defense/skill-scanner/86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/cisco-ai-defense/skill-scanner/86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7/README.md",
+    "utc": "2026-12-13T06:33:29.699319+00:00",
+    "sha256": "9f600c037e947d2fb7e1aff76c9f2558e861e5200f92ecce3055ae3faa3ebc01",
+    "revision": "86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7"
+  },
+  "cisco-toml": {
+    "url": "https://raw.githubusercontent.com/cisco-ai-defense/skill-scanner/86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7/pyproject.toml",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/cisco-ai-defense/skill-scanner/86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7/pyproject.toml",
+    "utc": "2026-12-13T06:34:10.233038+00:00",
+    "sha256": "4dae63620aa57dffabcfcb4bea6e95fe5955646ee009177c47df7cb9156e729b",
+    "revision": "86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7"
+  },
+  "osv-scanner": {
+    "url": "https://raw.githubusercontent.com/google/osv-scanner/430e768dd0f01b7e6be839b95a4299d7ecd07ebd/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/google/osv-scanner/430e768dd0f01b7e6be839b95a4299d7ecd07ebd/README.md",
+    "utc": "2026-12-13T06:33:33.289338+00:00",
+    "sha256": "ae9d6a52e41fea4dad413bf20ef6097cba581891e139e918484c38cad8fcb751",
+    "revision": "430e768dd0f01b7e6be839b95a4299d7ecd07ebd"
+  },
+  "osv-offline": {
+    "url": "https://raw.githubusercontent.com/google/osv-scanner/430e768dd0f01b7e6be839b95a4299d7ecd07ebd/docs/offline-mode.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/google/osv-scanner/430e768dd0f01b7e6be839b95a4299d7ecd07ebd/docs/offline-mode.md",
+    "utc": "2026-12-13T06:34:10.657997+00:00",
+    "sha256": "4c3554da5e258fde63fc048f8509d48e8e84187dc0045218f87347b2596ef498",
+    "revision": "430e768dd0f01b7e6be839b95a4299d7ecd07ebd"
+  },
+  "llama.cpp": {
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/f5a555cce107b4f5bb27b761bcc76ce770a3ac56/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/ggml-org/llama.cpp/f5a555cce107b4f5bb27b761bcc76ce770a3ac56/README.md",
+    "utc": "2026-12-13T06:33:30.559529+00:00",
+    "sha256": "5f94386e35f3565342fdce981be854dc90ea914cea08a84d7df09e41e70dce8d",
+    "revision": "f5a555cce107b4f5bb27b761bcc76ce770a3ac56"
+  },
+  "llama-server": {
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/f5a555cce107b4f5bb27b761bcc76ce770a3ac56/tools/server/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/ggml-org/llama.cpp/f5a555cce107b4f5bb27b761bcc76ce770a3ac56/tools/server/README.md",
+    "utc": "2026-12-13T06:34:11.989131+00:00",
+    "sha256": "0de6f9409d1c02b0b8e855a03c581cf14d965d507c939671f5aa0705c4c63ac1",
+    "revision": "f5a555cce107b4f5bb27b761bcc76ce770a3ac56"
+  },
+  "feedparser-rst": {
+    "url": "https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/README.rst",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/README.rst",
+    "utc": "2026-12-13T06:34:05.900662+00:00",
+    "sha256": "ca3c45d14c6a7f9e642ef9d5691d6e3bd241343e3aa490a1c9e788b13cb66c5b",
+    "revision": "a22c5521cbb109871f1a2318948581901bd47e26"
+  },
+  "feedparser-pyproject": {
+    "url": "https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/pyproject.toml",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/pyproject.toml",
+    "utc": "2026-12-13T06:34:06.096896+00:00",
+    "sha256": "d8b2fd19a45e4b2c6397e0253a7c89276e23b84271151cf15dab695e8f2dcde8",
+    "revision": "a22c5521cbb109871f1a2318948581901bd47e26"
+  },
+  "yt-dlp": {
+    "url": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/86991dfea6bcfd83eb25c29579026f60460aed13/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/yt-dlp/yt-dlp/86991dfea6bcfd83eb25c29579026f60460aed13/README.md",
+    "utc": "2026-12-13T06:33:33.925982+00:00",
+    "sha256": "02fcb0600b776401f49cb51b402e99891135f683523870352b6f196f2b2caccd",
+    "revision": "86991dfea6bcfd83eb25c29579026f60460aed13"
+  },
+  "rtk": {
+    "url": "https://raw.githubusercontent.com/rtk-ai/rtk/771733e79b5c1b654554a9344cabd14c75f32db1/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/rtk-ai/rtk/771733e79b5c1b654554a9344cabd14c75f32db1/README.md",
+    "utc": "2026-12-13T06:33:31.892053+00:00",
+    "sha256": "86aa108c88f04b3c3028fb0db5de3d8f208decb1c395dc2dca21ca7003a61c92",
+    "revision": "771733e79b5c1b654554a9344cabd14c75f32db1"
+  },
+  "rtk-cargo": {
+    "url": "https://raw.githubusercontent.com/rtk-ai/rtk/771733e79b5c1b654554a9344cabd14c75f32db1/Cargo.toml",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/rtk-ai/rtk/771733e79b5c1b654554a9344cabd14c75f32db1/Cargo.toml",
+    "utc": "2026-12-13T06:34:11.214599+00:00",
+    "sha256": "fc84b11e70ced1ef2715b4615e28106e9535e0eb30698ffd5e7aa8f5a531ff15",
+    "revision": "771733e79b5c1b654554a9344cabd14c75f32db1"
+  },
+  "codex": {
+    "url": "https://raw.githubusercontent.com/openai/codex/cc9222fb046b046abc02e57ef1d53540bee9c5fa/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/openai/codex/cc9222fb046b046abc02e57ef1d53540bee9c5fa/README.md",
+    "utc": "2026-12-13T06:33:32.559519+00:00",
+    "sha256": "ba4e1f69ff48386e72a9c5e1edaf76aad64a475c2d51af79ccba6d1128261ba7",
+    "revision": "cc9222fb046b046abc02e57ef1d53540bee9c5fa"
+  },
+  "codex-agents": {
+    "url": "https://raw.githubusercontent.com/openai/codex/cc9222fb046b046abc02e57ef1d53540bee9c5fa/docs/agents_md.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/openai/codex/cc9222fb046b046abc02e57ef1d53540bee9c5fa/docs/agents_md.md",
+    "utc": "2026-12-13T06:34:06.859666+00:00",
+    "sha256": "56f5b6026b15fad40fe8b1f6f8910b9fccdf66da3b39dd943c91877e2299619e",
+    "revision": "cc9222fb046b046abc02e57ef1d53540bee9c5fa"
+  },
+  "engine-license": {
+    "url": "https://raw.githubusercontent.com/rtk-ai/rtk/b52473392ef188b86386c35cbb19ea15d17125b9/engine/LICENSE",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/rtk-ai/rtk/b52473392ef188b86386c35cbb19ea15d17125b9/engine/LICENSE",
+    "utc": "2026-12-13T23:43:06.226085+00:00",
+    "sha256": "4e3d24d5ae066274a03b82b400b31ad057628c40911cd08aa5a19ff31787dc98",
+    "revision": "b52473392ef188b86386c35cbb19ea15d17125b9"
+  },
+  "rtk-license": {
+    "url": "https://raw.githubusercontent.com/rtk-ai/rtk/b52473392ef188b86386c35cbb19ea15d17125b9/LICENSE",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/rtk-ai/rtk/b52473392ef188b86386c35cbb19ea15d17125b9/LICENSE",
+    "utc": "2026-12-13T23:43:06.466550+00:00",
+    "sha256": "33f694a31d9f9df3e292a9413a3cdb0113fa72698e2c719f657ff6b53165dcc4",
+    "revision": "b52473392ef188b86386c35cbb19ea15d17125b9"
+  },
+  "feed-license": {
+    "url": "https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/LICENSE",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/LICENSE",
+    "utc": "2026-12-13T23:43:06.905498+00:00",
+    "sha256": "7726d06f5c12a33e890c7b2931b6840067a317e326c1068dd305a21b4693c9c3",
+    "revision": "a22c5521cbb109871f1a2318948581901bd47e26"
+  },
+  "feed-doc": {
+    "url": "https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/docs/date-parsing.rst",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/kurtmckee/feedparser/a22c5521cbb109871f1a2318948581901bd47e26/docs/date-parsing.rst",
+    "utc": "2026-12-13T23:43:07.070381+00:00",
+    "sha256": "916317b28557de96061f0f5ddcc9c5fc223fbcf8de8cc8783f995a9e067c1e6e",
+    "revision": "a22c5521cbb109871f1a2318948581901bd47e26"
+  },
+  "osv-license": {
+    "url": "https://raw.githubusercontent.com/google/osv-scanner/430e768dd0f01b7e6be839b95a4299d7ecd07ebd/LICENSE",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/google/osv-scanner/430e768dd0f01b7e6be839b95a4299d7ecd07ebd/LICENSE",
+    "utc": "2026-12-13T23:43:07.587423+00:00",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "revision": "430e768dd0f01b7e6be839b95a4299d7ecd07ebd"
+  },
+  "llama-license": {
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/5e2a182d83913362371493031fe8f3a0c3aa1d82/LICENSE",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/ggml-org/llama.cpp/5e2a182d83913362371493031fe8f3a0c3aa1d82/LICENSE",
+    "utc": "2026-12-13T23:43:08.396162+00:00",
+    "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "revision": "5e2a182d83913362371493031fe8f3a0c3aa1d82"
+  },
+  "codex-lic": {
+    "url": "https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/LICENSE",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/openai/codex/9596d6e4c133bab37753d10b1595fc7c8d772d38/LICENSE",
+    "utc": "2026-12-13T23:43:09.250267+00:00",
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc",
+    "revision": "9596d6e4c133bab37753d10b1595fc7c8d772d38"
+  },
+  "mistral-local": {
+    "url": "https://raw.githubusercontent.com/mistralai/mistral-inference/9eaeb91c17450e09021b6065a1d5cc69876507c8/README.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/mistralai/mistral-inference/9eaeb91c17450e09021b6065a1d5cc69876507c8/README.md",
+    "utc": "2026-12-13T23:43:10.425484+00:00",
+    "sha256": "be9ff9760021cf2de90d422cd76130c4db1b6f0666271de591dd932203551544",
+    "revision": "9eaeb91c17450e09021b6065a1d5cc69876507c8"
+  },
+  "yt-license": {
+    "url": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/66f1f42f88c01399e4e80b415210c89b40ecd2a3/LICENSE",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/yt-dlp/yt-dlp/66f1f42f88c01399e4e80b415210c89b40ecd2a3/LICENSE",
+    "utc": "2026-12-13T23:43:10.876979+00:00",
+    "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+    "revision": "66f1f42f88c01399e4e80b415210c89b40ecd2a3"
+  }
+}

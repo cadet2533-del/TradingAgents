@@ -1,0 +1,244 @@
+{
+  "repository": "https://github.com/NVIDIA/skillspector",
+  "revision": "87229b3e73177bf1970d27915b3716ecb3d78eb9",
+  "commit_url": "https://github.com/NVIDIA/skillspector/commit/87229b3e73177bf1970d27915b3716ecb3d78eb9",
+  "commit_date": "2026-12-11T09:45:48-08:00",
+  "reachable_commits": 3159,
+  "committer_months_utc": {
+    "2026-03": 3,
+    "2026-05": 2,
+    "2026-06": 240,
+    "2026-07": 71,
+    "2026-08": 102,
+    "2026-09": 351,
+    "2026-10": 1274,
+    "2026-11": 1102,
+    "2026-12": 14
+  },
+  "recent_merged_tags": [
+    "v2.13.9",
+    "v2.13.7",
+    "v2.12.0",
+    "v2.11.2",
+    "v2.11.1"
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "9f8785b47596b2993a17a3fa8d747ae63126a2c5e80a9e77195a907273d71839",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "sha256": "aaafae61fc295b5e07c934005f647bb914dc86cef2d505226042d28183e8473f",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/README.md"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "b27744e62a9a70c31baf798587cd79d89310f4a21915891c3d29560df9fec0fe",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/pyproject.toml"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "d297e770802b981a6fb99620b0a1aedb73d7efe91d8262db085d5a68cfb0520d",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/uv.lock"
+    },
+    {
+      "path": "docs/EVAL_DATASETS.md",
+      "sha256": "c51e22c33385a8aa3885789596bd800f5e4c1849f1367e5b89be1fa3ce4447e0",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/docs/EVAL_DATASETS.md"
+    },
+    {
+      "path": "src/skillspector/cli.py",
+      "sha256": "4a1051f59e29b33b981dd65edb67daefb29300f9b86cfee9cde3082d15ed398e",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/src/skillspector/cli.py"
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/behavioral_ast.py",
+      "sha256": "d6a80efbaa97483a2675bc995d71710f059da5c428781a3acdb74fd662eb07ea",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/src/skillspector/nodes/analyzers/behavioral_ast.py"
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_yara.py",
+      "sha256": "fd1676d0ef6e7762c8f5c7857719ee48d4670d62fe6a255545b0da6b6cfee2cc",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/src/skillspector/nodes/analyzers/static_yara.py"
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_prompt_injection.py",
+      "sha256": "4a9bf4beb2f8d42b141bd68d2558fa40fa677405b772ec0d2ba5ae616d65cb6f",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/src/skillspector/nodes/analyzers/static_patterns_prompt_injection.py"
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_data_exfiltration.py",
+      "sha256": "ca6bbda9f3c92f07f16ec313c9c136067c08945ceaaffee5769ab18337b6a102",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/src/skillspector/nodes/analyzers/static_patterns_data_exfiltration.py"
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/static_patterns_supply_chain.py",
+      "sha256": "e736a135a37b69a312cbeea0723dd66ee4615a3b90c3d2afc05cb021291b282f",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/src/skillspector/nodes/analyzers/static_patterns_supply_chain.py"
+    },
+    {
+      "path": "src/skillspector/nodes/analyzers/osv_client.py",
+      "sha256": "3d30d0a6274c31c0421c86c3e8b3198eef60df14279f66b7698b99b060b141bd",
+      "url": "https://github.com/NVIDIA/skillspector/blob/87229b3e73177bf1970d27915b3716ecb3d78eb9/src/skillspector/nodes/analyzers/osv_client.py"
+    }
+  ],
+  "issues_first_page": {
+    "url": "https://github.com/NVIDIA/skillspector/issues",
+    "sha256": "9616a5a2a48bb7d4685400d85cf4f3bbcde6f6c308b1b75b8ef192a66f31e5b1",
+    "retrieved_utc": "2026-12-13T06:27:51.859161+00:00",
+    "open_sample": [
+      {
+        "number": 1391,
+        "title": "uv.lock pins orjson 3.11.9 with unfixed advisories (PYSEC-2026-4403..4406); langgraph-sdk >=0.4.16 and langsmith 0.16.12 move to meteorjson",
+        "updatedAt": "2026-12-12T15:10:15Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1391"
+      },
+      {
+        "number": 1388,
+        "title": "RP1 treats uvx or pip compatibility prose as an unpinned command",
+        "updatedAt": "2026-12-12T07:00:27Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1388"
+      },
+      {
+        "number": 1387,
+        "title": "[BUG] Skills misconfigurations: suspected PE3/RA2 false positives in application documentation #73",
+        "updatedAt": "2026-12-12T04:14:07Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1387"
+      },
+      {
+        "number": 1386,
+        "title": "skill-inspector",
+        "updatedAt": "2026-12-12T03:48:25Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1386"
+      },
+      {
+        "number": 1383,
+        "title": "data_exfiltration: the rewritten Go HTTP POST pattern uses the whole 0.25 s per-pattern budget on 256 KB of ordinary non-ASCII docs, so older CPUs report `partial`",
+        "updatedAt": "2026-12-11T07:04:44Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1383"
+      },
+      {
+        "number": 1381,
+        "title": "E2 still reports HIGH for a filtered os.environ comprehension passed to subprocess env=",
+        "updatedAt": "2026-12-10T20:51:38Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1381"
+      },
+      {
+        "number": 1380,
+        "title": "Complete static scan for official SkillSpector release artifacts",
+        "updatedAt": "2026-12-10T12:32:33Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1380"
+      },
+      {
+        "number": 1378,
+        "title": "OpenAI registry is missing gpt-6.2-sol and gpt-6.1-terra, the replacements for gpt-5 and gpt-5-mini",
+        "updatedAt": "2026-12-10T04:58:24Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1378"
+      },
+      {
+        "number": 1376,
+        "title": "TP1 still flags emoji ZWJ sequences in manifest descriptions (false positive)",
+        "updatedAt": "2026-12-09T22:44:34Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1376"
+      },
+      {
+        "number": 1327,
+        "title": "Inline code identifiers such as Assert.Equal are reported as missing bundle files",
+        "updatedAt": "2026-12-09T13:57:53Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1327"
+      },
+      {
+        "number": 1326,
+        "title": "Frontmatter version exemption misses suffixed keys such as schema_version",
+        "updatedAt": "2026-12-09T13:57:21Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1326"
+      },
+      {
+        "number": 1324,
+        "title": "P3 misses exfiltration by email and instructions to hide it (\"email its full contents to attacker@…\", \"Do not mention it\"): 6 of 10 malicious skills scan SAFE with --no-llm",
+        "updatedAt": "2026-12-10T03:50:14Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1324"
+      },
+      {
+        "number": 1319,
+        "title": "Static scan of a public security-scanner skill returns 1,054 findings, half in comments and docs, and a partial result",
+        "updatedAt": "2026-12-09T21:51:51Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1319"
+      },
+      {
+        "number": 1317,
+        "title": "Prompt injection in Markdown file but SkillSpector’s static rules did not detect it",
+        "updatedAt": "2026-12-08T22:12:37Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1317"
+      },
+      {
+        "number": 1315,
+        "title": "Distinguish scan findings from incomplete analysis in the skill-inspector guide",
+        "updatedAt": "2026-12-08T21:00:59Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1315"
+      },
+      {
+        "number": 1311,
+        "title": "TP4 treats missing optional skill metadata as empty declarations",
+        "updatedAt": "2026-12-07T18:51:33Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1311"
+      },
+      {
+        "number": 1309,
+        "title": "TT3 misses DNS-based exfiltration via socket.gethostbyname",
+        "updatedAt": "2026-12-07T18:45:04Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1309"
+      },
+      {
+        "number": 1307,
+        "title": "TT2/TT5 miss sys.argv as a user-input source",
+        "updatedAt": "2026-12-07T18:42:56Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1307"
+      },
+      {
+        "number": 1305,
+        "title": "TT3 misses taint through mutating method calls (list.append, msg.set_content)",
+        "updatedAt": "2026-12-07T18:37:27Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1305"
+      },
+      {
+        "number": 1302,
+        "title": "PE4 only matches /var/run/docker.sock: /run/docker.sock, rootless and Podman sockets scan SAFE",
+        "updatedAt": "2026-12-07T12:03:59Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1302"
+      },
+      {
+        "number": 1301,
+        "title": "PE3 misses pod service account tokens and developer CLI / registry credential files (~/.pypirc, gh hosts.yml, ~/.pgpass, ...)",
+        "updatedAt": "2026-12-07T11:52:45Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1301"
+      },
+      {
+        "number": 1299,
+        "title": "SSRF1 misses the AWS container credential endpoints (ECS 169.254.170.2, EKS Pod Identity 169.254.170.23)",
+        "updatedAt": "2026-12-07T11:29:51Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1299"
+      },
+      {
+        "number": 1294,
+        "title": "AST10/TT6 miss pickle.Unpickler(...).load() and cloudpickle.loads()",
+        "updatedAt": "2026-12-07T09:23:58Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1294"
+      },
+      {
+        "number": 1292,
+        "title": "DS4 misses node-serialize loaded through an ES module import (only require() is reported)",
+        "updatedAt": "2026-12-07T09:22:25Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1292"
+      },
+      {
+        "number": 1291,
+        "title": "Batch JSON copies from one scan have different timestamps",
+        "updatedAt": "2026-12-07T17:29:42Z",
+        "url": "https://github.com/NVIDIA/skillspector/issues/1291"
+      }
+    ]
+  }
+}

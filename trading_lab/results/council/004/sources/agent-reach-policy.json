@@ -1,0 +1,18 @@
+{
+  "gh-rules": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/site-policy/acceptable-use-policies/github-acceptable-use-policies.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/site-policy/acceptable-use-policies/github-acceptable-use-policies.md",
+    "utc": "2026-12-13T23:45:49.954560+00:00",
+    "sha256": "ad06720b151eccf9d9c45462d67349461970ab61e20a112fe1cd2f5588862680",
+    "revision": "9fb65586695730468eb620cc391d312f00094793"
+  },
+  "gh-tos": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/site-policy/github-terms/github-terms-of-service.md",
+    "curl_status": 0,
+    "response": "200 https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/site-policy/github-terms/github-terms-of-service.md",
+    "utc": "2026-12-13T23:45:50.129019+00:00",
+    "sha256": "7e2a7a7317a8007c84b5a760f6d9c27796f24253d3257ef8cfa35733167a3d09",
+    "revision": "9fb65586695730468eb620cc391d312f00094793"
+  }
+}

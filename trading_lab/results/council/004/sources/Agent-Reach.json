@@ -1,0 +1,265 @@
+{
+  "repository": "https://github.com/Panniantong/Agent-Reach",
+  "revision": "3bf3f00078d32d023b3ee150906e7cd006312e8a",
+  "commit_url": "https://github.com/Panniantong/Agent-Reach/commit/3bf3f00078d32d023b3ee150906e7cd006312e8a",
+  "commit_date": "2026-12-12T15:17:13+08:00",
+  "reachable_commits": 541,
+  "committer_months_utc": {
+    "2026-02": 129,
+    "2026-03": 111,
+    "2026-04": 9,
+    "2026-06": 55,
+    "2026-07": 30,
+    "2026-08": 40,
+    "2026-09": 2,
+    "2026-10": 84,
+    "2026-11": 78,
+    "2026-12": 3
+  },
+  "recent_merged_tags": [
+    "v1.6.2",
+    "v1.6.1",
+    "v1.6.0",
+    "v1.5.0",
+    "v1.4.2"
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "e94c131ac1c2f78cfd8f7e69da354c0ff58e4e54071697703d56856c036de402",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/LICENSE"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "c152f75ca0b1049529ddad22d4b0cef23a7ca75937e21b1eda8de66d9e22b1dd",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/pyproject.toml"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a110755fc0e8279fcd299ebdc85973df215d9da1bfb34e9c6afea881225ba2cb",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/README.md"
+    },
+    {
+      "path": "agent_reach/channels/twitter.py",
+      "sha256": "636de3216a65b8b0bba5e2b2244ea15cdf8cd5228162a4665799bc5735911cd5",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/channels/twitter.py"
+    },
+    {
+      "path": "agent_reach/channels/reddit.py",
+      "sha256": "98678f44f489c53bd7e15f27123f3516d7aaec0c6a4aa748f33cb6c0ff694986",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/channels/reddit.py"
+    },
+    {
+      "path": "agent_reach/channels/github.py",
+      "sha256": "3c59923f052a5b0f925019b635fb6bad7e213c603900726502668f537deeadd8",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/channels/github.py"
+    },
+    {
+      "path": "agent_reach/channels/youtube.py",
+      "sha256": "bfabca15528839e2bb875d5f7d36c9a502a65cdf1968880a903904bb5eb3b79c",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/channels/youtube.py"
+    },
+    {
+      "path": "agent_reach/channels/web.py",
+      "sha256": "8c881350a067f2677ef4be5aea4f861c93e6845d9756cd43289294f68cbc1521",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/channels/web.py"
+    },
+    {
+      "path": "agent_reach/skill/SKILL.md",
+      "sha256": "c1ca4791098e4c4f93006639ef10aa5c4180e1b143229baf598a1b8ad1b0c794",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/skill/SKILL.md"
+    },
+    {
+      "path": "agent_reach/skill/references/capabilities.md",
+      "sha256": "36105d4686493e67eb2f6d7cb47479e06bef6fbfe7159f08d3a6b64314b1cd79",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/skill/references/capabilities.md"
+    },
+    {
+      "path": "agent_reach/backends/opencli.py",
+      "sha256": "41c811d8fa5b14675243425ee0e2eb60ec6ff785b7a8b4cddfa84d2201e892f5",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/backends/opencli.py"
+    },
+    {
+      "path": "agent_reach/runtime/session_reuse.py",
+      "sha256": "3b4bd283f22f00d9d7759d718880ee61ef00e11685d4271c0aa121a1decaf3ae",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/runtime/session_reuse.py"
+    },
+    {
+      "path": "agent_reach/skill/references/sessions.md",
+      "sha256": "2b15b340db21838680659b4694a419f6799036e49ddb4b8042e7b893a4dbadd3",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/skill/references/sessions.md"
+    },
+    {
+      "path": "docs/README_en.md",
+      "sha256": "48a6802a297a051e40bc1310aff114be8e5c0e0214e1151c839577e8eedb9af5",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/docs/README_en.md"
+    },
+    {
+      "path": "agent_reach/runtime/browser_binding.py",
+      "sha256": "5b25d1b543f706a3fddc1946a500b0d00a44790606baf056624b1ac9c26639e0",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/runtime/browser_binding.py"
+    },
+    {
+      "path": "agent_reach/runtime/result.py",
+      "sha256": "42668a1529c8f94af93253f47df4a75f5e3bc292411929bf0b91d44c5459667f",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/3bf3f00078d32d023b3ee150906e7cd006312e8a/agent_reach/runtime/result.py"
+    }
+  ],
+  "issues_first_page": {
+    "url": "https://github.com/Panniantong/Agent-Reach/issues",
+    "sha256": "784957e5921da8540d80d2c265f679b390a418cf8970862b189f88e7b041769d",
+    "retrieved_utc": "2026-12-13T06:28:00.587335+00:00",
+    "open_sample": [
+      {
+        "number": 1091,
+        "title": "docs: clarify setup prompts, check state writes, and GitHub comment coverage in the skill",
+        "updatedAt": "2026-12-12T12:25:24Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1091"
+      },
+      {
+        "number": 1081,
+        "title": "[Feature] 提供 SearXNG 兼容的本地 HTTP 服务模式，便于 Magpie（喜鹊）等网关零胶水接入为联网搜索后端；并建议安装报告标明共享范围",
+        "updatedAt": "2026-12-10T18:07:32Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1081"
+      },
+      {
+        "number": 1079,
+        "title": "Sponsorship / README mention for Agent-Reach",
+        "updatedAt": "2026-12-10T09:45:10Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1079"
+      },
+      {
+        "number": 1078,
+        "title": "Browser keeps the devtools port open but answers no CDP → every channel wedged until manual SIGKILL (watcher holds the lock, stop() cannot kill it)",
+        "updatedAt": "2026-12-10T04:12:05Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1078"
+      },
+      {
+        "number": 1073,
+        "title": "Instagram channel: all actions fail with \"HTTP 404 - make sure you are logged in\" while logged in",
+        "updatedAt": "2026-12-11T13:22:04Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1073"
+      },
+      {
+        "number": 1069,
+        "title": "Reddit (opencli backend): always HTTP 403 \"blocked by network security\", even after login",
+        "updatedAt": "2026-12-08T03:15:15Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1069"
+      },
+      {
+        "number": 1067,
+        "title": "Windows: `agent-reach add reddit` crashes with WinError 193 (system npm resolves to `npm`, not `npm.cmd`)",
+        "updatedAt": "2026-12-07T13:59:03Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1067"
+      },
+      {
+        "number": 1064,
+        "title": "claude",
+        "updatedAt": "2026-12-06T17:44:49Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1064"
+      },
+      {
+        "number": 1063,
+        "title": "prospectar ",
+        "updatedAt": "2026-12-06T15:24:53Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1063"
+      },
+      {
+        "number": 1061,
+        "title": "feat: add linux.do (L站) channel",
+        "updatedAt": "2026-12-06T10:47:10Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1061"
+      },
+      {
+        "number": 1058,
+        "title": "Windows: CloakBrowser never installs (Playwright incompatibility), Chrome fallback reports its own browser as \"unmanaged\", and Instagram fails while logged in",
+        "updatedAt": "2026-12-05T21:47:05Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1058"
+      },
+      {
+        "number": 1057,
+        "title": "GitHub channel: path traversal in target parsing reaches non-repo API routes with the user's token",
+        "updatedAt": "2026-12-05T21:31:28Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1057"
+      },
+      {
+        "number": 1056,
+        "title": "Windows: Agent Reach browser does not open within 90s (CloakBrowser/opencli)",
+        "updatedAt": "2026-12-05T16:39:59Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1056"
+      },
+      {
+        "number": 1051,
+        "title": "YouTube read/subtitle fail with \"The page needs to be reloaded\" because 1.6.1 pins yt-dlp==2026.8.19; 2026.11.23 fixes it",
+        "updatedAt": "2026-12-05T15:03:11Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1051"
+      },
+      {
+        "number": 1047,
+        "title": "CloakBrowser Chromium never completes Playwright launch on macOS 26 (arm64) — launch_persistent_context times out, login/add crash with IndexError",
+        "updatedAt": "2026-12-04T00:41:47Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1047"
+      },
+      {
+        "number": 1045,
+        "title": "[Feature] Add Douyin (抖音) channel",
+        "updatedAt": "2026-12-11T03:45:56Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1045"
+      },
+      {
+        "number": 1044,
+        "title": "[Bug]: Release acceptance source_digest() hashes only *.py plus 2 files, skipping shipped .sh scripts and skill Markdown under agent_reach/",
+        "updatedAt": "2026-12-02T12:56:06Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1044"
+      },
+      {
+        "number": 1043,
+        "title": "[Bug]: README states files stay in one folder, while default setup/place_skill links into detected host agent directories",
+        "updatedAt": "2026-12-02T10:49:45Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1043"
+      },
+      {
+        "number": 1042,
+        "title": "[Showcase] 分享一个基于 Agent-Reach 的上层多路并发深度调研 Skill（省 Token 漏斗架构）",
+        "updatedAt": "2026-12-01T08:44:59Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1042"
+      },
+      {
+        "number": 1041,
+        "title": "Windows: a blank console window stays open while the dedicated browser runs (CREATE_NO_WINDOW is ignored with DETACHED_PROCESS)",
+        "updatedAt": "2026-12-02T12:56:19Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1041"
+      },
+      {
+        "number": 1037,
+        "title": "Proposal for an opt-in keyless fallback for web search",
+        "updatedAt": "2026-12-11T18:10:24Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1037"
+      },
+      {
+        "number": 1035,
+        "title": "[Bug] macOS: dedicated browser exits immediately - all browser-based channels fail",
+        "updatedAt": "2026-11-29T12:58:20Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1035"
+      },
+      {
+        "number": 1034,
+        "title": "Windows 11智能应用控制拦截Agent Reach 1.6.1，无法运行",
+        "updatedAt": "2026-11-29T08:09:18Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1034"
+      },
+      {
+        "number": 1033,
+        "title": "xiaohongshu channel fails for accounts migrated to rednote.com (legacy adapter + domain checks)",
+        "updatedAt": "2026-12-05T06:54:03Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1033"
+      },
+      {
+        "number": 1032,
+        "title": "twitter search without login always fails: Exa's free MCP ignores site:x.com",
+        "updatedAt": "2026-12-02T12:56:30Z",
+        "url": "https://github.com/Panniantong/Agent-Reach/issues/1032"
+      }
+    ]
+  }
+}

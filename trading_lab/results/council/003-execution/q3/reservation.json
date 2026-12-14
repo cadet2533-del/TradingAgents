@@ -1,0 +1,21 @@
+{
+  "scope": "OPEN_UNIT_FIXTURES_ONLY",
+  "freeze": "25d8c34ed7eacbb2ffae1c095281ade7bf93c749",
+  "inputs": {
+    "design.json": "f7a84478ce8f527fa7537c5521ae193203956b07a49d611cb4ca0c02e2dd6b93",
+    "oracle.json": "8a5c6bacc7bd4d2d83084f6d2903f4cae12812066581431973a1398f31f2836f",
+    "open_cases.csv": "bbb23883ec185e36f55aaed968f437fca9893aec9dd168e1ed786d5aea4b9b6b",
+    "markers.csv": "3e6e4ff58ea74db666777a7325bf190749eca8d5ffcef92532098803ed6f2a7c",
+    "scorer.py": "18bd1c76659d483ad0ff6965619bb614ffb9d5d0f24eb58819543faef54bd3fd",
+    "open_check.py": "9d9da4c27e2956a872454e79d46b7debe3b2c61a7ec66c04a76faceba91feb1d",
+    "once.py": "07a735c4730559c14d88829be850fb970a1875f044d5a8f6d20c4c9c97864271",
+    "protocol.md": "8a3bcb1d25a334243eca17140654ea13a820bfbd12e33fdaae76744483e675b3"
+  },
+  "attempt": 1,
+  "attempts_remaining": 0,
+  "start_utc": "2026-12-14T00:15:28.347500+00:00",
+  "start_ns": 1797207328347494372,
+  "monotonic_ns": 28850648184478,
+  "deadline_ns": 1797208228347494372,
+  "ticket_commitment": "8c15280ac9f164f57bdf440e869bb43b152a07aa373989607ab62770dd983ccf"
+}

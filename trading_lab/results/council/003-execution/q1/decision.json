@@ -1,0 +1,87 @@
+{
+  "assignment": "003.1",
+  "approval": "1d86b0357a53a71ef93db43924ce6c4996fdd34e",
+  "candidate": "standard GitHub-hosted ubuntu-latest",
+  "documentary_checks": {
+    "standard_public_job_compute_only": "PASS",
+    "full_chain_zero_cost": "BLOCKED",
+    "lawful_source_and_expiry_evidence": "BLOCKED",
+    "vm_loss_durable_state_and_external_latest_version": "BLOCKED",
+    "partial_report_survives_vm_loss": "BLOCKED",
+    "independent_expiry_of_all_copies": "BLOCKED"
+  },
+  "historical_only": {
+    "public_standard_compute_no_artifacts_or_cache": "PASS",
+    "current_network_path_and_source_authorization": "UNVERIFIED",
+    "source_permission_and_enforced_raw_expiry": "UNVERIFIED",
+    "same_worker_recovery": "PASS_OFFLINE",
+    "checkpoint_survives_worker_loss_on_hosted_actions_alone": "BLOCKED",
+    "module_execution": "PASS_OFFLINE_ONLY"
+  },
+  "hashes": {
+    ".github/workflows/pilot002-offline.yml": "49256ef25f8979f5809aa8263d234a015e36447bb78db37f00e5350da47ed7c7",
+    "scripts/pilot002-offline.py": "a01d03d566d45e1e4539f1d3476009ba927fa10cab7bd7722c1a4dbcc880a91d",
+    "trading_lab/intelligence/pilot002/test_actions.py": "bfbbf44d7545ac30a0525d5c4f1b9c46408e342c7b2f86379a0cd661c364ed22",
+    "trading_lab/results/intelligence/pilot002/actions/README.md": "a898aa1b5b5c9aeb7e4b99021526a56779a10e1710a28f60370ab512637eeefb",
+    "trading_lab/results/intelligence/pilot002/actions/admission.json": "563300ccb8c4c8e2d69e24b33c20da46de271928e4451cab4bc0871a9369129f",
+    "trading_lab/results/intelligence/pilot002/actions/jobs.json": "17f2ed8d7bf3ce3ecf8aae9180ffe8385b3c8afec5a001ab51ec28fb490aca5d",
+    "trading_lab/results/intelligence/pilot002/actions/local-offline-tests.txt": "04288c52158bdd57ee411f04bcb3f6ba847b3e733479988bdd99968276c67fb3",
+    "trading_lab/results/intelligence/pilot002/actions/repository.json": "eed1cd68e13db2c0a087b871ab2adbf44046d895dcbafa4c9f176d36d8aab12b",
+    "trading_lab/results/intelligence/pilot002/actions/run.json": "3f6344aca1b688b0effa22fcfa47b7179b2f9b5ca4d371485ae4bea6299ab63f",
+    "trading_lab/intelligence/pilot002/journal.py": "c7a7134f1d277b967647916e791aacc802eec5a4a9776dcea59143e035ac718f",
+    "trading_lab/intelligence/pilot002/runner.py": "ff3d1d8f0ebcdb548a038c00d0350f877a7bc6bdd4b894b1be838858bc1848c3",
+    "trading_lab/intelligence/pilot002/quality.py": "584233377dfc3a32d4f044fc540dce059517717491b257732925fc610cc30a48",
+    "trading_lab/intelligence/pilot002/plan.py": "de60359c056f0ff9c56ff47e3331aeb3c46b6f3079f1a1a0036207d1ae556e22"
+  },
+  "admission": "BLOCKED",
+  "qualification": "NOT RUN",
+  "separate_pilot_blocker": {
+    "cohort": 5,
+    "failed_pair": false,
+    "halt": false,
+    "metric_counts": {
+      "status": "PASS",
+      "reason": "target reached",
+      "expected": 6,
+      "verified": 5,
+      "failed": 0,
+      "unknown": 0,
+      "not_attempted": 1,
+      "evidence_refs": []
+    },
+    "aggregate": "PASS",
+    "inferred_scale_ceiling": "INCONCLUSIVE",
+    "published_fields": [
+      "analysis_until",
+      "attempts",
+      "cohort_size",
+      "halt",
+      "metrics",
+      "resources",
+      "rows",
+      "start",
+      "status",
+      "until"
+    ]
+  },
+  "attempts_started": 0,
+  "max_runs": 1,
+  "executor_minutes_limit": 90,
+  "computation_minutes_limit": 15,
+  "executor_seconds_charged": 0,
+  "computed_experiment_seconds": 0,
+  "new_002_http_attempts": 0,
+  "new_002_reservations": 0,
+  "new_002_runs": 0,
+  "extra_rub": 0,
+  "token_and_quota_debit": null,
+  "manual_seconds": null,
+  "script_only": {
+    "start": "2026-12-14T00:07:42.100800+00:00",
+    "finish": "2026-12-14T00:07:42.145230+00:00",
+    "wall_s": 0.04443112899753032,
+    "cpu_self_s": 0.003937494,
+    "peak_self_rss_kib": 10496,
+    "children_cpu_s": 0.039647
+  }
+}

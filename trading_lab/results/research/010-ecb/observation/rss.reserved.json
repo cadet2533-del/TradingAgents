@@ -1,0 +1,6 @@
+{
+  "key": "rss",
+  "url": "https://www.ecb.europa.eu/rss/press.html",
+  "method": "GET",
+  "reserved_utc": "2026-12-14T06:55:38.912520+00:00"
+}

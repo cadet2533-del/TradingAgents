@@ -1,0 +1,23 @@
+{
+  "source": "European Central Bank (ECB)",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr251219_2~d6c5782aae.en.html",
+  "url_id": "ecb.pr251219_2~d6c5782aae",
+  "sha256_read": "907501532450b14565994b4aadce1f276dcd867ffc4fd1b83ba651306ccc2d2a",
+  "received_utc": "2026-12-14T06:55:46.657528+00:00",
+  "derivation": "Analyst classification from selected visible fragments in the same read. See release.json for automated checks. No verbatim text.",
+  "published_day": "2025-12-19",
+  "published_instant_utc": null,
+  "time_reason": "Day only in article:published_time and displayed date. No verified time of day or zone.",
+  "kind": "expectation_for_voluntary_operational_readiness_checks",
+  "actor": "Eurosystem counterparties",
+  "starting_year": 2026,
+  "minimum_frequency_per_year_expected": 1,
+  "operations": ["main refinancing operations", "three-month longer-term refinancing operations"],
+  "combination": "one_or_both",
+  "bid_amount": "counterparty_discretion",
+  "collateral": "Eurosystem general collateral framework",
+  "realized_liquidity_injection_established": false,
+  "historical_availability": "UNKNOWN",
+  "publisher_to_collector_latency": "UNKNOWN",
+  "market_eligible": false
+}

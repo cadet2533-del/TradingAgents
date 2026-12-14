@@ -1,0 +1,63 @@
+{
+  "key": "release",
+  "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr251219_2~d6c5782aae.en.html",
+  "method": "GET",
+  "reserved_utc": "2026-12-14T06:55:45.835866+00:00",
+  "result": "OK",
+  "status": 200,
+  "parsing": "OK",
+  "complete": true,
+  "start_utc": "2026-12-14T06:55:45.837898+00:00",
+  "headers_utc": "2026-12-14T06:55:46.343461+00:00",
+  "content_type": "text/html; charset=UTF-8",
+  "content_encoding": null,
+  "content_length": null,
+  "date": "Mon, 14 Dec 2026 06:55:46 GMT",
+  "last_modified": null,
+  "etag": "\"myra-ace8bb90\"",
+  "age": null,
+  "retry_after": null,
+  "end_utc": "2026-12-14T06:55:46.657528+00:00",
+  "bytes_read": 103823,
+  "sha256_read": "907501532450b14565994b4aadce1f276dcd867ffc4fd1b83ba651306ccc2d2a",
+  "duration_ns": 819653597,
+  "fields": {
+    "url_id": "ecb.pr251219_2~d6c5782aae",
+    "canonical_present": true,
+    "canonical_matches": true,
+    "author_meta_present": true,
+    "evidence": {
+      "institution": true,
+      "release_label": true,
+      "printed_date": true,
+      "date_with_clock": false,
+      "regular": true,
+      "voluntary": true,
+      "counterparties": true,
+      "access": true,
+      "testing": true,
+      "refinancing": true,
+      "standard_refinancing": true,
+      "year_2026": true,
+      "start_2026": true,
+      "attribution_notice": true
+    },
+    "near_refinancing": {
+      "regular": true,
+      "voluntary": true,
+      "counterparties": true,
+      "access": true,
+      "testing": true,
+      "standard_refinancing": true,
+      "start_2026": true
+    },
+    "iso_date_attributes": {
+      "article:published_time": [
+        "2025-12-19"
+      ]
+    }
+  },
+  "finished_utc": "2026-12-14T06:55:46.684445+00:00",
+  "process_cpu_ns": 138077536,
+  "peak_rss_kib": 18944
+}

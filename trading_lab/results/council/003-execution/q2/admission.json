@@ -1,0 +1,32 @@
+{
+  "assignment": "003.2",
+  "approval": "1d86b0357a53a71ef93db43924ce6c4996fdd34e",
+  "register": "PASS",
+  "benchmark_admission": "BLOCKED",
+  "benchmark": "NOT RUN",
+  "run_limit": 1,
+  "started_runs": 0,
+  "charged_benchmark_seconds": 0,
+  "benchmark_seconds_limit": 3600,
+  "attempts_per_case_limit": 1,
+  "assigned_cases": 0,
+  "observed_scores": null,
+  "critical_errors": null,
+  "timeouts": null,
+  "benchmark_cpu_seconds": null,
+  "benchmark_peak_rss_bytes": null,
+  "tokens": null,
+  "quota_debit": null,
+  "extra_cash_rub": 0,
+  "gates": {
+    "local_weight_bytes_match_mirror": "PASS",
+    "weight_rights_and_derivation_at_source": "BLOCKED",
+    "runtime_distribution_integrity_and_main_license": "PASS",
+    "available_cpu_ram_disk_observed": "PASS",
+    "peak_under_fixed_benchmark_config": "NOT RUN",
+    "versioned_offline_codex_work_baseline": "BLOCKED",
+    "baseline_free_quota_and_no_overage": "BLOCKED"
+  },
+  "evidence": ["inspection.json", "host-observation.json", "visibility.json", "github.json", "../../003-acceptance/sources.json", "../../004/sources/providers.json"],
+  "next_action": "No benchmark until all missing primary evidence is resolved and exact paired inputs, rubric, settings and stop conditions are frozen."
+}

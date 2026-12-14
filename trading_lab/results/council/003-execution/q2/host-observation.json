@@ -1,0 +1,13 @@
+{
+  "source": "cloud_environment.environment_status, selected non-sensitive fields",
+  "timestamp_utc": "2026-12-14 00:04:52 UTC",
+  "phase": "running",
+  "policy_mode": "restricted",
+  "exact_host_in_effective_allowed_hosts": {
+    "huggingface.co": false,
+    "modelscope.cn": false,
+    "www.modelscope.cn": false,
+    "raw.githubusercontent.com": true
+  },
+  "top_level_keys_matching_quota_or_billing": []
+}

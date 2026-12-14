@@ -1,0 +1,51 @@
+{
+  "terms": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md",
+    "http": "200",
+    "exit": 0,
+    "utc": "2026-12-14T00:04:10.010517+00:00",
+    "sha256": "07de89f2f819468f32c1a8776dd30cd9d7bb2b122331136b0993c705f2de5d72"
+  },
+  "trade": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/site-policy/other-site-policies/github-and-trade-controls.md",
+    "http": "200",
+    "exit": 0,
+    "utc": "2026-12-14T00:04:10.267208+00:00",
+    "sha256": "c8c0a56cba314cd0b4c5404aae1532c5efd5d775e95b0a817085bf2776bc5faf"
+  },
+  "billing": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/billing/concepts/product-billing/github-actions.md",
+    "http": "200",
+    "exit": 0,
+    "utc": "2026-12-14T00:04:10.439859+00:00",
+    "sha256": "1eb412764f4d7f100d3cfe923ef85d447c06c7b6dd9df78966dfe6b9b4fbd9db"
+  },
+  "limits": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/actions/reference/limits.md",
+    "http": "200",
+    "exit": 0,
+    "utc": "2026-12-14T00:04:10.660171+00:00",
+    "sha256": "46084b06ba6090116e09b1826197b313f4f999989724e3e1ffafce7dfaf5530a"
+  },
+  "runners": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/actions/reference/runners/github-hosted-runners.md",
+    "http": "200",
+    "exit": 0,
+    "utc": "2026-12-14T00:04:10.831767+00:00",
+    "sha256": "050990c838bca93f31b940778556ae12adcdf1ae2fe04bf683cab2f6ff1a84b9"
+  },
+  "vm": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/content/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners.md",
+    "http": "200",
+    "exit": 0,
+    "utc": "2026-12-14T00:04:11.038591+00:00",
+    "sha256": "8469de040e283fea4a065f005b5d34422265313175e0c4b8101abe03daee6749"
+  },
+  "hardware": {
+    "url": "https://raw.githubusercontent.com/github/docs/9fb65586695730468eb620cc391d312f00094793/data/reusables/actions/supported-github-runners.md",
+    "http": "200",
+    "exit": 0,
+    "utc": "2026-12-14T00:04:33.656629+00:00",
+    "sha256": "490b43920c5ee7f0284a0cc80b1570dc7e6eb9717641d2308e3be608a5a437dd"
+  }
+}

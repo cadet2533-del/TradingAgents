@@ -1,0 +1,37 @@
+{
+  "base": "62c1304220e0649e0c7328081928371060d7d968",
+  "previous": "../admission-02.json",
+  "policy": {
+    "source": "cloud_environment.environment_status (selected fields)",
+    "utc": "2026-12-14 06:52:30 UTC",
+    "observations_current": true,
+    "phase": "running",
+    "published_version_matches": true,
+    "mode": "restricted",
+    "state": "enforced",
+    "additional_hosts": [
+      "www.ecb.europa.eu"
+    ],
+    "presets": [
+      "package_managers"
+    ],
+    "effective_count": 145,
+    "ecb_effective": [
+      "www.ecb.europa.eu"
+    ]
+  },
+  "quota": {
+    "source": "Owner confirmation in this session for the limited 010 test",
+    "independent_billing_check": false,
+    "included_remaining_positive_at_last_check": true,
+    "additional_credits_zero": true,
+    "automatic_reload_off": true,
+    "banked_resets_available": 0,
+    "purchases_of_credits_or_paid_resets_permitted": false,
+    "additional_budget_rub": 0,
+    "stop_on_exhaustion_or_cost_risk": true
+  },
+  "admission": "Owner confirms quota. Documentation only pending source checks.",
+  "prior_ecb_gets": 0,
+  "diagnostic_gets_planned": 0
+}

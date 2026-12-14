@@ -1,0 +1,31 @@
+{
+  "key": "guide",
+  "url": "https://www.ecb.europa.eu/home/html/rss.en.html",
+  "method": "GET",
+  "reserved_utc": "2026-12-14T06:53:49.672237+00:00",
+  "result": "OK",
+  "status": 200,
+  "parsing": "OK",
+  "complete": true,
+  "start_utc": "2026-12-14T06:53:49.675709+00:00",
+  "headers_utc": "2026-12-14T06:53:50.080249+00:00",
+  "content_type": "text/html; charset=UTF-8",
+  "content_encoding": null,
+  "content_length": null,
+  "date": "Mon, 14 Dec 2026 06:53:49 GMT",
+  "last_modified": null,
+  "etag": "\"myra-6cf851f6\"",
+  "age": null,
+  "retry_after": null,
+  "end_utc": "2026-12-14T06:53:50.154618+00:00",
+  "bytes_read": 105261,
+  "sha256_read": "e48c512ee681f09517bb79f6e351aec4fab53c1307b3c75f8a1b95ef6592f51f",
+  "duration_ns": 478935325,
+  "fields": {
+    "relevant_fragments": 30,
+    "press_feed_link": true
+  },
+  "finished_utc": "2026-12-14T06:53:50.173389+00:00",
+  "process_cpu_ns": 140990443,
+  "peak_rss_kib": 18432
+}

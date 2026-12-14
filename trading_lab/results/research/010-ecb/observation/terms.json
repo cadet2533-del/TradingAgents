@@ -1,0 +1,31 @@
+{
+  "key": "terms",
+  "url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+  "method": "GET",
+  "reserved_utc": "2026-12-14T06:53:43.266746+00:00",
+  "result": "OK",
+  "status": 200,
+  "parsing": "OK",
+  "complete": true,
+  "start_utc": "2026-12-14T06:53:43.268879+00:00",
+  "headers_utc": "2026-12-14T06:53:44.084779+00:00",
+  "content_type": "text/html; charset=UTF-8",
+  "content_encoding": null,
+  "content_length": null,
+  "date": "Mon, 14 Dec 2026 06:53:43 GMT",
+  "last_modified": null,
+  "etag": "\"myra-e7fe79d2\"",
+  "age": null,
+  "retry_after": null,
+  "end_utc": "2026-12-14T06:53:44.299731+00:00",
+  "bytes_read": 107916,
+  "sha256_read": "31c8fedcb715df51e02e9bd228bb36241d8d5b3040398feac38a846ffb24cdbe",
+  "duration_ns": 1030877987,
+  "fields": {
+    "relevant_fragments": 39,
+    "press_feed_link": false
+  },
+  "finished_utc": "2026-12-14T06:53:44.319380+00:00",
+  "process_cpu_ns": 111160541,
+  "peak_rss_kib": 18432
+}

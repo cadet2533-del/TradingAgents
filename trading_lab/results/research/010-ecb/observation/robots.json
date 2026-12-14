@@ -1,0 +1,37 @@
+{
+  "key": "robots",
+  "url": "https://www.ecb.europa.eu/robots.txt",
+  "method": "GET",
+  "reserved_utc": "2026-12-14T06:53:33.714966+00:00",
+  "result": "OK",
+  "status": 200,
+  "parsing": "OK",
+  "complete": true,
+  "start_utc": "2026-12-14T06:53:33.717537+00:00",
+  "headers_utc": "2026-12-14T06:53:35.462796+00:00",
+  "content_type": "text/plain; charset=UTF-8",
+  "content_encoding": null,
+  "content_length": null,
+  "date": "Mon, 14 Dec 2026 06:53:35 GMT",
+  "last_modified": "Thu, 18 Jun 2020 10:57:19 GMT",
+  "etag": null,
+  "age": null,
+  "retry_after": null,
+  "end_utc": "2026-12-14T06:53:35.463596+00:00",
+  "bytes_read": 1141,
+  "sha256_read": "8e55738f64103300babd50db62b59ff5fd47fa7e51a497a7e2f13bf6669b6655",
+  "duration_ns": 1746070939,
+  "fields": {
+    "directive_count": 34,
+    "can_fetch": {
+      "terms": true,
+      "guide": true,
+      "rss": true,
+      "release": true
+    },
+    "crawl_delay": 5
+  },
+  "finished_utc": "2026-12-14T06:53:35.464608+00:00",
+  "process_cpu_ns": 90098043,
+  "peak_rss_kib": 17792
+}

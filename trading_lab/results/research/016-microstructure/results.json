@@ -1,0 +1,26 @@
+{
+  "tests": 31,
+  "barFlow": 0.4,
+  "tradeFlow": 0.4,
+  "book": {
+    "mid": 100,
+    "spreadBps": 19.999999999998863,
+    "queue": 0.2,
+    "micro": 100.02
+  },
+  "ofi": 3,
+  "oi": {
+    "quantityPct": 0,
+    "notionalPct": 10.000000000000009
+  },
+  "small": {
+    "vwap": 100.1,
+    "entryCostBps": 15.004999999999047
+  },
+  "large": {
+    "vwap": 100.425,
+    "entryCostBps": 47.521249999997735
+  },
+  "crossGrossBps": 9.990009990010762,
+  "scope": "synthetic inputs, no market prices or endpoints"
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "008 only, excluding repository synchronization",
+  "policy_evidence": "policy.json",
+  "local_inspection": ["Git at BASE", "installed CPython source", "system zoneinfo"],
+  "bank_document_requests": [],
+  "bank_document_requests_count": 0,
+  "data_attempts": [],
+  "data_attempts_count": 0,
+  "selected": "S01",
+  "selection_ref": "registry.json#S01.sample_url",
+  "decision": "BLOCKED",
+  "reasons": ["host_not_permitted", "automation_storage_and_publication_rights_unknown", "full_chain_cost_unknown"],
+  "data_limit_if_authorized": 2,
+  "data_requests_authorized_here": 0,
+  "fallbacks": 0,
+  "retries": 0,
+  "live_status": "NOT RUN",
+  "historical_availability": null,
+  "latency_seconds": null,
+  "extra_payments_rub": 0,
+  "infrastructure_quota_debit": null
+}

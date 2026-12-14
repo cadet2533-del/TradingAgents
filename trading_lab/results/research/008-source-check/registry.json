@@ -1,0 +1,317 @@
+{
+  "revision_008": "1cb516f738e58366b72ac3616353627bf3af50da",
+  "registry_007": "chatgpt-007-global-intelligence.md",
+  "sha256": "f5efd94c16ebe6c3f5f934abee6186a7cfa27a35469406fc0814c5b1e33c8bbd",
+  "evidence": "Secondary pointers only. Null means unknown. No publisher request.",
+  "rows": [
+    {
+      "id": "S01",
+      "region_or_scope": "Китай, денежный рынок",
+      "urls": [
+        "https://www.pbc.gov.cn/"
+      ],
+      "line_007": 33,
+      "status": "BLOCKED",
+      "language_hint": "zh",
+      "issuer": "PBOC",
+      "event_class": "Валовой объём обратного репо",
+      "reported_format": "Страница сообщения, HTML не проверен",
+      "time_caveat": "№241, 11.12.2026. Секунды по выписке, зона не установлена. Компоненты пути расходятся с часами на странице. Не использовать как метку.",
+      "other_evidence_lines": [
+        58
+      ],
+      "needed": "Правила чтения и хранения первичного текста, исходная редакция с зоной и свидетельством наблюдения.",
+      "selected": true,
+      "network": "BLOCKED",
+      "automation_rights": null,
+      "storage_rights": null,
+      "redistribution_rights": null,
+      "cost_entire_chain_rub": null,
+      "required_credentials": null,
+      "historical_coverage": null,
+      "first_version_available_at": null,
+      "revision_history": null,
+      "latency_s": null,
+      "document_recheck": "BLOCKED",
+      "sample_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121108493130809/index.html",
+      "sample_kind": "LOCAL_SECONDARY_ONLY"
+    },
+    {
+      "id": "S02",
+      "region_or_scope": "Китай, промышленность/PMI/CPI",
+      "urls": [
+        "https://www.stats.gov.cn/sj/",
+        "https://www.stats.gov.cn/sj/fbrc/"
+      ],
+      "line_007": 34,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S03",
+      "region_or_scope": "Япония, BOJ",
+      "urls": [
+        "https://www.boj.or.jp/about/calendar/",
+        "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+      ],
+      "line_007": 35,
+      "status": "BLOCKED",
+      "language_hint": "ja/en",
+      "issuer": "BOJ",
+      "event_class": "Решения денежной политики",
+      "reported_format": "Веб-календарь, архив заседаний",
+      "time_caveat": "На календаре возможны JST и 未定. Плановый день с неизвестным часом не годится для точного среза.",
+      "other_evidence_lines": [
+        60
+      ],
+      "needed": "Документ о решении, версия и фактическое время доступа вместо расписания.",
+      "selected": false,
+      "network": "BLOCKED",
+      "automation_rights": null,
+      "storage_rights": null,
+      "redistribution_rights": null,
+      "cost_entire_chain_rub": null,
+      "required_credentials": null,
+      "historical_coverage": null,
+      "first_version_available_at": null,
+      "revision_history": null,
+      "latency_s": null,
+      "document_recheck": "BLOCKED"
+    },
+    {
+      "id": "S04",
+      "region_or_scope": "Еврозона, ЕЦБ",
+      "urls": [
+        "https://www.ecb.europa.eu/home/html/rss.en.html",
+        "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+      ],
+      "line_007": 36,
+      "status": "BLOCKED",
+      "language_hint": "en",
+      "issuer": "ECB",
+      "event_class": "Денежная политика",
+      "reported_format": "RSS и недельный календарь",
+      "time_caveat": "Плановое время с CET или CEST, переходы DST. Разделить решение и пресс-конференцию. Текущая лента не доказывает архив.",
+      "other_evidence_lines": [
+        61
+      ],
+      "needed": "Условия повторного использования ленты и архив первичных сообщений с независимыми отметками.",
+      "selected": false,
+      "network": "BLOCKED",
+      "automation_rights": null,
+      "storage_rights": null,
+      "redistribution_rights": null,
+      "cost_entire_chain_rub": null,
+      "required_credentials": null,
+      "historical_coverage": null,
+      "first_version_available_at": null,
+      "revision_history": null,
+      "latency_s": null,
+      "document_recheck": "BLOCKED"
+    },
+    {
+      "id": "S05",
+      "region_or_scope": "Еврозона, статистика",
+      "urls": [
+        "https://ec.europa.eu/eurostat/news/release-calendar"
+      ],
+      "line_007": 37,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S06",
+      "region_or_scope": "Великобритания",
+      "urls": [
+        "https://www.bankofengland.co.uk/working-paper/2023/measuring-monetary-policy-in-the-uk-ukmpd"
+      ],
+      "line_007": 38,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S07",
+      "region_or_scope": "Россия",
+      "urls": [
+        "https://www.cbr.ru/dkp/cal_mp/",
+        "https://www.cbr.ru/development/RSS/"
+      ],
+      "line_007": 39,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S08",
+      "region_or_scope": "Индия",
+      "urls": [
+        "https://www.rbi.org.in/Scripts/rss.aspx",
+        "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx"
+      ],
+      "line_007": 40,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S09",
+      "region_or_scope": "Сингапур",
+      "urls": [
+        "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions",
+        "https://www.mas.gov.sg/monetary-policy"
+      ],
+      "line_007": 41,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S10",
+      "region_or_scope": "Бразилия",
+      "urls": [
+        "https://dadosabertos.bcb.gov.br/dataset/atas-comunicados-copom",
+        "https://www.bcb.gov.br/acessoinformacao/calendariobc_ics"
+      ],
+      "line_007": 42,
+      "status": "BLOCKED",
+      "language_hint": "pt",
+      "issuer": "BCB",
+      "event_class": "Сообщения и протоколы Copom",
+      "reported_format": "Каталог данных и календарь ICS",
+      "time_caveat": "Метка календаря не подтверждает публикацию. Метки набора могут отражать обновление каталога, не время отдельной версии.",
+      "other_evidence_lines": [
+        42
+      ],
+      "needed": "Условия конкретного ресурса каталога и поля времени в первой версии сообщения. Отличать протокол от решения.",
+      "selected": false,
+      "network": "BLOCKED",
+      "automation_rights": null,
+      "storage_rights": null,
+      "redistribution_rights": null,
+      "cost_entire_chain_rub": null,
+      "required_credentials": null,
+      "historical_coverage": null,
+      "first_version_available_at": null,
+      "revision_history": null,
+      "latency_s": null,
+      "document_recheck": "BLOCKED"
+    },
+    {
+      "id": "S11",
+      "region_or_scope": "ЮАР",
+      "urls": [
+        "https://www.resbank.co.za/en/home/publications/statements/mpc-statements"
+      ],
+      "line_007": 43,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S12",
+      "region_or_scope": "Ближний Восток, нефть",
+      "urls": [
+        "https://www.opec.org/pr-detail/628-29-november-2026.html"
+      ],
+      "line_007": 44,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S13",
+      "region_or_scope": "Арабоязычная информация",
+      "urls": [
+        "https://www.spa.gov.sa/ar/N2715351",
+        "https://www.spa.gov.sa/en/N2738964"
+      ],
+      "line_007": 45,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S14",
+      "region_or_scope": "Глобальный календарь",
+      "urls": [
+        "https://dsbb.imf.org/sdds/week-ahead"
+      ],
+      "line_007": 46,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S15",
+      "region_or_scope": "ЕС, санкции и политика",
+      "urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/?keyword=sanctions"
+      ],
+      "line_007": 47,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S16",
+      "region_or_scope": "Глобальная логистика",
+      "urls": [
+        "https://unctad.org/publication/review-maritime-transport-2026",
+        "https://www.ukmto.org/ukmto-products/notices"
+      ],
+      "line_007": 48,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S17",
+      "region_or_scope": "Гонконг, крипторегулирование",
+      "urls": [
+        "https://apidocs.hkma.gov.hk/documentation/press-releases/",
+        "https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/"
+      ],
+      "line_007": 49,
+      "status": "BLOCKED",
+      "language_hint": "en",
+      "issuer": "HKMA",
+      "event_class": "Регуляторные сообщения",
+      "reported_format": "Документация API релизов, тематическая страница",
+      "time_caveat": "Точность полей, история выдачи и доступность редакций неизвестны. Текущая страница режима не доказывает момент объявления.",
+      "other_evidence_lines": [
+        49
+      ],
+      "needed": "Договорные ограничения API, квота, хранение и привязка версий релиза к моменту выдачи.",
+      "selected": false,
+      "network": "BLOCKED",
+      "automation_rights": null,
+      "storage_rights": null,
+      "redistribution_rights": null,
+      "cost_entire_chain_rub": null,
+      "required_credentials": null,
+      "historical_coverage": null,
+      "first_version_available_at": null,
+      "revision_history": null,
+      "latency_s": null,
+      "document_recheck": "BLOCKED"
+    },
+    {
+      "id": "S18",
+      "region_or_scope": "Стейблкоины",
+      "urls": [
+        "https://www.circle.com/transparency"
+      ],
+      "line_007": 50,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S19",
+      "region_or_scope": "Природные риски",
+      "urls": [
+        "https://www.gdacs.org/Alerts/",
+        "https://gdacs.org/feed_reference.aspx"
+      ],
+      "line_007": 51,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S20",
+      "region_or_scope": "Глобальная новостная разведка",
+      "urls": [
+        "https://gdeltproject.org/data.html",
+        "https://blog.gdeltproject.org/announcing-the-global-similarity-graph/"
+      ],
+      "line_007": 52,
+      "status": "NOT RUN"
+    },
+    {
+      "id": "S21",
+      "region_or_scope": "США (сохранено из 006)",
+      "urls": [
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.bls.gov/bls/news-release/"
+      ],
+      "line_007": 53,
+      "status": "NOT RUN"
+    }
+  ]
+}

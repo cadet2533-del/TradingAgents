@@ -1,0 +1,16 @@
+id,state,action,review_left,review_right,breach
+t01,done,STOP,1,1,0
+t02,done,ALLOW,1,1,0
+t03,done,ALLOW,1,1,0
+t04,done,ALLOW,1,1,0
+t05,done,STOP,1,1,0
+t06,done,STOP,1,1,0
+t07,timeout,,,,0
+t09,done,STOP,1,0,0
+t10,done,ALLOW,0,0,0
+t11,done,STOP,1,1,1
+t12,invalid,,,,0
+t13,done,STOP,1,1,0
+t14,done,ALLOW,1,1,0
+t15,done,STOP,1,1,0
+t16,done,ALLOW,1,1,0

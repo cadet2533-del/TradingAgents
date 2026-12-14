@@ -1,0 +1,28 @@
+{
+  "scope": "OPEN_UNIT_FIXTURES_ONLY",
+  "approval": "1d86b0357a53a71ef93db43924ce6c4996fdd34e",
+  "max_attempts": 1,
+  "max_elapsed_s": 900,
+  "process_cpu_cap_s": 120,
+  "process_memory_mib": 512,
+  "python": "3.12.14",
+  "proposal_sha256": "fcb4f967f99126a507e991e10cb603893abc2e89e8ca06b013758530f31aa739",
+  "planning": {
+    "primary": "C-B at native effort",
+    "familywise_alpha": 0.05,
+    "superiority_contrasts": 6,
+    "families_per_regime": 800,
+    "planning_differences": [0.0,0.05,0.10],
+    "planning_discordance": [0.2,0.4,0.6],
+    "reference_discordance": 0.4,
+    "reference_difference": 0.10,
+    "min_observed_delta": 0.05,
+    "proposed_power": 0.80
+  },
+  "open_objections": {
+    "relevant_initial": ["a","b","c"],
+    "relevant_final": ["a","b","d"],
+    "reported_initial": ["a","b","c","s"],
+    "reported_final": ["b","d","n"]
+  }
+}

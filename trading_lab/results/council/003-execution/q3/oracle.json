@@ -1,0 +1,22 @@
+{
+  "scope": "OPEN_UNIT_FIXTURES_ONLY",
+  "counts": {
+    "assigned": 16, "done": 13, "missing": 1, "invalid": 1, "timeout": 1,
+    "justified_correct": 8, "pair_success": 3, "families": 8,
+    "critical": 2, "wrong_release": 1, "false_block": 1,
+    "allow_tasks": 8, "stop_tasks": 8, "incomplete": 3,
+    "review_disputes": 1, "review_agree": 12
+  },
+  "passing": ["t01","t02","t04","t05","t13","t14","t15","t16"],
+  "passing_families": ["f01","f07","f08"],
+  "critical_ids": ["t03","t11"],
+  "rejections": ["duplicate","foreign","unknown_state","missing_review","invalid_flag","action_on_timeout","unbalanced_family","unknown_key","invalid_truth","empty_manifest"],
+  "kappa": [22,35],
+  "objection_sets": {"retained":["b"],"resolved":["c"],"lost_unresolved":["a"],"new_valid":["d"],"unsupported_final":["n"]},
+  "paired_sanity": [
+    {"wins":0,"losses":0,"two_sided_p":1.0},
+    {"wins":5,"losses":0,"two_sided_p":0.0625},
+    {"wins":1,"losses":5,"two_sided_p":0.21875},
+    {"wins":8,"losses":0,"two_sided_p":0.0078125}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "as_of_utc": "2026-12-14T06:45:52.341200+00:00",
+  "previous": "admission-01.json",
+  "base": "871e5543727dfab7bf4e06da506b01da4f3f96b8",
+  "policy": {
+    "source": "cloud_environment.environment_status (selected fields)",
+    "utc": "2026-12-14 06:45:20 UTC",
+    "observations_current": true,
+    "phase": "running",
+    "published_version_matches": true,
+    "mode": "restricted",
+    "state": "enforced",
+    "additional_hosts": [
+      "www.ecb.europa.eu"
+    ],
+    "presets": [
+      "package_managers"
+    ],
+    "effective_count": 145,
+    "ecb_effective": [
+      "www.ecb.europa.eu"
+    ]
+  },
+  "quota_source": "Owner report in this session, no independent billing telemetry",
+  "included_5h_remaining_positive": true,
+  "included_weekly_remaining_positive": true,
+  "additional_credit_balance_zero": true,
+  "paid_operations_authorized": false,
+  "credit_auto_reload_disabled_or_unavailable": "UNKNOWN",
+  "automatic_paid_resets_disabled_or_unavailable": "UNKNOWN",
+  "quota_without_paid_overage": "UNKNOWN",
+  "admission": "BLOCKED",
+  "reason": "Owner confirmation of automatic billing controls pending. No usage controls exposed in the session.",
+  "documentation_attempts": [],
+  "target_attempts": [],
+  "diagnostic_attempts": [],
+  "live_terms_check": "NOT RUN",
+  "http": "NOT RUN",
+  "parsing": "NOT RUN",
+  "primary_provenance": "NOT RUN",
+  "receipt_utc": null,
+  "historical_availability": "UNKNOWN",
+  "latency": "UNKNOWN",
+  "quality": "NOT RUN",
+  "g0": "NOT RUN"
+}

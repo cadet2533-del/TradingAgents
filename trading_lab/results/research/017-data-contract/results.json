@@ -1,0 +1,61 @@
+{
+  "passed": 36,
+  "tests": [
+    "valid snapshot",
+    "unknown rights",
+    "archive not live",
+    "unknown coverage",
+    "missing receipt",
+    "clock uncertainty overlap",
+    "future-ready",
+    "stale snapshot",
+    "stale book read",
+    "crossed",
+    "zero snapshot level",
+    "duplicate level",
+    "off-grid decimal",
+    "absolute size not additive",
+    "zero deletes",
+    "original immutable",
+    "gap quarantined",
+    "delta after gap refused",
+    "new snapshot resync",
+    "wrong epoch",
+    "sequence reset conservative refusal",
+    "duplicate mutation",
+    "bounded snapshot ok",
+    "bounded delta not guessed",
+    "heartbeat valid",
+    "heartbeat does not renew depth",
+    "heartbeat with mutation refused",
+    "overlapping receive intervals rejected",
+    "exact fill rational",
+    "insufficient exact lots",
+    "fractional lots refused",
+    "stale fill refused",
+    "liquidation long",
+    "bankruptcy not execution",
+    "liquidation without timestamp",
+    "liquidation with unknown rights"
+  ],
+  "fill": {
+    "status": "visible_full",
+    "filledLots": "3",
+    "unfilledLots": "0",
+    "vwapTickNumerator": "3007",
+    "vwapTickDenominator": "3"
+  },
+  "dust": {
+    "status": "insufficient_visible_depth",
+    "filledLots": "6",
+    "unfilledLots": "5999999999999999999999994",
+    "vwapTickNumerator": null,
+    "vwapTickDenominator": null
+  },
+  "bybitCalendar": {
+    "inclusiveDays": 1426,
+    "daysBeforeChange": 946,
+    "daysAfterChange": 480
+  },
+  "scope": "synthetic normalized input only; no prices, market endpoints, execution or real evidence"
+}

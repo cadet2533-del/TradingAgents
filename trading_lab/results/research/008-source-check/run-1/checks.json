@@ -1,0 +1,22 @@
+{
+  "denied_operations": [],
+  "packages_for_regressions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "regressions": {
+    "errors": 0,
+    "failures": 0,
+    "ok": true,
+    "skips": 0,
+    "tests": 6
+  },
+  "source_008": {
+    "errors": 0,
+    "failures": 0,
+    "ok": true,
+    "skips": 0,
+    "tests": 23
+  }
+}

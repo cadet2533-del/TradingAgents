@@ -1,0 +1,39 @@
+test_boundary_and_no_surprise (test_008.History.test_boundary_and_no_surprise) ... ok
+test_collision_not_resolved_by_order_or_leaked (test_008.History.test_collision_not_resolved_by_order_or_leaked) ... ok
+test_conflict_then_specific_denial_then_correction (test_008.History.test_conflict_then_specific_denial_then_correction) ... ok
+test_copy_does_not_confer_truth_or_restore_old_version (test_008.History.test_copy_does_not_confer_truth_or_restore_old_version) ... ok
+test_full_path_fixed_oracle (test_008.History.test_full_path_fixed_oracle) ... ok
+test_future_versions_do_not_change_any_earlier_byte (test_008.History.test_future_versions_do_not_change_any_earlier_byte) ... ok
+test_repeat_permutation_and_receipt_replay (test_008.History.test_repeat_permutation_and_receipt_replay) ... ok
+test_unknown_and_identical_bytes (test_008.History.test_unknown_and_identical_bytes) ... ok
+test_wrong_denial_or_parent (test_008.History.test_wrong_denial_or_parent) ... ok
+test_exact_units (test_008.Intake.test_exact_units) ... ok
+test_inverted_clocks_and_late_expectation (test_008.Intake.test_inverted_clocks_and_late_expectation) ... ok
+test_missing_fields_never_imputed (test_008.Intake.test_missing_fields_never_imputed) ... ok
+test_pinned_secondary_only (test_008.Intake.test_pinned_secondary_only) ... ok
+test_primary_rights_not_assumed (test_008.Intake.test_primary_rights_not_assumed) ... ok
+test_receipt_is_not_document_control (test_008.Intake.test_receipt_is_not_document_control) ... ok
+test_secondary_changed (test_008.Intake.test_secondary_changed) ... ok
+test_untrusted_markup_not_echoed_or_executed (test_008.Intake.test_untrusted_markup_not_echoed_or_executed) ... ok
+test_utc_observed_and_ready_separate (test_008.Intake.test_utc_observed_and_ready_separate) ... ok
+test_wrong_units_and_ambiguous_numbers (test_008.Intake.test_wrong_units_and_ambiguous_numbers) ... ok
+test_date_precision_and_bad_zone (test_008.Time.test_date_precision_and_bad_zone) ... ok
+test_dst_gap_fold_both_rejected (test_008.Time.test_dst_gap_fold_both_rejected) ... ok
+test_dst_offsets (test_008.Time.test_dst_offsets) ... ok
+test_rollover (test_008.Time.test_rollover) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.017s
+
+OK
+test_asof_gaps_and_phase (trading_lab.news.test_news.News.test_asof_gaps_and_phase) ... ok
+test_features_use_only_requested_channels (trading_lab.news.test_news.News.test_features_use_only_requested_channels) ... ok
+test_revision_and_syndication (trading_lab.news.test_news.News.test_revision_and_syndication) ... ok
+test_decision_and_late_message (trading_lab.news.test_audit.ClockChecks.test_decision_and_late_message) ... ok
+test_duplicate_social_link (trading_lab.news.test_audit.ClockChecks.test_duplicate_social_link) ... ok
+test_no_later_revision_no_reprint (trading_lab.news.test_audit.ClockChecks.test_no_later_revision_no_reprint) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK

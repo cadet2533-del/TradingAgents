@@ -1,0 +1,597 @@
+{
+  "local_reference": {
+    "audit_only": true,
+    "authentication": "UNKNOWN",
+    "available_at": null,
+    "cited_source": "S01",
+    "cited_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121108493130809/index.html",
+    "claim_id": "007-L58-f0382af484ab6e588fdefda1e022e86b6b6c23daa38332820697808b5dad9837",
+    "claimed_published_at": null,
+    "consensus": null,
+    "copy_of": null,
+    "document_sha256": "f5efd94c16ebe6c3f5f934abee6186a7cfa27a35469406fc0814c5b1e33c8bbd",
+    "event_at": null,
+    "event_id": "S01-2026-12-11-241",
+    "event_type": "overnight_reverse_repo",
+    "first_observed_at": null,
+    "independence": "UNKNOWN",
+    "kind": "fact",
+    "language": "ru",
+    "line_sha256": "f0382af484ab6e588fdefda1e022e86b6b6c23daa38332820697808b5dad9837",
+    "market_eligible": false,
+    "mode": "secondary_only",
+    "origin": null,
+    "parent": null,
+    "primary_sha256": null,
+    "primary_version": null,
+    "printed_local": "2026-12-11 09:20:30",
+    "reasons": [
+      "secondary_only",
+      "zone_unknown",
+      "primary_version_unknown",
+      "event_time_unknown",
+      "observation_unknown",
+      "availability_unknown"
+    ],
+    "schema": "008.1",
+    "source_id": "007",
+    "subject": "PBOC",
+    "surprise": null,
+    "value": {
+      "gross_cny": 256000000000,
+      "text_number": "2560",
+      "unit": "亿 CNY"
+    },
+    "version": "1cb516f738e58366b72ac3616353627bf3af50da",
+    "zone": null
+  },
+  "slices": [
+    {
+      "active": [],
+      "as_of": "2025-01-02T00:49:59Z",
+      "copies": {},
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {},
+      "state": "UNKNOWN",
+      "superseded_by": {}
+    },
+    {
+      "active": [
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T00:59:59Z",
+      "copies": {},
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {},
+      "state": "UNKNOWN",
+      "superseded_by": {}
+    },
+    {
+      "active": [
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:01:03Z",
+      "copies": {},
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {},
+      "state": "UNKNOWN",
+      "superseded_by": {}
+    },
+    {
+      "active": [
+        "bank-v1",
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:01:04Z",
+      "copies": {},
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {
+        "bank": [
+          "bank-v1"
+        ]
+      },
+      "state": "UNCONFIRMED",
+      "superseded_by": {}
+    },
+    {
+      "active": [
+        "bank-v1",
+        "editor-v1",
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:01:10Z",
+      "copies": {
+        "wire-v1": "bank-v1"
+      },
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {
+        "bank": [
+          "bank-v1"
+        ]
+      },
+      "state": "UNCONFIRMED",
+      "superseded_by": {}
+    },
+    {
+      "active": [
+        "bank-v1",
+        "desk-v1",
+        "editor-v1",
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:01:14Z",
+      "copies": {
+        "wire-v1": "bank-v1"
+      },
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {
+        "UNKNOWN": [
+          "desk-v1"
+        ],
+        "bank": [
+          "bank-v1"
+        ]
+      },
+      "state": "CONFLICT",
+      "superseded_by": {}
+    },
+    {
+      "active": [
+        "bank-v1",
+        "desk-v1",
+        "editor-v1",
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:01:59Z",
+      "copies": {
+        "wire-v1": "bank-v1"
+      },
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {
+        "UNKNOWN": [
+          "desk-v1"
+        ],
+        "bank": [
+          "bank-v1"
+        ]
+      },
+      "state": "CONFLICT",
+      "superseded_by": {}
+    },
+    {
+      "active": [
+        "bank-v1",
+        "desk-v2",
+        "editor-v1",
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:02:00Z",
+      "copies": {
+        "wire-v1": "bank-v1"
+      },
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {
+        "bank": [
+          "bank-v1"
+        ]
+      },
+      "state": "UNCONFIRMED",
+      "superseded_by": {
+        "desk-v1": "desk-v2"
+      }
+    },
+    {
+      "active": [
+        "bank-v1",
+        "desk-v2",
+        "editor-v1",
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:03:59Z",
+      "copies": {
+        "wire-v1": "bank-v1"
+      },
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {
+        "bank": [
+          "bank-v1"
+        ]
+      },
+      "state": "UNCONFIRMED",
+      "superseded_by": {
+        "desk-v1": "desk-v2"
+      }
+    },
+    {
+      "active": [
+        "bank-v2",
+        "desk-v2",
+        "editor-v1",
+        "model-v1",
+        "poll-v1"
+      ],
+      "as_of": "2025-01-02T01:04:00Z",
+      "copies": {
+        "wire-v1": "bank-v1"
+      },
+      "event_id": "SIM-2025-001",
+      "excluded": {},
+      "identical_fact_bytes": {},
+      "independent_confirmations": null,
+      "market_eligible": false,
+      "origins": {
+        "bank": [
+          "bank-v2"
+        ]
+      },
+      "state": "UNCONFIRMED",
+      "superseded_by": {
+        "bank-v1": "bank-v2",
+        "desk-v1": "desk-v2"
+      }
+    }
+  ],
+  "synthetic_audit": [
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T00:50:03Z",
+      "claim_id": "poll-v1",
+      "claimed_published_at": "2025-01-02T00:50:00Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "5bdb707a8f5e0c7315ea58560dfe105c8c82cabdba4be96602c48d1238473e71",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T00:50:01Z",
+      "independence": "UNKNOWN",
+      "kind": "expectation",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": "poll",
+      "parent": null,
+      "printed_local": "2025-01-02 08:50:00",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "poll",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1100000000,
+        "text_number": "11",
+        "unit": "亿元"
+      },
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T00:52:03Z",
+      "claim_id": "model-v1",
+      "claimed_published_at": "2025-01-02T00:52:00Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "caec339454ddca7f37f13edda1fee9d5115a393c3123bf13faed2255659347ef",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T00:52:01Z",
+      "independence": "UNKNOWN",
+      "kind": "forecast",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": "model",
+      "parent": null,
+      "printed_local": "2025-01-02 08:52:00",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "model",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1150000000,
+        "text_number": "11.5",
+        "unit": "亿元"
+      },
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T01:01:04Z",
+      "claim_id": "bank-v1",
+      "claimed_published_at": "2025-01-02T01:01:00Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "9b5c3bd6070ec5f8de304166c5a89922e15e322bd69bf04d514a95fc115efa11",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T01:01:02Z",
+      "independence": "UNKNOWN",
+      "kind": "fact",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": "bank",
+      "parent": null,
+      "printed_local": "2025-01-02 09:01:00",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "bank",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1250000000,
+        "text_number": "12.5",
+        "unit": "亿元"
+      },
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T01:01:06Z",
+      "claim_id": "wire-v1",
+      "claimed_published_at": "2025-01-02T01:01:00Z",
+      "consensus": null,
+      "copy_of": "bank-v1",
+      "document_sha256": "9b5c3bd6070ec5f8de304166c5a89922e15e322bd69bf04d514a95fc115efa11",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T01:01:05Z",
+      "independence": "UNKNOWN",
+      "kind": "fact",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": "bank",
+      "parent": null,
+      "printed_local": "2025-01-02 09:01:00",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "wire",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1250000000,
+        "text_number": "12.5",
+        "unit": "亿元"
+      },
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T01:01:09Z",
+      "claim_id": "editor-v1",
+      "claimed_published_at": "2025-01-02T01:01:07Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "32d0d6b7f601e1a598c0583814fb06831970b885f4400ff293db98db6e439b00",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T01:01:08Z",
+      "independence": "UNKNOWN",
+      "kind": "interpretation",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": "editor",
+      "parent": null,
+      "printed_local": "2025-01-02 09:01:07",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "editor",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1300000000,
+        "text_number": "13",
+        "unit": "亿元"
+      },
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T01:01:14Z",
+      "claim_id": "desk-v1",
+      "claimed_published_at": "2025-01-02T01:01:12Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "b318d11c21dbde86e948f4490a0057d763df88a967fedc9c0f31cdf1ddf03213",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T01:01:13Z",
+      "independence": "UNKNOWN",
+      "kind": "fact",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": null,
+      "parent": null,
+      "printed_local": "2025-01-02 09:01:12",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "desk",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1300000000,
+        "text_number": "13",
+        "unit": "亿元"
+      },
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T01:02:00Z",
+      "claim_id": "desk-v2",
+      "claimed_published_at": "2025-01-02T01:01:15Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "016d393c58e0537f66c095cd1f6ef4e6a096c71e5b5c60856dccf4cbd3516fe4",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T01:01:17Z",
+      "independence": "UNKNOWN",
+      "kind": "refutation",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": null,
+      "parent": "desk-v1",
+      "printed_local": "2025-01-02 09:01:15",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "desk",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1300000000,
+        "text_number": "13",
+        "unit": "亿元"
+      },
+      "version": 2,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": false,
+      "authentication": "UNKNOWN",
+      "available_at": "2025-01-02T01:04:00Z",
+      "claim_id": "bank-v2",
+      "claimed_published_at": "2025-01-02T01:01:16Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "45da9f128c45588b4161462dccec3c6943758d9efdaf4e885094cb2c20b97669",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T01:02:10Z",
+      "independence": "UNKNOWN",
+      "kind": "correction",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": "bank",
+      "parent": "bank-v1",
+      "printed_local": "2025-01-02 09:01:16",
+      "reasons": [],
+      "schema": "008.1",
+      "source_id": "bank",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 1200000000,
+        "text_number": "12",
+        "unit": "亿元"
+      },
+      "version": 2,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": true,
+      "authentication": "UNKNOWN",
+      "available_at": null,
+      "claim_id": "other-v1",
+      "claimed_published_at": "2025-01-02T01:01:30Z",
+      "consensus": null,
+      "copy_of": null,
+      "document_sha256": "d0f564f255333f162c449380921d383ed73faa6e6416bc86947ea446b81464f5",
+      "event_at": "2025-01-02T01:00:00Z",
+      "event_id": "SIM-2025-001",
+      "event_type": "overnight_reverse_repo",
+      "first_observed_at": "2025-01-02T01:01:31Z",
+      "independence": "UNKNOWN",
+      "kind": "fact",
+      "language": "zh",
+      "market_eligible": false,
+      "mode": "synthetic",
+      "origin": "other",
+      "parent": null,
+      "printed_local": "2025-01-02 09:01:30",
+      "reasons": [
+        "availability_unknown"
+      ],
+      "schema": "008.1",
+      "source_id": "other",
+      "subject": "SIM-CENTRAL-BANK",
+      "surprise": null,
+      "value": {
+        "gross_cny": 99900000000,
+        "text_number": "999",
+        "unit": "亿元"
+      },
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "audit_only": true,
+      "document_sha256": "4e88244b90d0a527edb88bc96a7c16969d72f5965f58e5f670d8d4e00b4869fe",
+      "market_eligible": false,
+      "mode": "rejected",
+      "reasons": [
+        "document_shape"
+      ]
+    }
+  ]
+}

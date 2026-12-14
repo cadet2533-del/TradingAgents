@@ -1,0 +1,19 @@
+{
+  "charges_rub": 0,
+  "child_cpu_s": 2.0586360000000004,
+  "child_wall_s": 2.0706239889987046,
+  "children_peak_rss_kib": 128196,
+  "commit": "0a96a5cfa86a807bb42a224ab24ad7933e483e2f",
+  "end_utc": "2026-12-14T05:29:43.531963+00:00",
+  "hashes": {
+    "checks.json": "cbad9cc6f2f9169286f75ebea3bad852e2e3a89b39448a8ed42316db49b69115",
+    "example.json": "01cd5ccf0f09a848c092398ffa83d36831afc5ba42e58a54d2df803266970646",
+    "output.txt": "41bfbe857daad84221e7860428f271c7f8c1803be10a1cd494b948909f7f6ceb",
+    "started.json": "a3869646448b581c1e67f6c4e189a916c86949f488bccbfa93f90036ecfa84e0"
+  },
+  "manual_seconds": null,
+  "quota_debit": null,
+  "returncode": 0,
+  "status": "PASS",
+  "tokens": null
+}

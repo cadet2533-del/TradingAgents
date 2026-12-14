@@ -1,0 +1,9 @@
+Offline ledger checks OK. No replay or re-hash of discarded bodies.
+Files matching data commit: 16
+GET records: 3 documentation + 2 targets. Inter-request gaps (s): [7.805283, 5.375978, 108.761206, 5.362634]
+Max absolute wall/monotonic duration difference (ns): 26325
+HTTP Date second overlaps request through headers: 5 / 5
+Body bytes / target bytes: 323893 109575
+Sum recorded CPU ns / max peak RSS KiB: 558664053 18944
+Latest pubDate minus lastBuildDate (s): 888.0
+RSS body completion minus latest pubDate: 3 days, 23:55:40.475264

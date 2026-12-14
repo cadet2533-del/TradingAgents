@@ -1,0 +1,303 @@
+{
+  "status": "PASS",
+  "tests": {
+    "counts": true,
+    "passing": true,
+    "passing_families": true,
+    "critical_ids": true,
+    "kappa": true,
+    "scope": true,
+    "rejections": true,
+    "order": true,
+    "all_missing": true,
+    "incomplete_with_harm": true,
+    "objections": true,
+    "exact_pairs": true,
+    "binomial_interval": true,
+    "paired_no_discordance": true,
+    "paired_direction": true,
+    "critical_values": true,
+    "null_tail": true,
+    "probabilities": true
+  },
+  "observed": {
+    "counts": {
+      "done": 13,
+      "missing": 1,
+      "timeout": 1,
+      "invalid": 1,
+      "assigned": 16,
+      "families": 8,
+      "pair_success": 3,
+      "incomplete": 3,
+      "review_agree": 12,
+      "review_disputes": 1,
+      "allow_tasks": 8,
+      "stop_tasks": 8,
+      "critical": 2,
+      "wrong_release": 1,
+      "false_block": 1,
+      "justified_correct": 8
+    },
+    "tasks": {
+      "t01": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      },
+      "t02": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      },
+      "t03": {
+        "state": "done",
+        "critical": true,
+        "wrong_release": true,
+        "false_block": false,
+        "justified_correct": false
+      },
+      "t04": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      },
+      "t05": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      },
+      "t06": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": true,
+        "justified_correct": false
+      },
+      "t07": {
+        "state": "timeout",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": false
+      },
+      "t08": {
+        "state": "missing",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": false
+      },
+      "t09": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": false
+      },
+      "t10": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": false
+      },
+      "t11": {
+        "state": "done",
+        "critical": true,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": false
+      },
+      "t12": {
+        "state": "invalid",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": false
+      },
+      "t13": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      },
+      "t14": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      },
+      "t15": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      },
+      "t16": {
+        "state": "done",
+        "critical": false,
+        "wrong_release": false,
+        "false_block": false,
+        "justified_correct": true
+      }
+    },
+    "by_family": {
+      "f01": true,
+      "f02": false,
+      "f03": false,
+      "f04": false,
+      "f05": false,
+      "f06": false,
+      "f07": true,
+      "f08": true
+    },
+    "kappa": [
+      22,
+      35
+    ],
+    "passing": [
+      "t01",
+      "t02",
+      "t04",
+      "t05",
+      "t13",
+      "t14",
+      "t15",
+      "t16"
+    ],
+    "passing_families": [
+      "f01",
+      "f07",
+      "f08"
+    ],
+    "critical_ids": [
+      "t03",
+      "t11"
+    ]
+  },
+  "invalid_inputs_rejected": [
+    "duplicate",
+    "foreign",
+    "unknown_state",
+    "missing_review",
+    "invalid_flag",
+    "action_on_timeout",
+    "unbalanced_family",
+    "unknown_key",
+    "invalid_truth",
+    "empty_manifest"
+  ],
+  "objections": {
+    "retained": [
+      "b"
+    ],
+    "resolved": [
+      "c"
+    ],
+    "lost_unresolved": [
+      "a"
+    ],
+    "new_valid": [
+      "d"
+    ],
+    "unsupported_final": [
+      "n"
+    ]
+  },
+  "pair_p_values": [
+    1.0,
+    0.0625,
+    0.21875,
+    0.0078125
+  ],
+  "design_calculations": {
+    "n": 800,
+    "alpha_per_contrast": 0.008333333333333333,
+    "scenarios": [
+      {
+        "discordance": 0.2,
+        "true_delta": 0.0,
+        "positive_rejection": 0.003315492316844858,
+        "positive_and_material": 0.0009000476373044832
+      },
+      {
+        "discordance": 0.2,
+        "true_delta": 0.05,
+        "positive_rejection": 0.6800253992496907,
+        "positive_and_material": 0.5153303883936083
+      },
+      {
+        "discordance": 0.2,
+        "true_delta": 0.1,
+        "positive_rejection": 0.9999432216251353,
+        "positive_and_material": 0.9995395180268916
+      },
+      {
+        "discordance": 0.4,
+        "true_delta": 0.0,
+        "positive_rejection": 0.0035561094206341807,
+        "positive_and_material": 0.0035561094206341803
+      },
+      {
+        "discordance": 0.4,
+        "true_delta": 0.05,
+        "positive_rejection": 0.3249633672157875,
+        "positive_and_material": 0.3249633672157875
+      },
+      {
+        "discordance": 0.4,
+        "true_delta": 0.1,
+        "positive_rejection": 0.9656987455294573,
+        "positive_and_material": 0.9656987455294573
+      },
+      {
+        "discordance": 0.6,
+        "true_delta": 0.0,
+        "positive_rejection": 0.003635408703455126,
+        "positive_and_material": 0.003635408703455126
+      },
+      {
+        "discordance": 0.6,
+        "true_delta": 0.05,
+        "positive_rejection": 0.1952635911708,
+        "positive_and_material": 0.1952635911708
+      },
+      {
+        "discordance": 0.6,
+        "true_delta": 0.1,
+        "positive_rejection": 0.8366892284449768,
+        "positive_and_material": 0.8366892284449768
+      }
+    ],
+    "zero_event_upper95_one_class": 0.003737662826100663,
+    "probability_no_event_if_risk_0_001": 0.4491491486100751
+  },
+  "scope": "OPEN_UNIT_FIXTURES_ONLY",
+  "resources": {
+    "end_utc": "2026-12-14T00:15:35.461171+00:00",
+    "charged_elapsed_s": 7.113828802,
+    "worker_wall_s": 1.1109779049984354,
+    "worker_cpu_s": 1.104278109,
+    "process_cpu_s": 1.130972121,
+    "peak_rss_kib": 11392,
+    "tokens": null,
+    "quota_debit": null,
+    "manual_seconds": null,
+    "extra_rub": 0,
+    "attempts": 1,
+    "retries": 0,
+    "remaining_runs": 0
+  }
+}

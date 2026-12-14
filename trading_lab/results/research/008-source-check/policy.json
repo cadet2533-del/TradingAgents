@@ -1,0 +1,22 @@
+{
+  "source": "cloud_environment.environment_status • selected fields",
+  "at": "2026-12-14 05:21:51 UTC",
+  "current": true,
+  "phase": "running",
+  "mode": "restricted",
+  "presets": [
+    "package_managers"
+  ],
+  "total_effective_hosts": 144,
+  "host_or_parent_candidates": {
+    "www.pbc.gov.cn": [],
+    "www.boj.or.jp": [],
+    "www.ecb.europa.eu": [],
+    "dadosabertos.bcb.gov.br": [],
+    "www.bcb.gov.br": [],
+    "apidocs.hkma.gov.hk": [],
+    "www.hkma.gov.hk": []
+  },
+  "policy_state": "enforced",
+  "rechecked_at": "2026-12-14 05:22:05 UTC"
+}

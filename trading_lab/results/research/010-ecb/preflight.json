@@ -1,0 +1,50 @@
+{
+  "source": "cloud_environment.environment_status (selected fields)",
+  "utc": "2026-12-14 06:16:04 UTC",
+  "observations_current": true,
+  "phase": "running",
+  "published_version_matches": true,
+  "mode": "restricted",
+  "state": "enforced",
+  "additional_hosts": [
+    "www.ecb.europa.eu"
+  ],
+  "presets": [
+    "package_managers"
+  ],
+  "effective_count": 145,
+  "ecb_effective": [
+    "www.ecb.europa.eu"
+  ],
+  "startup_rule_count": 145,
+  "startup_ecb": [
+    {
+      "host": "www.ecb.europa.eu"
+    }
+  ],
+  "resources": {
+    "python": "3.12.14",
+    "openssl": "OpenSSL 3.5.8 25 Aug 2026",
+    "expat": "expat_2.8.3",
+    "arch": "x86_64",
+    "free_bytes": 7944503296,
+    "cgroup": {
+      "memory.max": "8589934592",
+      "cpu.max": "200000 100000"
+    },
+    "clocks": {
+      "time": {
+        "implementation": "clock_gettime(CLOCK_REALTIME)",
+        "monotonic": false,
+        "adjustable": true,
+        "resolution": 1e-09
+      },
+      "monotonic": {
+        "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+        "monotonic": true,
+        "adjustable": false,
+        "resolution": 1e-09
+      }
+    }
+  }
+}

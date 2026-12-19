@@ -1,0 +1,59 @@
+[
+  {
+    "machine": "x86_64",
+    "python": "3.12.3",
+    "vcpu": 4,
+    "available_tmp_bytes": 91062325248,
+    "address_space_limit": 1073741824,
+    "installed": {
+      "pyarrow": false,
+      "duckdb": false,
+      "zstandard": true
+    },
+    "image": "20261129.29.1",
+    "file_requests": 0,
+    "file_bytes": 0
+  },
+  {
+    "key": "provider_terms",
+    "url": "https://www.cryptohftdata.com/terms",
+    "utc": "2026-12-19T17:19:55.452254+00:00",
+    "http": 200,
+    "type": "text/html",
+    "bytes": 331922,
+    "sha256": "553780d31fecce2b5d39fdd095c06efbb5a56fc142a836d919b4d68f034e438c",
+    "clause_count": 13
+  },
+  {
+    "key": "provider_pricing",
+    "url": "https://www.cryptohftdata.com/pricing",
+    "utc": "2026-12-19T17:19:55.620891+00:00",
+    "http": 200,
+    "type": "text/html",
+    "bytes": 331230,
+    "sha256": "58a3fa791754c801205264f1f45b35be1bb968bb967e4ec84d7a8b53427382eb",
+    "clause_count": 13
+  },
+  {
+    "key": "provider_orderbook",
+    "url": "https://www.cryptohftdata.com/docs/rest-orderbook",
+    "utc": "2026-12-19T17:19:55.788853+00:00",
+    "http": 200,
+    "type": "text/html",
+    "bytes": 357204,
+    "sha256": "618f7046bc2075bb5a6d460b6ae7b8f362dcdc3f74efa23a1d35ce01f95f5eb7",
+    "known_fields_mentioned": [
+      "final_update_id",
+      "prev_final_update_id",
+      "last_update_id",
+      "received_time"
+    ]
+  },
+  {
+    "key": "exchange_terms",
+    "url": "https://www.binance.com/en/terms",
+    "utc": "2026-12-19T17:19:56.085987+00:00",
+    "http": 202,
+    "type": "text/html"
+  }
+]

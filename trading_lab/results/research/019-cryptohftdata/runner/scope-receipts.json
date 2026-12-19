@@ -1,0 +1,39 @@
+[
+  {
+    "label": "upstream_terms_canonical",
+    "url": "https://www.binance.com/en/about-legal/terms",
+    "utc": "2026-12-19T17:21:36.283048+00:00",
+    "http": 202,
+    "type": "text/html"
+  },
+  {
+    "label": "provider_binance_origin",
+    "url": "https://www.cryptohftdata.com/exchanges/binance",
+    "utc": "2026-12-19T17:21:36.462591+00:00",
+    "http": 200,
+    "type": "text/html",
+    "bytes": 423842,
+    "sha256": "3cc555df56de791b17bb3ef4438176bb20af18cb2805a2df32bb146e833accee",
+    "excerpt_count": 1
+  },
+  {
+    "label": "provider_archive_scope",
+    "url": "https://www.cryptohftdata.com/docs/data-gaps-and-corrections",
+    "utc": "2026-12-19T17:21:36.616794+00:00",
+    "http": 200,
+    "type": "text/html",
+    "bytes": 500158,
+    "sha256": "c329d3ce2f256f3adf0bc596f21fba301f7d0d6154e8f9b3d4787b2824f87f82",
+    "excerpt_count": 0
+  },
+  {
+    "label": "provider_rest_transport",
+    "url": "https://www.cryptohftdata.com/docs/rest-introduction",
+    "utc": "2026-12-19T17:21:36.799060+00:00",
+    "http": 200,
+    "type": "text/html",
+    "bytes": 350210,
+    "sha256": "8074dd089d63e67b07a70756eadd684d6fbb53025b8214e4a21860cffe8e9cea",
+    "excerpt_count": 2
+  }
+]

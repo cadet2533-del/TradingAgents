@@ -1,0 +1,28 @@
+name: Test 019 bounded Parquet reader
+on:
+  push:
+    branches: [ai-trading-lab]
+    paths: ['.github/workflows/qualify-019-format.yml']
+permissions:
+  contents: read
+jobs:
+  reader:
+    if: github.repository == 'cadet2533-del/TradingAgents' && github.event.repository.visibility == 'public' && github.event.before == '1f1fb6f5d5941b32eb24bef70b691627ec96a148' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Test pinned reader under parser limits
+        working-directory: trading_lab/results/research/019-cryptohftdata/runner
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          ARROW_DEFAULT_MEMORY_POOL: system
+        run: |
+          set -eu
+          /usr/bin/python3.12 -m venv "$RUNNER_TEMP/reader"
+          python_bin="$RUNNER_TEMP/reader/bin/python"
+          "$python_bin" -m pip --isolated install --disable-pip-version-check --require-hashes --no-deps --only-binary=:all: --no-cache-dir --no-index --retries 0 --timeout 12 -r requirements-runner.txt
+          prlimit --as=1073741824 --core=0 -- timeout 18s "$python_bin" -B -m unittest -v test_format test_qualify

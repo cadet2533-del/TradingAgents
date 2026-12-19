@@ -1,0 +1,17 @@
+{
+  "billing": {
+    "url": "https://github.com/github/docs/blob/92b5c4d58ad626ce9babb7aef4e37f687f76f1ca/content/billing/concepts/product-billing/github-actions.md",
+    "sha256": "1eb412764f4d7f100d3cfe923ef85d447c06c7b6dd9df78966dfe6b9b4fbd9db",
+    "git_blob": "8eb24ae7a91e4f7aceff903aae7c069f40f19765"
+  },
+  "terms": {
+    "url": "https://github.com/github/docs/blob/92b5c4d58ad626ce9babb7aef4e37f687f76f1ca/content/site-policy/github-terms/github-terms-for-additional-products-and-features.md",
+    "sha256": "07de89f2f819468f32c1a8776dd30cd9d7bb2b122331136b0993c705f2de5d72",
+    "git_blob": "302108cb39acba705c5e1fe5c8673769a55f87a6"
+  },
+  "hardware": {
+    "url": "https://github.com/github/docs/blob/92b5c4d58ad626ce9babb7aef4e37f687f76f1ca/data/reusables/actions/supported-github-runners.md",
+    "sha256": "490b43920c5ee7f0284a0cc80b1570dc7e6eb9717641d2308e3be608a5a437dd",
+    "git_blob": "f5e232c593ddf8c618f04f4c7d9ee098e8b07e29"
+  }
+}

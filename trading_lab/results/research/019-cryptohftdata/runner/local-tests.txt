@@ -1,0 +1,9 @@
+test_document_only (test_qualify.TransportTests.test_document_only) ... ok
+test_exact_size_limit (test_qualify.TransportTests.test_exact_size_limit) ... ok
+test_stop_before_get (test_qualify.TransportTests.test_stop_before_get) ... ok
+test_visible_legal_text (test_qualify.TransportTests.test_visible_legal_text) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

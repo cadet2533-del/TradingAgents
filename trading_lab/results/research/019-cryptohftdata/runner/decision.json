@@ -1,0 +1,22 @@
+{
+  "base": "49b372d68bb7cf3bf0405521d92c01cfcbb2ca83",
+  "runner_test_revision": "d0b3156962747b79fecf1cce26aa7845a02ac243",
+  "date_utc": "2026-12-19",
+  "source_key": "binance_futures/2026-09-02/12/BTCUSDT_orderbook.parquet",
+  "source_documented_rows_unverified": 5451975,
+  "bounds": {"wire_file_bytes": 100000000, "decompression_total_bytes": 1073741824, "parser_address_space_bytes": 1073741824, "runner_seconds": 600},
+  "standard_public_runner": "PASS",
+  "provider_free_internal_processing": "PASS",
+  "upstream_rights_for_exact_input": "UNRESOLVED",
+  "source_region_eligibility_for_exact_input": "UNRESOLVED",
+  "reader_container_checks": "PASS",
+  "qualification_jobs": 3,
+  "job_elapsed_seconds_sum": 19,
+  "distinct_reader_and_transport_tests_passed": 9,
+  "data_admission": "BLOCKED",
+  "data_experiments": {"allowed_if_admitted": 1, "started": 0, "source_file_head": 0, "source_file_get": 0, "received_file_bytes": 0},
+  "file": {"http_status": null, "size_bytes": null, "sha256": null, "observed_format": null, "actual_schema": null, "observed_rows": null, "timestamp_validation": "NOT RUN", "sequence_validation": "NOT RUN", "duplicates": null, "gaps": null, "reconstruction": "NOT RUN"},
+  "g0": "NOT RUN",
+  "trading_status": "NO-GO",
+  "additional_rub": 0
+}

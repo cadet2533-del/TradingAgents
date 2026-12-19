@@ -1,0 +1,12 @@
+2026-12-19T17:23:24.0636268Z Successfully installed pyarrow-26.0.1
+2026-12-19T17:23:24.2212432Z test_cumulative_expansion (test_format.ContainerTests.test_cumulative_expansion) ... ok
+2026-12-19T17:23:24.2213605Z test_invalid_footer (test_format.ContainerTests.test_invalid_footer) ... ok
+2026-12-19T17:23:24.2214802Z test_pinned_codec (test_format.ContainerTests.test_pinned_codec) ... ok
+2026-12-19T17:23:24.2217532Z test_raw_empty_footer (test_format.ContainerTests.test_raw_empty_footer) ... ok
+2026-12-19T17:23:24.2222539Z test_wrapped_empty_footer (test_format.ContainerTests.test_wrapped_empty_footer) ... ok
+2026-12-19T17:23:24.2224015Z test_document_only (test_qualify.TransportTests.test_document_only) ... ok
+2026-12-19T17:23:24.2234847Z test_exact_size_limit (test_qualify.TransportTests.test_exact_size_limit) ... ok
+2026-12-19T17:23:24.2235485Z test_stop_before_get (test_qualify.TransportTests.test_stop_before_get) ... ok
+2026-12-19T17:23:24.2236112Z test_visible_legal_text (test_qualify.TransportTests.test_visible_legal_text) ... ok
+2026-12-19T17:23:24.2237034Z Ran 9 tests in 0.002s
+2026-12-19T17:23:24.2237275Z OK

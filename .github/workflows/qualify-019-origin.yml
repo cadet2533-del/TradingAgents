@@ -1,0 +1,18 @@
+name: Test 019 public documentation and rights references
+on:
+  push:
+    branches: [ai-trading-lab]
+    paths: ['.github/workflows/qualify-019-origin.yml']
+permissions:
+  contents: read
+jobs:
+  documents:
+    if: github.repository == 'cadet2533-del/TradingAgents' && github.event.repository.visibility == 'public' && github.event.before == 'bb93bad961642dec9aac383dd9a8b520dac77ea3' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: timeout 42s python3 -B documents.py
+        working-directory: trading_lab/results/research/019-cryptohftdata/origin-review

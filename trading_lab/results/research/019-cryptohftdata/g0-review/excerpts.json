@@ -1,0 +1,28 @@
+{
+  "saved_utc_day": "2026-12-20",
+  "type": "selected_public_documentation_only",
+  "evidence": [
+    {
+      "job_id": 155872110915,
+      "source": "https://www.cryptohftdata.com/terms",
+      "document_sha256": "553780d31fecce2b5d39fdd095c06efbb5a56fc142a836d919b4d68f034e438c",
+      "recorded_utc": "2026-12-19T17:19:55.452254+00:00",
+      "log_row_utc": "2026-12-19T17:19:55.6215701Z",
+      "excerpts": [
+        "Internal use only. No data resale under any circumstances.",
+        "Sending data to an AI service or processor that works for you is internal use, not redistribution.",
+        "For personal and internal use under these terms, you do not need a separate agreement with us."
+      ]
+    },
+    {
+      "job_id": 155872673074,
+      "source": "https://www.cryptohftdata.com/exchanges/binance",
+      "document_sha256": "3cc555df56de791b17bb3ef4438176bb20af18cb2805a2df32bb146e833accee",
+      "recorded_utc": "2026-12-19T17:21:36.462591+00:00",
+      "log_row_utc": "2026-12-19T17:21:36.6177734Z",
+      "excerpts": [
+        "Binance Historical Market Data"
+      ]
+    }
+  ]
+}

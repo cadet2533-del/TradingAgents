@@ -1,0 +1,112 @@
+{
+  "basis": "109d5bd653592dad9a513352eace838f4498e38a",
+  "calendar_arithmetic_only": [
+    {
+      "days": 28,
+      "grid": 40320,
+      "missing_at_most_if_99_9pct": 40,
+      "missing_at_most_if_99pct": 403
+    },
+    {
+      "days": 29,
+      "grid": 41760,
+      "missing_at_most_if_99_9pct": 41,
+      "missing_at_most_if_99pct": 417
+    },
+    {
+      "days": 30,
+      "grid": 43200,
+      "missing_at_most_if_99_9pct": 43,
+      "missing_at_most_if_99pct": 432
+    },
+    {
+      "days": 31,
+      "grid": 44640,
+      "missing_at_most_if_99_9pct": 44,
+      "missing_at_most_if_99pct": 446
+    }
+  ],
+  "checkpoint": "7d3ee01be6d78a1155eb2f075fa16312ba34abd3",
+  "checkpoint_attempts": {
+    "allowed_if_admitted": 1,
+    "received_file_bytes": 0,
+    "source_file_get": 0,
+    "source_file_head": 0,
+    "started": 0
+  },
+  "document_limits": {
+    "corrections_filtered_lines": 0,
+    "fields_listed_in_018": 13,
+    "fields_searched_in_019": 6,
+    "general_terms_http": [
+      202,
+      202
+    ],
+    "mentioned_in_filter": [
+      "final_update_id",
+      "prev_final_update_id",
+      "last_update_id",
+      "received_time"
+    ],
+    "not_searched": [
+      "event_time",
+      "order_count",
+      "price",
+      "quantity",
+      "side",
+      "symbol",
+      "transaction_time"
+    ],
+    "origin_filtered_lines": 1,
+    "searched_without_match": [
+      "event_type",
+      "first_update_id"
+    ]
+  },
+  "if_documented_row_count_holds": {
+    "max_job_seconds": 480,
+    "max_outer_plus_inner_bytes_per_row": 196.945478,
+    "max_total_wire_bytes_per_row": 18.341977,
+    "minimum_mean_rows_per_second_whole_job_ceiling": 11359,
+    "one_32_byte_digest_per_row_bytes_without_index": 174463200,
+    "rows_unverified": 5451975
+  },
+  "inputs_sha256_relative_to_trading_lab": {
+    "PROJECT_GATES.md": "efbbbaa9def58650fc67670c9bdaa2698087e8f19b83a42f4708f9d4fac32c9f",
+    "data.py": "306deda5d0a14e24d72e4da1a44f1cf07c502ccca811740dc04a43488bf4e117",
+    "futures/archive.py": "5334f4c2bb73c09f84424dbe76f04cbd12cc991a39092b87d10fc93f886cdd90",
+    "futures/features.py": "65065ed019ab97bbd39f8db68237dac338c90faae901d5170345e9345e8e8c89",
+    "futures/replay.py": "53f3bed4a6489b0db6a8623e910a45a9e744b8e30dd418fa593dbf975d827eb1",
+    "futures/study.py": "278fd99d0b06ec0ed1dc695c24e174f5988918ab02532774abf8c05f037acedd",
+    "futures/summary.py": "908a1a402d597815fda204e36f980ef5b7a9c15dc350b07a26e881036c382c62",
+    "g1_cycle/market.py": "16c37b412dfc71e508ea4b43a131d620d8961e9a308e459f479d16ba9dd20c86",
+    "results/futures/manifest.json": "ee14bba19e08db49e74828aa1c6d89e5b94c54e5aecab7504906bbe7d0685a11",
+    "results/research/018-archive-qualification/alternatives-2026-12-14.md": "c099086f64796709e6f5bcd4aeaa1622cf1cd6b93211016546261a1c877c9f84",
+    "results/research/019-cryptohftdata/g0-review/excerpts.json": "9bb8d96d60bf4a6d15fef33a5066404210c3ddc57ae52a82816b8fcf53bf20bd",
+    "results/research/019-cryptohftdata/runner/PLAN.md": "66b454b66d054c1219b91309225213be8ddfd72d3d7b9777092006005626d725",
+    "results/research/019-cryptohftdata/runner/decision.json": "3d65afef058241e524a761559d097f3642d35611b6a11ed439079817490439a0",
+    "results/research/019-cryptohftdata/runner/format_checks.py": "a0e1c5d56831cd1878da048bb0ec41b74868c3b4b01878e745e7cb0db040e424",
+    "results/research/019-cryptohftdata/runner/job.json": "0f7d51c0fe83fe86bd9020c16d8fa3b1e3f3c171804211298f1db836fcd1d48f",
+    "results/research/019-cryptohftdata/runner/qualification.json": "3dbbfb84622170896e4468513d08e0f36a4b371397a706fcfb3fe9e8c5730a16",
+    "results/research/019-cryptohftdata/runner/qualify.py": "97ef02db108f6709329f4eccb933c4510b119997663bfa864e225d079c2fcd7c",
+    "results/research/019-cryptohftdata/runner/scope-job.json": "5ee3f503588016e3b63c934d05da3e3e53d5130740deafb8dad99fdefa1059e8",
+    "results/research/019-cryptohftdata/runner/scope-receipts.json": "3692d6f2023cb0cbd8127ca9439755968b3800b01625eb2984b512faaa2acd5e",
+    "results/research/019-cryptohftdata/runner/scope.py": "98e84bb61564ef7d38348c5ea5ec993ab9c1a1643462441f93fc426bcab7a852",
+    "results/research/019-cryptohftdata/runner/test_format.py": "49a3d8880213c25c671fc20416dea81cc7f6af5a5270d8ee59eb08006fbcf28c",
+    "settings.py": "8c22bd806819b9805177dd6d5e84768882d084e58e6a23e3ec78272963659cef"
+  },
+  "key": "binance_futures/2026-09-02/12/BTCUSDT_orderbook.parquet",
+  "prior_inventory_only": {
+    "019_filename_in_legacy_inventory": false,
+    "classes": [
+      "fundingRate",
+      "klines"
+    ],
+    "same_symbol_month": [
+      "fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-09.zip",
+      "klines/BTCUSDT/1m/BTCUSDT-1m-2026-09.zip"
+    ],
+    "source": "Binance Vision USD-M monthly archives"
+  },
+  "scope": "019_documentary_only_no_authority"
+}

@@ -1,0 +1,387 @@
+{
+  "cadet2533-del/TradingAgents": {
+    "files": {
+      ".codex/agents/council_architect.toml": {
+        "bytes": 2663,
+        "lines": 10,
+        "sha256": "4387ffe6ce1692ee2f8a528d0c06aaeffb4e186c624b25092227b071d3f1a2dc"
+      },
+      ".codex/agents/council_behavior.toml": {
+        "bytes": 2676,
+        "lines": 10,
+        "sha256": "8881d56dd36ad9b96a1d065361ecd73c68f460d0f873dd29ade917758e5aea3b"
+      },
+      ".codex/agents/council_chair.toml": {
+        "bytes": 2726,
+        "lines": 10,
+        "sha256": "7f7ddbacf0684a6456660e115964e700957bde85261f4136e0867963db308cd2"
+      },
+      ".codex/agents/council_critic.toml": {
+        "bytes": 2695,
+        "lines": 10,
+        "sha256": "622982087fff4d7019609856af5230089a7cacd2783c99695e2c792cb001d2e2"
+      },
+      ".codex/agents/council_data.toml": {
+        "bytes": 2721,
+        "lines": 10,
+        "sha256": "e6e45e6581e909e0310cb04b925e941600a8175dd4a7f79c7120b6bb3f185c57"
+      },
+      ".codex/agents/council_economist.toml": {
+        "bytes": 2737,
+        "lines": 10,
+        "sha256": "e9749091c8d38148995029a1ee985801702ed1c3659ed037badc24e743db981e"
+      },
+      ".codex/agents/council_finance.toml": {
+        "bytes": 2706,
+        "lines": 10,
+        "sha256": "f871160388f774b76d501b4198ad354f1001afa6922ed0e0e5387cf627fede42"
+      },
+      ".codex/agents/council_intelligence.toml": {
+        "bytes": 2720,
+        "lines": 10,
+        "sha256": "ec1d2e8f71bdcb6e1340a24bb8bab97ae409114c05901a10d1025636f1ef0b42"
+      },
+      ".codex/agents/council_microstructure.toml": {
+        "bytes": 2673,
+        "lines": 10,
+        "sha256": "ab2c2ea662e4fd2ff60affb7bd849cb9f2c75c11f06d67578353105f84728792"
+      },
+      ".codex/agents/council_news.toml": {
+        "bytes": 2681,
+        "lines": 10,
+        "sha256": "6cb48ddcea6c46f8bbe3d7fff974c83547bee0a5cb858c518e92e11bd4a662eb"
+      },
+      ".codex/agents/council_quant.toml": {
+        "bytes": 2739,
+        "lines": 10,
+        "sha256": "56e91d4b2e0f8e730804a377ed40e299fd0d29c4ae7bcf57aa5b952c1ed85eea"
+      },
+      ".codex/agents/council_redteam.toml": {
+        "bytes": 2896,
+        "lines": 10,
+        "sha256": "27c1f5c56075b39800a2ccd53a7fdedfb77a60ff2c4a13a2247316ce3c8ece3b"
+      },
+      ".codex/agents/council_risk.toml": {
+        "bytes": 2650,
+        "lines": 10,
+        "sha256": "9fe8b3aeb85d9cd5a1f157a1ccfc5427aab633ebfedf9b5f6696e66dc6bad75d"
+      },
+      "trading_lab/PROJECT_GATES.md": {
+        "bytes": 15744,
+        "lines": 24,
+        "sha256": "efbbbaa9def58650fc67670c9bdaa2698087e8f19b83a42f4708f9d4fac32c9f"
+      },
+      "trading_lab/PROJECT_LOG.md": {
+        "bytes": 104951,
+        "lines": 281,
+        "sha256": "9b6e4216150eea835c832f5061ca8abbb57675fe952fcf4c86dd28e8bf70184f"
+      },
+      "trading_lab/council/README.md": {
+        "bytes": 6247,
+        "lines": 22,
+        "sha256": "b9661e4901437d4eccdae3ad0fddb55b01a641a6f9143c8af2eb4eedeaeb6f27"
+      },
+      "trading_lab/council/batches.json": {
+        "bytes": 233,
+        "lines": 23,
+        "sha256": "8f4f1e82fc5018ebb2ef5fbe0c1ad2981e01ef889e37875bae5f5899ed93b1a7"
+      },
+      "trading_lab/council/roles.json": {
+        "bytes": 1016,
+        "lines": 54,
+        "sha256": "b9020f709e1c2e83ed0b123befdc08705a4275542b751a729d876d7ceb3e7d38"
+      },
+      "trading_lab/council/validate.py": {
+        "bytes": 11043,
+        "lines": 206,
+        "sha256": "8d158bc325c9267f7632fcb3b97f10319f9b7e877ef6d004d8fa0a98f634e199"
+      },
+      "trading_lab/results/council/002-first-meeting-v3.json": {
+        "bytes": 129775,
+        "lines": 949,
+        "sha256": "713921413f0be22944cdaff78e2f53de1a098a205a672e0bb9adcc8ed13890d7"
+      },
+      "trading_lab/results/council/003-execution/q3/protocol.md": {
+        "bytes": 43722,
+        "lines": 93,
+        "sha256": "8a3bcb1d25a334243eca17140654ea13a820bfbd12e33fdaae76744483e675b3"
+      },
+      "trading_lab/results/council/004/architecture.md": {
+        "bytes": 18498,
+        "lines": 42,
+        "sha256": "08fa95dce732a3870727474f15b01b6415d9c2ca1c42c0338f604299b346137a"
+      }
+    },
+    "revision": "7d3ee01be6d78a1155eb2f075fa16312ba34abd3"
+  },
+  "ruvnet/ruflo": {
+    "files": {
+      ".github/workflows/ci.yml": {
+        "bytes": 13378,
+        "lines": 351,
+        "sha256": "651e565dee807323021859726c71ef91f591ab7214402587c3f640a94a4ba01c"
+      },
+      ".github/workflows/codex-integration-audit.yml": {
+        "bytes": 1402,
+        "lines": 41,
+        "sha256": "8d27a33272ace0efc849b8da342e19ba23832e907c509baed2ac628a82da0cb9"
+      },
+      ".github/workflows/integration-tests.yml": {
+        "bytes": 34254,
+        "lines": 886,
+        "sha256": "148e1242f8e8589b899d1402eb6828ebff78df56ef63a345719a59364ce4a9c5"
+      },
+      "README.md": {
+        "bytes": 37296,
+        "lines": 534,
+        "sha256": "9c79b5f40b8733a52f64c7ed70bb16f829455b3124a0f2eb6f47646f8b9e3109"
+      },
+      "package-lock.json": {
+        "bytes": 569675,
+        "lines": 16271,
+        "sha256": "822503a742cb3f2d668ebbf22380e03bd5dc1300839bd40b461726824be818d6"
+      },
+      "package.json": {
+        "bytes": 6857,
+        "lines": 236,
+        "sha256": "21fe11c8ba15fe8da10375a9a23b130a6c4cf765561ff4bca8ce63f81a3c762a"
+      },
+      "plugins/ruflo-mods/hooks/cost/budget.ts": {
+        "bytes": 1349,
+        "lines": 33,
+        "sha256": "49526d7bc58db83f1466b1130eac735853961e683d2973db678a6d86de682d83"
+      },
+      "plugins/ruflo-mods/hooks/cost/index.ts": {
+        "bytes": 7504,
+        "lines": 145,
+        "sha256": "6e8998dc842cd229035ff0a18d13dc23ec956813a6aab7e0210deadd25c5f634"
+      },
+      "plugins/ruflo-mods/hooks/loop/record.ts": {
+        "bytes": 9828,
+        "lines": 213,
+        "sha256": "1ed1094c6ce1460010c469bdcbe68185fdeba1e0e754019e5efc9d84da1d7848"
+      },
+      "plugins/ruflo-mods/hooks/loop/verifier.ts": {
+        "bytes": 8988,
+        "lines": 179,
+        "sha256": "aa2a71f0c5f4121daca0355f7195bde2ef52b73873613fec2608c3e3b8c26787"
+      },
+      "plugins/ruflo-neural-trader/.claude-plugin/plugin.json": {
+        "bytes": 1410,
+        "lines": 54,
+        "sha256": "35347155902633fe3d724440594eefe29395d5cce762e6c2d1742cb4b1561d48"
+      },
+      "plugins/ruflo-neural-trader/README.md": {
+        "bytes": 22685,
+        "lines": 344,
+        "sha256": "953fc0d4a4035353be08e622beb4a50cf9cb08bbdf83602d633ad909552f8c2a"
+      },
+      "plugins/ruflo-neural-trader/hooks/guard.ts": {
+        "bytes": 4090,
+        "lines": 58,
+        "sha256": "7bea74523cde5d56e2506e60bd78deffca27efc176b6c1d5afc7a3680bdb8f3e"
+      },
+      "plugins/ruflo-neural-trader/scripts/runtime-smoke.sh": {
+        "bytes": 4871,
+        "lines": 118,
+        "sha256": "98551b3055ee0dacb9378eacff398067eb719a687c25eb51ddebcbefba3ff3d4"
+      },
+      "plugins/ruflo-neural-trader/skills/trader-cloud-backtest/SKILL.md": {
+        "bytes": 7292,
+        "lines": 85,
+        "sha256": "8838cfa8da2fd5a9d98318fe0a0a2b6b76252c36a75d488b2971a78d87075b2e"
+      },
+      "ruflo/bin/ruflo.js": {
+        "bytes": 4169,
+        "lines": 102,
+        "sha256": "0c7c95627029df1a9b7cef2f1d892262446b289b390205205289bcf9cad74ca3"
+      },
+      "ruflo/package.json": {
+        "bytes": 3539,
+        "lines": 121,
+        "sha256": "e2d526a14399daa89bed64d67f0b3660ddc18ee0aece3f9c9ba42be8045191ef"
+      },
+      "scripts/stage-internal-runtime-bundles.mjs": {
+        "bytes": 13059,
+        "lines": 343,
+        "sha256": "ce565cd713694f1b40ca093cc1728f4bf97467972ab1194cd429b1183cc90eaf"
+      },
+      "v3/@claude-flow/cli/__tests__/agent-execute-cache-usage-2026-11-30.test.ts": {
+        "bytes": 7273,
+        "lines": 171,
+        "sha256": "48acbc644145544048feb649a46b2229092d6df701ee5c168559d63b9f9ad27e"
+      },
+      "v3/@claude-flow/cli/__tests__/agent-spawn-stop-failure-5150.test.ts": {
+        "bytes": 6047,
+        "lines": 161,
+        "sha256": "9ad24ad0705909a88bdc26b9134833b750070d15d94672ac6c5cfdb973eec9ce"
+      },
+      "v3/@claude-flow/cli/__tests__/hive-mind-work.test.ts": {
+        "bytes": 6529,
+        "lines": 130,
+        "sha256": "b499c72ee8680d686f07a6b49c24f1ff0eabf2fa713ae2119e595f70eca5ccb7"
+      },
+      "v3/@claude-flow/cli/package.json": {
+        "bytes": 5757,
+        "lines": 204,
+        "sha256": "98c8581d937551186059ddea31f13a9ed7f0ac3a970b316c179badcb23539c9d"
+      },
+      "v3/@claude-flow/cli/scripts/postinstall.cjs": {
+        "bytes": 6088,
+        "lines": 153,
+        "sha256": "146dd31007208c1c712daa245fce354873ab6231c9c70cd3404d163c46eeac4f"
+      },
+      "v3/@claude-flow/cli/scripts/prepare-publish.mjs": {
+        "bytes": 4373,
+        "lines": 104,
+        "sha256": "be4e3ac5cf1c0b545211473028d8cba6ff84450ce1b18b33a03ea733ec35e1b9"
+      },
+      "v3/@claude-flow/cli/src/commands/agent.ts": {
+        "bytes": 39597,
+        "lines": 1192,
+        "sha256": "2ca34f8160ad9f13e5b47008caa690e8f134c38948f7d4d68760e7d71ac0141f"
+      },
+      "v3/@claude-flow/cli/src/commands/hive-mind-worker.ts": {
+        "bytes": 13310,
+        "lines": 326,
+        "sha256": "a6f5588edc4dad3a6ccc77abe8f74cccdfcc79d472d210bc1560dd3b1e9c9351"
+      },
+      "v3/@claude-flow/cli/src/commands/hive-mind.ts": {
+        "bytes": 58316,
+        "lines": 1517,
+        "sha256": "80013558ea77dff73d19967d6ff3675221039f4a3f74d7d4778f9fe61bbfca21"
+      },
+      "v3/@claude-flow/cli/src/init/settings-generator.ts": {
+        "bytes": 11905,
+        "lines": 388,
+        "sha256": "c12eac76ed9edd497a932c3650583978e23b28384ba6c6f38a0c47fc360ae11f"
+      },
+      "v3/@claude-flow/cli/src/mcp-server.ts": {
+        "bytes": 56248,
+        "lines": 1574,
+        "sha256": "162b2a95fdcb923ae7b10bd465204f16e452a4517c7928662f95063515b2f4cb"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/agent-execute-core.ts": {
+        "bytes": 43267,
+        "lines": 943,
+        "sha256": "7bb3ec81408f72ee008fb938e51e16450e03b2a6e19e14168ce70aa8355a6f6e"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/agent-tools.ts": {
+        "bytes": 54825,
+        "lines": 1155,
+        "sha256": "ad0aa3a854115c9f9bc04a3d17f37eeeb669a77ba13b38c9c8b1723ac338893c"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/coordination-tools.ts": {
+        "bytes": 30382,
+        "lines": 830,
+        "sha256": "a817242ff949d7cfde38691365e218cfe646e868833783253e11d353cfabaea5"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/hive-mind-tools.ts": {
+        "bytes": 63521,
+        "lines": 1500,
+        "sha256": "053d44b6ef93030a741b2f8df6ae5c847d4a4a8397e4327bd09edb90718def16"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/memory-tools.ts": {
+        "bytes": 102493,
+        "lines": 2185,
+        "sha256": "ab87b3af560efb84960cf0f8faa5727772ebc91145f9c99f31d90e05c8357946"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/neural-tools.ts": {
+        "bytes": 56341,
+        "lines": 1236,
+        "sha256": "7538dce7af66e19ce4874ffcecc8ddd75681a4b283fb403c6dfca7a0f130e012"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/policy-enforcer.ts": {
+        "bytes": 24194,
+        "lines": 512,
+        "sha256": "ae3ebf3d2d377b4d59eb6bdfe9561bf7d94cb8e81528e0c7d390d7d884a737a5"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/swarm-tools.ts": {
+        "bytes": 25705,
+        "lines": 690,
+        "sha256": "9ddc60127da7070bca93ad89b14de5e16539570ac1df5df68b733ad157968060"
+      },
+      "v3/@claude-flow/cli/src/mcp-tools/workflow-tools.ts": {
+        "bytes": 47644,
+        "lines": 1136,
+        "sha256": "cdcaa5cda7747e3be9ab5c0e54ca806ff34c5ca87ff49e491bf1e498d174d8ed"
+      },
+      "v3/@claude-flow/cli/src/services/headless-worker-executor.ts": {
+        "bytes": 53766,
+        "lines": 1727,
+        "sha256": "7ea068bd90d692eaef33433b21927d5bb027927522e4bf8d5076111fc2dfeb95"
+      },
+      "v3/@claude-flow/cli/src/services/policy-runtime.ts": {
+        "bytes": 46386,
+        "lines": 1022,
+        "sha256": "5431455193aaee3cd7fe36e4c31842614e90f0d888bca20e433cd942092bc23d"
+      },
+      "v3/@claude-flow/cli/src/services/swarm-memory-branches.ts": {
+        "bytes": 10549,
+        "lines": 278,
+        "sha256": "c7434a7cab23d6063335ff5146c988e6abfe024fb5a50d213a1bb81a00b275fa"
+      },
+      "v3/@claude-flow/cli/src/services/worker-daemon.ts": {
+        "bytes": 99878,
+        "lines": 2369,
+        "sha256": "11c5a7f61e000aadde39dc8f306fc8e251c5304ecf40f10be6c271dcb8aa76c4"
+      },
+      "v3/@claude-flow/codex/package.json": {
+        "bytes": 2904,
+        "lines": 119,
+        "sha256": "d9d67df1d84bdf68a4fb4062cae174d41123ec29faeb6089138f5668391b7a36"
+      },
+      "v3/@claude-flow/codex/src/dual-mode/cli.ts": {
+        "bytes": 14844,
+        "lines": 352,
+        "sha256": "bb847e0d71d68fb543746dcc0e8dd7c4662344725a781380222987cd53cb55e5"
+      },
+      "v3/@claude-flow/codex/src/dual-mode/orchestrator.ts": {
+        "bytes": 28858,
+        "lines": 841,
+        "sha256": "ab65c0f1155b20c22cfd0d040759698e7291b9987414f129ce98e133e7298593"
+      },
+      "v3/@claude-flow/codex/src/initializer.ts": {
+        "bytes": 33092,
+        "lines": 905,
+        "sha256": "285fb8c87c845c0a0042c9a38219e75691bf027b91fc1d8bbf336d85346c9ba0"
+      },
+      "v3/@claude-flow/codex/src/loop/index.ts": {
+        "bytes": 10779,
+        "lines": 310,
+        "sha256": "176bb09d216089157f0fe2f37e7c5fbd3464601fd3a18794f9c0bc7b475c9bb5"
+      },
+      "v3/@claude-flow/codex/tests/dual-mode-stdin-2947.test.ts": {
+        "bytes": 2539,
+        "lines": 57,
+        "sha256": "d02e23b4637f4e8d9646dd9fffb7987d334317653bfc18f70128c3dccf734762"
+      },
+      "v3/@claude-flow/codex/tests/dual-mode.test.ts": {
+        "bytes": 18087,
+        "lines": 424,
+        "sha256": "658acbdee3b69ae05f282df819926653b4356962c58128a3b11d26681e071250"
+      },
+      "v3/@claude-flow/neural/__tests__/sona-trigger-learning-idempotency.test.ts": {
+        "bytes": 6473,
+        "lines": 147,
+        "sha256": "25b5d231e337435cd480da232864a39d35d2bd88b409685fde2ae48d0f986f69"
+      },
+      "v3/@claude-flow/neural/src/sona-integration.ts": {
+        "bytes": 11852,
+        "lines": 432,
+        "sha256": "092e6afecbccd797cbda430b11357635caa135e81d359466e1b1a669d67e0ee0"
+      },
+      "v3/@claude-flow/neural/src/sona-manager.ts": {
+        "bytes": 27775,
+        "lines": 962,
+        "sha256": "37dc13a6ebdcbbd6327717d49aef964a6421fd113ea5ad4b18f36a1c9cfd9153"
+      },
+      "v3/package-lock.json": {
+        "bytes": 1155767,
+        "lines": 32226,
+        "sha256": "5cb2fb0b6b953363649253eb50d2012f2610b0357eb1f75f4efd8935b0f42924"
+      }
+    },
+    "revision": "9c032d260830b225d9c75e995d664b1a8cdfe625"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "lab": {
+    "missing_batch": "BLOCKED",
+    "other_runtime": "BLOCKED",
+    "saved_002": "OWNER_REVIEW",
+    "yes_count": 1
+  },
+  "scheduling": {
+    "exact_role_order": true,
+    "explicit_dependencies": [
+      4,
+      3,
+      3,
+      3,
+      4,
+      3,
+      3,
+      3
+    ],
+    "flat_read": [
+      4,
+      4,
+      4,
+      1
+    ],
+    "flat_write": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "rejected": [
+      "duplicate",
+      "cycle",
+      "missing_dependency",
+      "writer_without_worktree"
+    ]
+  },
+  "vote": {
+    "bft_9": "approved",
+    "raft_7": "approved",
+    "same_12_given_roster_12": "approved",
+    "unanimous_12": null,
+    "unanimous_13": "approved",
+    "unanimous_one_no": "rejected"
+  }
+}

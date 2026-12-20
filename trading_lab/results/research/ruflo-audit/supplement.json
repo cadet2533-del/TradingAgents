@@ -1,0 +1,200 @@
+{
+  "collected_utc_day": "2026-12-20",
+  "public_review": {
+    "html_url": "https://gist.github.com/roman-rr/ed603b676af019b8740423d2bb8e4bf6",
+    "updated_at": "2026-07-01T08:01:56Z",
+    "version": "5b037c8444e82e37fd186b0d1cc49d3524035af6",
+    "filename": "ruflo-audit-gist.md",
+    "utf8_sha256": "88c87b4fc9fe87191344803db1a0e4664979454ea8a609c413c2c8233c4ca1c1"
+  },
+  "issues": [
+    {
+      "number": 1700,
+      "title": "5 'real-implementations' features broken or cosmetic end-to-end (workers, embeddings, SONA, hive-mind, Tier 2 routing)",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/1700",
+      "created_at": "2026-05-03T04:13:40Z",
+      "updated_at": "2026-05-04T02:41:31Z",
+      "closed_at": "2026-05-04T02:41:31Z",
+      "state": "closed",
+      "author": "leoburti",
+      "body_utf8_sha256": "4ee31a2ccc9aafff1067992d384d2a2d06f617c374a1872a5f91ed7a690e444d"
+    },
+    {
+      "number": 5068,
+      "title": "fix(learning-loop): help/list runs are not verifiers; never store part of a secret (#5067)",
+      "html_url": "https://github.com/ruvnet/ruflo/pull/5068",
+      "created_at": "2026-11-22T13:46:43Z",
+      "updated_at": "2026-11-23T10:32:12Z",
+      "closed_at": "2026-11-22T19:46:03Z",
+      "state": "closed",
+      "merged_at": "2026-11-22T19:46:03Z",
+      "merge_commit_sha": "21c24d3218dfd7501479c5aa629cf6458c26b412",
+      "author": "proffesor-for-testing",
+      "body_utf8_sha256": "47e995bd019d0d4c28db5314248fbebaa34ef1dc93236abf50b80b45a2df74f0"
+    },
+    {
+      "number": 5304,
+      "title": "fix(swarm): stop terminating PID-less running swarms by age",
+      "html_url": "https://github.com/ruvnet/ruflo/pull/5304",
+      "created_at": "2026-12-08T02:16:24Z",
+      "updated_at": "2026-12-09T16:10:10Z",
+      "closed_at": "2026-12-09T16:10:10Z",
+      "state": "closed",
+      "merged_at": "2026-12-09T16:10:10Z",
+      "merge_commit_sha": "0a8774660c5abbfb79283e11f24c9857c56569c5",
+      "author": "Tong-bit-art",
+      "body_utf8_sha256": "b9295db7ab64d5666a302f367e2bcc98bd96b477f935d05370f328a754745892"
+    }
+  ],
+  "actions": [
+    {
+      "id": 49229970535,
+      "name": "neural-trader-smoke",
+      "path": ".github/workflows/neural-trader-smoke.yml",
+      "event": "schedule",
+      "head_sha": "9c032d260830b225d9c75e995d664b1a8cdfe625",
+      "html_url": "https://github.com/ruvnet/ruflo/actions/runs/49229970535",
+      "created_at": "2026-12-14T06:48:30Z",
+      "updated_at": "2026-12-14T06:49:36Z",
+      "conclusion": "success"
+    },
+    {
+      "id": 48828190888,
+      "name": "codex-integration-audit",
+      "path": ".github/workflows/codex-integration-audit.yml",
+      "event": "push",
+      "head_sha": "a1fcd163d6a5d0e79351495d468e9e3fe3fefe03",
+      "html_url": "https://github.com/ruvnet/ruflo/actions/runs/48828190888",
+      "created_at": "2026-12-11T16:43:34Z",
+      "updated_at": "2026-12-11T16:44:58Z",
+      "conclusion": "success"
+    }
+  ],
+  "smoke": {
+    "id": 151451352897,
+    "name": "runtime-smoke",
+    "html_url": "https://github.com/ruvnet/ruflo/actions/runs/49229970535/job/151451352897",
+    "started_at": "2026-12-14T06:48:33Z",
+    "completed_at": "2026-12-14T06:49:35Z",
+    "conclusion": "success",
+    "log_extract": [
+      "2026-12-14T06:49:21.2110367Z → 0. install neural-trader@2.8.11 ... PASS",
+      "2026-12-14T06:49:21.4789314Z → 1. --backtest ... PASS",
+      "2026-12-14T06:49:21.7488963Z → 2. --signal scan ... PASS",
+      "2026-12-14T06:49:22.0093534Z → 3. --risk assess ... PASS",
+      "2026-12-14T06:49:22.2734496Z → 4. --portfolio ... PASS",
+      "2026-12-14T06:49:22.5347987Z → 5. --regime ... PASS",
+      "2026-12-14T06:49:22.8040633Z → 6. --train ... PASS",
+      "2026-12-14T06:49:23.0684572Z → 7. --predict ... PASS",
+      "2026-12-14T06:49:23.3327917Z → 8. --strategy-create ... PASS",
+      "2026-12-14T06:49:23.3638214Z → 9. require('neural-trader') exposes 194 exports ... PASS",
+      "2026-12-14T06:49:23.6250446Z → 10. --version ... PASS",
+      "2026-12-14T06:49:23.9068916Z → 11. backtest exposes Kelly fraction ... PASS",
+      "2026-12-14T06:49:24.1858469Z → 12. --walk-forward returns windows ... PASS",
+      "2026-12-14T06:49:24.4630967Z → 13. --monte-carlo returns distribution ... PASS",
+      "2026-12-14T06:49:24.7397921Z → 14. --optimize returns best Sharpe ... PASS",
+      "2026-12-14T06:49:25.0168424Z → 15. --signal scan returns ≥1 signal ... PASS",
+      "2026-12-14T06:49:25.2894113Z → 16. multi-symbol aggregate ... PASS",
+      "2026-12-14T06:49:25.5593472Z → 17. pairs strategy returns metrics ... PASS",
+      "2026-12-14T06:49:25.8273361Z → 18. adaptive strategy picks regime ... PASS",
+      "2026-12-14T06:49:26.0966970Z → 19. multi-indicator strategy runs ... PASS",
+      "2026-12-14T06:49:26.0967325Z 20 passed, 0 failed"
+    ]
+  },
+  "lock_inventory": {
+    "package-lock.json": {
+      "entries_including_root": 1092,
+      "hasInstallScript": [
+        "node_modules/@huggingface/transformers/node_modules/onnxruntime-node",
+        "node_modules/@huggingface/transformers/node_modules/sharp",
+        "node_modules/agentdb",
+        "node_modules/agentic-flow",
+        "node_modules/agentic-flow/node_modules/onnxruntime-node",
+        "node_modules/argon2",
+        "node_modules/better-sqlite3",
+        "node_modules/esbuild",
+        "node_modules/fsevents",
+        "node_modules/hnswlib-node",
+        "node_modules/sharp",
+        "node_modules/tldjs",
+        "v3/@claude-flow/plugin-agent-federation/node_modules/agentic-flow",
+        "v3/@claude-flow/plugin-agent-federation/node_modules/better-sqlite3",
+        "v3/@claude-flow/plugin-agent-federation/node_modules/onnxruntime-node"
+      ],
+      "vite": {
+        "node_modules/vite": {
+          "version": "8.1.0",
+          "dev": true
+        }
+      }
+    },
+    "v3/package-lock.json": {
+      "entries_including_root": 2201,
+      "hasInstallScript": [
+        "@claude-flow/browser",
+        "@claude-flow/browser/node_modules/agentdb",
+        "@claude-flow/browser/node_modules/agentic-flow",
+        "@claude-flow/browser/node_modules/onnxruntime-node",
+        "@claude-flow/cli",
+        "@claude-flow/cli/node_modules/agentdb",
+        "@claude-flow/cli/node_modules/agentic-flow",
+        "@claude-flow/cli/node_modules/agentic-flow/node_modules/agentdb",
+        "@claude-flow/guidance/node_modules/@claude-flow/memory/node_modules/better-sqlite3",
+        "@claude-flow/guidance/node_modules/agentdb",
+        "@claude-flow/hooks/node_modules/@claude-flow/memory/node_modules/better-sqlite3",
+        "@claude-flow/hooks/node_modules/agentdb",
+        "@claude-flow/neural/node_modules/@claude-flow/memory/node_modules/better-sqlite3",
+        "@claude-flow/neural/node_modules/agentdb",
+        "@claude-flow/plugin-agent-federation/node_modules/agentdb",
+        "@claude-flow/plugin-agent-federation/node_modules/agentic-flow",
+        "@claude-flow/plugin-agent-federation/node_modules/onnxruntime-node",
+        "@claude-flow/testing/node_modules/@claude-flow/memory/node_modules/better-sqlite3",
+        "@claude-flow/testing/node_modules/agentdb",
+        "node_modules/agent-browser",
+        "node_modules/agentdb",
+        "node_modules/agentdb/node_modules/bcrypt",
+        "node_modules/agentic-flow",
+        "node_modules/agentic-flow/node_modules/onnxruntime-node",
+        "node_modules/argon2",
+        "node_modules/better-sqlite3",
+        "node_modules/esbuild",
+        "node_modules/fsevents",
+        "node_modules/hnswlib-node",
+        "node_modules/sharp",
+        "node_modules/tldjs"
+      ],
+      "vite": {
+        "node_modules/vite": {
+          "version": "8.1.0",
+          "dev": true
+        }
+      }
+    }
+  },
+  "manifests": {
+    "package.json": {
+      "name": "claude-flow",
+      "version": "3.88.0",
+      "dependencies": 29,
+      "optionalDependencies": 12
+    },
+    "v3/@claude-flow/cli/package.json": {
+      "name": "@claude-flow/cli",
+      "version": "3.88.0",
+      "dependencies": 33,
+      "optionalDependencies": 16
+    },
+    "ruflo/package.json": {
+      "name": "ruflo",
+      "version": "3.88.0",
+      "dependencies": 1,
+      "optionalDependencies": 0
+    },
+    "v3/@claude-flow/codex/package.json": {
+      "name": "@claude-flow/codex",
+      "version": "3.0.10",
+      "dependencies": 7,
+      "optionalDependencies": 0
+    }
+  }
+}

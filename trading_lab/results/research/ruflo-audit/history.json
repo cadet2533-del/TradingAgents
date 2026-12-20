@@ -1,0 +1,772 @@
+{
+  "items": [
+    {
+      "number": 1309,
+      "title": "Feature: Verifiable action receipts for multi-agent swarm audit trails (AAR)",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/1309",
+      "created_at": "2026-03-06T15:08:16Z",
+      "updated_at": "2026-11-13T05:24:28Z",
+      "closed_at": null,
+      "author": "Cyberweasel777",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1309#issuecomment-4036307984",
+          "created_at": "2026-03-11T04:36:14Z",
+          "author": "laniakea001"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1309#issuecomment-4036981499",
+          "created_at": "2026-03-11T07:08:00Z",
+          "author": "laniakea001"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1309#issuecomment-4129204211",
+          "created_at": "2026-03-25T19:26:51Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1309#issuecomment-6844963658",
+          "created_at": "2026-11-13T05:24:28Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 1514,
+      "title": "[Warning] Ruflo is 99% Theater, 1% Real — An Independent Audit of Every Tool. Don't Be Confused.",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/1514",
+      "created_at": "2026-04-04T00:12:09Z",
+      "updated_at": "2026-04-06T20:37:48Z",
+      "closed_at": "2026-04-06T16:02:50Z",
+      "author": "roman-rr",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1514#issuecomment-4186125245",
+          "created_at": "2026-04-04T03:01:48Z",
+          "author": "ChuckNovice"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1514#issuecomment-4193360952",
+          "created_at": "2026-04-06T16:04:55Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1514#issuecomment-4194066800",
+          "created_at": "2026-04-06T18:06:42Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1514#issuecomment-4194854260",
+          "created_at": "2026-04-06T20:37:48Z",
+          "author": "roman-rr"
+        }
+      ]
+    },
+    {
+      "number": 1535,
+      "title": "fix: remove simulations, real embeddings, honest metrics v3.5.53",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/pull/1535",
+      "created_at": "2026-04-06T16:02:42Z",
+      "updated_at": "2026-04-06T16:02:49Z",
+      "closed_at": "2026-04-06T16:02:49Z",
+      "merged_at": "2026-04-06T16:02:48Z",
+      "merge_commit_sha": "0752e5963c936a900026638636087d38e94cae66",
+      "author": "ruvnet",
+      "comments": []
+    },
+    {
+      "number": 1539,
+      "title": "feat: complete feature gaps, real implementations, zero TS errors v3.5.59",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/pull/1539",
+      "created_at": "2026-04-06T17:17:25Z",
+      "updated_at": "2026-04-06T18:26:45Z",
+      "closed_at": "2026-04-06T18:26:45Z",
+      "merged_at": "2026-04-06T18:26:45Z",
+      "merge_commit_sha": "f4f072f0bb11b868ed844ffe647b7eaf5a7b0935",
+      "author": "ruvnet",
+      "comments": []
+    },
+    {
+      "number": 1896,
+      "title": "External audit (AlphaSignal AI, May 2026): independent review of v3.6.30 functional gaps",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/1896",
+      "created_at": "2026-05-11T03:07:24Z",
+      "updated_at": "2026-11-24T06:21:05Z",
+      "closed_at": null,
+      "author": "ruvnet",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1896#issuecomment-4417289556",
+          "created_at": "2026-05-11T03:15:09Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1896#issuecomment-7123842999",
+          "created_at": "2026-11-24T06:21:05Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 1974,
+      "title": "neural-trader@2.7.1: fork bomb on install + missing platform binaries (120GB RAM leak on macOS)",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/1974",
+      "created_at": "2026-05-14T05:34:47Z",
+      "updated_at": "2026-05-14T14:59:58Z",
+      "closed_at": "2026-05-14T13:17:29Z",
+      "author": "mamd69",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1974#issuecomment-4448096620",
+          "created_at": "2026-05-14T06:06:27Z",
+          "author": "mamd69"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1974#issuecomment-4450991526",
+          "created_at": "2026-05-14T13:17:28Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/1974#issuecomment-4451867304",
+          "created_at": "2026-05-14T14:59:58Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 1981,
+      "title": "announce: neural-trader@2.7.6 — full fix shipped (4 bugs, 3 PRs, 3/5 platforms covered)",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/1981",
+      "created_at": "2026-05-14T14:59:41Z",
+      "updated_at": "2026-05-14T15:02:43Z",
+      "closed_at": "2026-05-14T15:02:43Z",
+      "author": "ruvnet",
+      "comments": []
+    },
+    {
+      "number": 2140,
+      "title": "feat(coordination): wire real executor to coordination_orchestrate MCP tool",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/2140",
+      "created_at": "2026-05-26T01:27:36Z",
+      "updated_at": "2026-11-16T05:12:51Z",
+      "closed_at": null,
+      "author": "ruvnet",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/2140#issuecomment-6907958091",
+          "created_at": "2026-11-16T05:12:51Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 2236,
+      "title": "Add a `claude-code` provider — run `agent_execute`/`workflow_*`/`hive-mind` on a Claude Pro/Max subscription instead of a metered `x-api-key`",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/2236",
+      "created_at": "2026-05-29T18:41:20Z",
+      "updated_at": "2026-11-18T05:16:18Z",
+      "closed_at": null,
+      "author": "HF-teamdev",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/2236#issuecomment-4584836073",
+          "created_at": "2026-05-30T21:04:12Z",
+          "author": "seo-yas"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/2236#issuecomment-6969807258",
+          "created_at": "2026-11-18T05:16:18Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 2639,
+      "title": "npm 12 readiness: audit install scripts, native deps, and runtime npm shell-outs before default enforcement",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/2639",
+      "created_at": "2026-07-11T20:44:42Z",
+      "updated_at": "2026-11-30T06:18:18Z",
+      "closed_at": null,
+      "author": "shaal",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/2639#issuecomment-6636055319",
+          "created_at": "2026-11-04T16:30:25Z",
+          "author": "sparkling"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/2639#issuecomment-7270510716",
+          "created_at": "2026-11-30T06:18:18Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 2962,
+      "title": "Explicit provider/model selection (providers configure, agent spawn --provider/--model) does not propagate into actual agent execution",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/2962",
+      "created_at": "2026-08-10T22:01:27Z",
+      "updated_at": "2026-08-12T22:33:39Z",
+      "closed_at": "2026-08-12T22:28:26Z",
+      "author": "Agentist-Elder",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/2962#issuecomment-5248743380",
+          "created_at": "2026-08-11T03:46:25Z",
+          "author": "pacphi"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/2962#issuecomment-5273561345",
+          "created_at": "2026-08-12T22:33:39Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 3291,
+      "title": "dream(security): #3290 fix hive-mind_consensus Sybil-vote authentication gap (evaluated, ACCEPT-scoped)",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/pull/3291",
+      "created_at": "2026-09-11T06:21:14Z",
+      "updated_at": "2026-09-15T00:01:15Z",
+      "closed_at": "2026-09-15T00:01:15Z",
+      "merged_at": "2026-09-15T00:01:15Z",
+      "merge_commit_sha": "ee412dfd15f0118330614eee3cdfb21239f77b49",
+      "author": "ruvnet",
+      "comments": []
+    },
+    {
+      "number": 4156,
+      "title": "neural-train DISTILL flow: neural_train without data is a no-op reporting ready; learned patterns never reach neural_predict",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/4156",
+      "created_at": "2026-10-13T14:57:56Z",
+      "updated_at": "2026-10-14T12:25:49Z",
+      "closed_at": "2026-10-14T12:25:49Z",
+      "author": "ronmikailov",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/4156#issuecomment-6168284878",
+          "created_at": "2026-10-14T12:25:48Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 4572,
+      "title": "[Dream Cycle 2026-10-29] swarm: agent_spawn never enforced swarm.maxAgents + ruview-integration,ruvector-integration scan",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/4572",
+      "created_at": "2026-10-29T06:29:45Z",
+      "updated_at": "2026-11-01T16:43:08Z",
+      "closed_at": "2026-11-01T16:43:08Z",
+      "author": "ruvnet",
+      "comments": []
+    },
+    {
+      "number": 5050,
+      "title": "RUFLO-CAPABILITY-AUDIT-01: Read-only trading capability extraction & runtime verification",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/5050",
+      "created_at": "2026-11-19T22:35:18Z",
+      "updated_at": "2026-12-08T06:13:12Z",
+      "closed_at": null,
+      "author": "safeeer1425-commits",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5050#issuecomment-7473537043",
+          "created_at": "2026-12-07T06:11:18Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5050#issuecomment-7478783681",
+          "created_at": "2026-12-07T10:14:23Z",
+          "author": "safeeer1425-commits"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5050#issuecomment-7507939542",
+          "created_at": "2026-12-08T06:13:12Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 5067,
+      "title": "ruflo-mods learning loop: help/list runs recorded as verified-success; task text keeps part of a split secret",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/5067",
+      "created_at": "2026-11-22T13:46:17Z",
+      "updated_at": "2026-11-27T06:10:03Z",
+      "closed_at": null,
+      "author": "proffesor-for-testing",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5067#issuecomment-7080056024",
+          "created_at": "2026-11-22T13:46:45Z",
+          "author": "proffesor-for-testing"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5067#issuecomment-7080391207",
+          "created_at": "2026-11-22T14:14:02Z",
+          "author": "proffesor-for-testing"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5067#issuecomment-7211276871",
+          "created_at": "2026-11-27T06:10:03Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 5150,
+      "title": "agent spawn and agent stop report success and exit 0 when the MCP tool returns success: false",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/5150",
+      "created_at": "2026-11-27T15:02:38Z",
+      "updated_at": "2026-11-27T16:20:00Z",
+      "closed_at": "2026-11-27T16:20:00Z",
+      "author": "leninworld",
+      "comments": []
+    },
+    {
+      "number": 5194,
+      "title": "swarm_status terminates intentionally PID-less active swarms after 24h; existing-ID recovery missing",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/5194",
+      "created_at": "2026-11-29T23:12:27Z",
+      "updated_at": "2026-12-11T21:15:52Z",
+      "closed_at": null,
+      "author": "sparkling",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5194#issuecomment-7264535924",
+          "created_at": "2026-11-29T23:32:20Z",
+          "author": "sparkling"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5194#issuecomment-7473547674",
+          "created_at": "2026-12-07T06:11:51Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5194#issuecomment-7507973868",
+          "created_at": "2026-12-08T06:14:52Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5194#issuecomment-7546479957",
+          "created_at": "2026-12-09T09:26:36Z",
+          "author": "Tong-bit-art"
+        }
+      ]
+    },
+    {
+      "number": 5257,
+      "title": "Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory init",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/5257",
+      "created_at": "2026-12-05T08:11:32Z",
+      "updated_at": "2026-12-08T06:16:39Z",
+      "closed_at": null,
+      "author": "sagulili",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5257#issuecomment-7435403565",
+          "created_at": "2026-12-05T09:06:49Z",
+          "author": "sagulili"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5257#issuecomment-7473530361",
+          "created_at": "2026-12-07T06:10:58Z",
+          "author": "ruvnet"
+        },
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5257#issuecomment-7508011606",
+          "created_at": "2026-12-08T06:16:39Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 5258,
+      "title": "fix(codex): spawn npx through Node on Windows",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/pull/5258",
+      "created_at": "2026-12-05T13:34:30Z",
+      "updated_at": "2026-12-06T16:43:46Z",
+      "closed_at": "2026-12-06T16:43:46Z",
+      "merged_at": "2026-12-06T16:43:46Z",
+      "merge_commit_sha": "defd2a279338b55256403d5d5f5df446fa2653cc",
+      "author": "Tong-bit-art",
+      "comments": []
+    },
+    {
+      "number": 5347,
+      "title": "Intel Mac: no embedding model loads (onnxruntime-node 1.30 has no darwin x64 binding)",
+      "state": "open",
+      "html_url": "https://github.com/ruvnet/ruflo/issues/5347",
+      "created_at": "2026-12-10T14:30:17Z",
+      "updated_at": "2026-12-11T06:21:25Z",
+      "closed_at": null,
+      "author": "dskarasev",
+      "comments": [
+        {
+          "html_url": "https://github.com/ruvnet/ruflo/issues/5347#issuecomment-7612036869",
+          "created_at": "2026-12-11T06:21:25Z",
+          "author": "ruvnet"
+        }
+      ]
+    },
+    {
+      "number": 5389,
+      "title": "chore(release): 3.88.0",
+      "state": "closed",
+      "html_url": "https://github.com/ruvnet/ruflo/pull/5389",
+      "created_at": "2026-12-14T02:02:21Z",
+      "updated_at": "2026-12-14T02:36:21Z",
+      "closed_at": "2026-12-14T02:36:21Z",
+      "merged_at": "2026-12-14T02:36:21Z",
+      "merge_commit_sha": "9c032d260830b225d9c75e995d664b1a8cdfe625",
+      "author": "ruvnet",
+      "comments": []
+    }
+  ],
+  "commits": {
+    "5303ed9c0173206cd9c6c291e7bde4f4ea151446": {
+      "date": "2026-12-06T17:06:55Z",
+      "subject": "feat(hooks): register Claude Code subagents in the running swarm (#5263, folds #5264 + signed manifest) (#5265)",
+      "url": "https://github.com/ruvnet/ruflo/commit/5303ed9c0173206cd9c6c291e7bde4f4ea151446"
+    },
+    "f630d23ced6a79703c7b4ccaafcd2bb500e0dfc6": {
+      "date": "2026-11-13T00:40:36Z",
+      "subject": "fix(mcp-tools): lock the claims, tasks, agents and workflows JSON stores",
+      "url": "https://github.com/ruvnet/ruflo/commit/f630d23ced6a79703c7b4ccaafcd2bb500e0dfc6"
+    },
+    "1b2deae0eee336959fa4f34298cf5ee532db326d": {
+      "date": "2026-11-09T17:04:39Z",
+      "subject": "fix(cli): let agent_spawn take an exact model id (#3215)",
+      "url": "https://github.com/ruvnet/ruflo/commit/1b2deae0eee336959fa4f34298cf5ee532db326d"
+    },
+    "a1549850ec26616351e690280c79057161716210": {
+      "date": "2026-11-06T20:26:56Z",
+      "subject": "feat(funnel): activation funnel events and a one-time telemetry question in init (#4870)",
+      "url": "https://github.com/ruvnet/ruflo/commit/a1549850ec26616351e690280c79057161716210"
+    },
+    "b05e1c99f0e1c590952979f6e2a26cbf1fbc2523": {
+      "date": "2026-11-05T14:52:46Z",
+      "subject": "Merge PR #4815",
+      "url": "https://github.com/ruvnet/ruflo/commit/b05e1c99f0e1c590952979f6e2a26cbf1fbc2523"
+    },
+    "a6ed2d6aea2d61ca1c267f490d00a94ad70cc478": {
+      "date": "2026-11-05T14:52:45Z",
+      "subject": "Merge PR #4777",
+      "url": "https://github.com/ruvnet/ruflo/commit/a6ed2d6aea2d61ca1c267f490d00a94ad70cc478"
+    },
+    "981e6c142810825506120a2f963771ed6f0b2fb2": {
+      "date": "2026-11-05T05:07:35Z",
+      "subject": "fix(swarm): terminate live members and reject unknown IDs",
+      "url": "https://github.com/ruvnet/ruflo/commit/981e6c142810825506120a2f963771ed6f0b2fb2"
+    },
+    "e4ec6167d78827c63a8054b94b19f578405f9fa7": {
+      "date": "2026-11-05T02:38:12Z",
+      "subject": "fix(cli): refuse reserved ids and load record maps without a prototype",
+      "url": "https://github.com/ruvnet/ruflo/commit/e4ec6167d78827c63a8054b94b19f578405f9fa7"
+    },
+    "78ab96e227c517272fc2fc70fa015b3772a3e280": {
+      "date": "2026-11-05T02:00:16Z",
+      "subject": "fix(agent): normalize agent_list status filter",
+      "url": "https://github.com/ruvnet/ruflo/commit/78ab96e227c517272fc2fc70fa015b3772a3e280"
+    },
+    "3667ba6573ef811383881f8a887978798bf2113d": {
+      "date": "2026-11-01T16:43:06Z",
+      "subject": "fix(cli): enforce swarm.maxAgents in agent_spawn (#4572); fix the two red main CI tests (#4640)",
+      "url": "https://github.com/ruvnet/ruflo/commit/3667ba6573ef811383881f8a887978798bf2113d"
+    },
+    "c6f4e1025cc5b892784a5ed531229b9813205fab": {
+      "date": "2026-10-28T14:46:14Z",
+      "subject": "fix(cli): accept `type` in agent_spawn and fix the remaining docs (#4542, #4557) (#4564)",
+      "url": "https://github.com/ruvnet/ruflo/commit/c6f4e1025cc5b892784a5ed531229b9813205fab"
+    },
+    "04c637782f07f069d97934a0c539a57a4d1b8bc4": {
+      "date": "2026-10-28T11:05:18Z",
+      "subject": "fix(agent): implement agent_pool fill instead of returning 'Unknown action' (#4561)",
+      "url": "https://github.com/ruvnet/ruflo/commit/04c637782f07f069d97934a0c539a57a4d1b8bc4"
+    },
+    "defd2a279338b55256403d5d5f5df446fa2653cc": {
+      "date": "2026-12-06T16:43:45Z",
+      "subject": "fix(codex): spawn npx through Node on Windows (#5258)",
+      "url": "https://github.com/ruvnet/ruflo/commit/defd2a279338b55256403d5d5f5df446fa2653cc"
+    },
+    "dbdceb6184b9ede2c03ac4dadcd838f094c12895": {
+      "date": "2026-10-12T13:10:23Z",
+      "subject": "fix(policy): keep unmetered worker ceilings opt-in",
+      "url": "https://github.com/ruvnet/ruflo/commit/dbdceb6184b9ede2c03ac4dadcd838f094c12895"
+    },
+    "1bd734e272bda1d225b6a472231c9fb9fc009922": {
+      "date": "2026-09-14T21:05:45Z",
+      "subject": "dream(security): #3102 bind ADR-377 caller-identity verification into live authorizeMcpTool chokepoint (evaluated, ACCEPT-with-caveats) (#3103)",
+      "url": "https://github.com/ruvnet/ruflo/commit/1bd734e272bda1d225b6a472231c9fb9fc009922"
+    },
+    "370355015b7b4a720a048dff69a17eff0f87360c": {
+      "date": "2026-08-12T20:11:14Z",
+      "subject": "fix(codex): close worker stdin so codex exec doesn't hang waiting for EOF (#2947) (#2997)",
+      "url": "https://github.com/ruvnet/ruflo/commit/370355015b7b4a720a048dff69a17eff0f87360c"
+    },
+    "67ff9898c0b76e793fab16b4f0a607c3d9f93534": {
+      "date": "2026-07-29T19:08:51Z",
+      "subject": "fix: resolve current runtime and verification defects for v3.32.36 (#2850)",
+      "url": "https://github.com/ruvnet/ruflo/commit/67ff9898c0b76e793fab16b4f0a607c3d9f93534"
+    },
+    "495a451cf6f2c57588d633318187ea7013b8b910": {
+      "date": "2026-07-29T02:12:19Z",
+      "subject": "feat: add ADR-324 agentic policy engine (#2822)",
+      "url": "https://github.com/ruvnet/ruflo/commit/495a451cf6f2c57588d633318187ea7013b8b910"
+    },
+    "d20f1323b176ee0a407b9088d2c864719530510b": {
+      "date": "2026-07-16T22:48:10Z",
+      "subject": "fix(codex): ship stable Windows-safe Ruflo integration",
+      "url": "https://github.com/ruvnet/ruflo/commit/d20f1323b176ee0a407b9088d2c864719530510b"
+    },
+    "511b2ac0704c4b9fbf3d023dbab7cc5193ae9ce3": {
+      "date": "2026-05-11T15:50:56Z",
+      "subject": "feat(codex): finish Codex ↔ Ruflo integration — real `codex exec`, `dual run --worker`, tests, CI guard (#1909) (#1911)",
+      "url": "https://github.com/ruvnet/ruflo/commit/511b2ac0704c4b9fbf3d023dbab7cc5193ae9ce3"
+    },
+    "18bf3147ce54be35a182c15545f6a60df604da3f": {
+      "date": "2026-02-07T20:40:33Z",
+      "subject": "Checkpoint: File edits",
+      "url": "https://github.com/ruvnet/ruflo/commit/18bf3147ce54be35a182c15545f6a60df604da3f"
+    },
+    "cff6df2693016e87e055058e05f3f622d87a37f2": {
+      "date": "2026-12-10T15:41:52Z",
+      "subject": "docs(plugins): backfill CHANGELOG entries so What's new shows every plugin's latest versions (#5350)",
+      "url": "https://github.com/ruvnet/ruflo/commit/cff6df2693016e87e055058e05f3f622d87a37f2"
+    },
+    "a12e204de322f0de3b0d6fb30488a19bf25d08f0": {
+      "date": "2026-11-30T21:48:51Z",
+      "subject": "fix(plugins): Codex hook manifests for every function-hook plugin (#3688) (#5206)",
+      "url": "https://github.com/ruvnet/ruflo/commit/a12e204de322f0de3b0d6fb30488a19bf25d08f0"
+    },
+    "13af5f1208960c98832d6d9096a8d7ec45bcdc3e": {
+      "date": "2026-11-05T03:55:38Z",
+      "subject": "chore(plugins): give every plugin manifest a repository field",
+      "url": "https://github.com/ruvnet/ruflo/commit/13af5f1208960c98832d6d9096a8d7ec45bcdc3e"
+    },
+    "87d8687f3f7d776532180c93d639e806c7294532": {
+      "date": "2026-10-17T13:58:08Z",
+      "subject": "fix(ruflo-agentdb): stop the secret screen treating a hyphen-named memory key as a credential field (#4202) (#4211)",
+      "url": "https://github.com/ruvnet/ruflo/commit/87d8687f3f7d776532180c93d639e806c7294532"
+    },
+    "d2a2c98c9c19645642ca3e27efc744a29bb3bfd2": {
+      "date": "2026-10-12T17:39:02Z",
+      "subject": "review(#4096): shared-screen references and email verb, plugin version bumps, helpers re-signed",
+      "url": "https://github.com/ruvnet/ruflo/commit/d2a2c98c9c19645642ca3e27efc744a29bb3bfd2"
+    },
+    "da309210eff1be60fb7459b5772adcf6bbf5a757": {
+      "date": "2026-10-12T13:52:43Z",
+      "subject": "fix(screens): catch `.env` exfiltration, stop flagging model token talk and secret references",
+      "url": "https://github.com/ruvnet/ruflo/commit/da309210eff1be60fb7459b5772adcf6bbf5a757"
+    },
+    "06756fbf7030be103e0bd99e97bd3cf2cc19a7d2": {
+      "date": "2026-10-11T15:33:03Z",
+      "subject": "review(plugins): group C — fix claims that do not match the real CLI/MCP/tools, harden unsafe flows",
+      "url": "https://github.com/ruvnet/ruflo/commit/06756fbf7030be103e0bd99e97bd3cf2cc19a7d2"
+    },
+    "7670a028496474fc9bc66c6620ff5fdace0e2022": {
+      "date": "2026-10-07T18:37:29Z",
+      "subject": "docs(plugins): CHANGELOG.md for every plugin in the ADR-478 format, derived from git history",
+      "url": "https://github.com/ruvnet/ruflo/commit/7670a028496474fc9bc66c6620ff5fdace0e2022"
+    },
+    "0bae1e47e7c98da4410dd4b4b7df40d6d7bdfe79": {
+      "date": "2026-10-05T08:07:46Z",
+      "subject": "fix(mods): a domain plugin's refusal of another plugin's memory_store no longer claims the write (variant B, review #8)",
+      "url": "https://github.com/ruvnet/ruflo/commit/0bae1e47e7c98da4410dd4b4b7df40d6d7bdfe79"
+    },
+    "d06b0122be86e4e90e0af5b87f52af3dc78177c5": {
+      "date": "2026-10-05T04:27:13Z",
+      "subject": "fix(mods): shared textsOf reports truncation and every guard fails closed on it",
+      "url": "https://github.com/ruvnet/ruflo/commit/d06b0122be86e4e90e0af5b87f52af3dc78177c5"
+    },
+    "21adb5ce286a5db04123cc97b0cf89605c3bbfbe": {
+      "date": "2026-10-05T03:46:06Z",
+      "subject": "feat(mods): vendor the flag option parser from one origin with the screen sync and drift check (review #2)",
+      "url": "https://github.com/ruvnet/ruflo/commit/21adb5ce286a5db04123cc97b0cf89605c3bbfbe"
+    },
+    "53de5bb936997785ee1158d66fb1c548a211cffb": {
+      "date": "2026-10-05T00:51:39Z",
+      "subject": "fix(mods): one iterative textsOf in the shared screen — depth, sibling, size caps, object keys and the invisible-character set fixed at the root (ADR-445)",
+      "url": "https://github.com/ruvnet/ruflo/commit/53de5bb936997785ee1158d66fb1c548a211cffb"
+    },
+    "62ff73fd942a0c54227cbdc3417eb0d131a74039": {
+      "date": "2026-11-17T15:11:18Z",
+      "subject": "fix(mcp): lock hive-mind agent store writes (#4736)",
+      "url": "https://github.com/ruvnet/ruflo/commit/62ff73fd942a0c54227cbdc3417eb0d131a74039"
+    },
+    "77ca18dcdec943362422d13e34942b04468e6d1f": {
+      "date": "2026-11-05T14:55:58Z",
+      "subject": "fix(hive-mind): refuse a role outside worker/specialist/scout on spawn and join",
+      "url": "https://github.com/ruvnet/ruflo/commit/77ca18dcdec943362422d13e34942b04468e6d1f"
+    },
+    "a164a000dcb0efc5cddef6945b81a41928f9f9ca": {
+      "date": "2026-11-05T14:52:46Z",
+      "subject": "Merge PR #4813",
+      "url": "https://github.com/ruvnet/ruflo/commit/a164a000dcb0efc5cddef6945b81a41928f9f9ca"
+    },
+    "19ff236b077b09e9b1f751a53dd7eb2358a529ef": {
+      "date": "2026-11-05T05:00:36Z",
+      "subject": "fix(hive-mind): enforce capacity and registered membership",
+      "url": "https://github.com/ruvnet/ruflo/commit/19ff236b077b09e9b1f751a53dd7eb2358a529ef"
+    },
+    "a845c8bc377baa447d5b68c71efa6c77966e65d3": {
+      "date": "2026-11-05T02:02:30Z",
+      "subject": "fix(mcp): preserve corrupt workflow/hive-mind/swarm stores",
+      "url": "https://github.com/ruvnet/ruflo/commit/a845c8bc377baa447d5b68c71efa6c77966e65d3"
+    },
+    "76f2440487d13170a40b366158358b3b173e8728": {
+      "date": "2026-10-21T02:02:10Z",
+      "subject": "fix(hive-mind): honor the init persistence contract (#4336)",
+      "url": "https://github.com/ruvnet/ruflo/commit/76f2440487d13170a40b366158358b3b173e8728"
+    },
+    "8f4b47af161521d26d31fe988314c80dabad97e3": {
+      "date": "2026-10-07T14:18:44Z",
+      "subject": "fix(security): migration-safe hive-mind gating by caller transport (ADR-476, #3338)",
+      "url": "https://github.com/ruvnet/ruflo/commit/8f4b47af161521d26d31fe988314c80dabad97e3"
+    },
+    "046c4b8ed0dc1908eae8dba23af6ffe218b1b6bb": {
+      "date": "2026-09-16T07:30:28Z",
+      "subject": "dream(security): #3338 round 2 -- gate hive-mind_init's own credential issuance, close optimize-memory gap",
+      "url": "https://github.com/ruvnet/ruflo/commit/046c4b8ed0dc1908eae8dba23af6ffe218b1b6bb"
+    },
+    "07be91704a8155cd5064887cecd5cad6851181d5": {
+      "date": "2026-09-16T06:30:03Z",
+      "subject": "dream(security): #3338 gate hive-mind_spawn/propose/broadcast/shutdown/memory behind requireHiveToken",
+      "url": "https://github.com/ruvnet/ruflo/commit/07be91704a8155cd5064887cecd5cad6851181d5"
+    },
+    "ee412dfd15f0118330614eee3cdfb21239f77b49": {
+      "date": "2026-09-15T00:01:15Z",
+      "subject": "dream(security): #3290 fix hive-mind_consensus Sybil-vote authentication gap (evaluated, ACCEPT-scoped) (#3291)",
+      "url": "https://github.com/ruvnet/ruflo/commit/ee412dfd15f0118330614eee3cdfb21239f77b49"
+    },
+    "31f22ff9a92154952b8d9e417a25034bdf08de08": {
+      "date": "2026-05-12T04:40:47Z",
+      "subject": "fix(#1916): register agent_logs + hive worker resolution + all 20 dangling CLI↔MCP tools — published 3.7.0-alpha.26 (#1924)",
+      "url": "https://github.com/ruvnet/ruflo/commit/31f22ff9a92154952b8d9e417a25034bdf08de08"
+    },
+    "8aac1b2cccef809d006351ab1c45045951b07bf1": {
+      "date": "2026-05-11T04:29:58Z",
+      "subject": "feat(mcp): ADR-112 — 285/285 tool descriptions have 'Use when …' guidance + CI guard + #1892 statusline (#1897)",
+      "url": "https://github.com/ruvnet/ruflo/commit/8aac1b2cccef809d006351ab1c45045951b07bf1"
+    },
+    "0a8774660c5abbfb79283e11f24c9857c56569c5": {
+      "date": "2026-12-09T16:10:09Z",
+      "subject": "fix(swarm): stop terminating PID-less running swarms by age (#5304)",
+      "url": "https://github.com/ruvnet/ruflo/commit/0a8774660c5abbfb79283e11f24c9857c56569c5"
+    },
+    "5d10f147e7b4c11258c4fe7a6bd62effb1aedf21": {
+      "date": "2026-11-28T21:59:08Z",
+      "subject": "fix(mcp): swarm_status taskCount follows the task store (#5154) (#5179)",
+      "url": "https://github.com/ruvnet/ruflo/commit/5d10f147e7b4c11258c4fe7a6bd62effb1aedf21"
+    },
+    "4a8a47fc073989b70d31c1e71ce9a121645b5aba": {
+      "date": "2026-11-05T03:10:52Z",
+      "subject": "Merge upstream main into fix/mcp-corrupt-store-backup",
+      "url": "https://github.com/ruvnet/ruflo/commit/4a8a47fc073989b70d31c1e71ce9a121645b5aba"
+    },
+    "9cf769ccceed6affc7a5733a3d40aac92c1d18bc": {
+      "date": "2026-07-29T17:25:22Z",
+      "subject": "feat: ship adaptive swarm and resolve top runtime issues (#2848)",
+      "url": "https://github.com/ruvnet/ruflo/commit/9cf769ccceed6affc7a5733a3d40aac92c1d18bc"
+    },
+    "ad429d1545d0bacd3867fde6ef8e4b32615107fc": {
+      "date": "2026-05-21T23:12:52Z",
+      "subject": "fix(cli,daemon,mcp): #2098 #2093 #2085 — three regressions reported on alpha.75",
+      "url": "https://github.com/ruvnet/ruflo/commit/ad429d1545d0bacd3867fde6ef8e4b32615107fc"
+    },
+    "5cdb56feb7f07e4ffbf267dd87ac37b1425c2cf0": {
+      "date": "2026-11-19T06:21:48Z",
+      "subject": "fix: sign companion helpers, guard every .claude-flow write (#4746, integrates #4991) (#5039)",
+      "url": "https://github.com/ruvnet/ruflo/commit/5cdb56feb7f07e4ffbf267dd87ac37b1425c2cf0"
+    },
+    "e999b0625c178508d0723fe431115c4bbe0480b7": {
+      "date": "2026-10-04T20:14:20Z",
+      "subject": "fix(mods): compose guidance inside native event handlers",
+      "url": "https://github.com/ruvnet/ruflo/commit/e999b0625c178508d0723fe431115c4bbe0480b7"
+    },
+    "8a1e11f3bde0ba6c3855f23e420eeb6f003c8374": {
+      "date": "2026-10-01T22:09:25Z",
+      "subject": "feat(mods): $.ruflo noun, status segments, mod trust gate, refusal-tolerant $ (ADR-404)",
+      "url": "https://github.com/ruvnet/ruflo/commit/8a1e11f3bde0ba6c3855f23e420eeb6f003c8374"
+    },
+    "d48897fb3464947c50b53b8049281bb45e4105f9": {
+      "date": "2026-10-01T21:51:02Z",
+      "subject": "feat(mods): ruflo-mods plugin — ruflo as a Claude Code mod (ADR-404)",
+      "url": "https://github.com/ruvnet/ruflo/commit/d48897fb3464947c50b53b8049281bb45e4105f9"
+    },
+    "b446420b3f45ec91669286b9a925f7086a01d8e1": {
+      "date": "2026-12-06T23:54:51Z",
+      "subject": "dream(performance) (evaluated): agent_execute never captured Anthropic prompt-cache tokens (#5200)",
+      "url": "https://github.com/ruvnet/ruflo/commit/b446420b3f45ec91669286b9a925f7086a01d8e1"
+    },
+    "356517fb8b49845cb26650b245c7eb67b627f38b": {
+      "date": "2026-11-05T04:45:14Z",
+      "subject": "fix(security): credential disclosure in agent_execute Ollama provider",
+      "url": "https://github.com/ruvnet/ruflo/commit/356517fb8b49845cb26650b245c7eb67b627f38b"
+    },
+    "f67d3b201fce3a659b5aed0c095a0e8cf445b955": {
+      "date": "2026-10-20T09:36:37Z",
+      "subject": "feat(memory,ollama): tag filter for memory list, export v1.1, local Ollama default model (#3526) (#3526)",
+      "url": "https://github.com/ruvnet/ruflo/commit/f67d3b201fce3a659b5aed0c095a0e8cf445b955"
+    },
+    "fa5e7baf9e8cc8243d34eda3bf4d358055adfe11": {
+      "date": "2026-10-13T16:49:51Z",
+      "subject": "fix(agent): report measured execution health instead of registry defaults",
+      "url": "https://github.com/ruvnet/ruflo/commit/fa5e7baf9e8cc8243d34eda3bf4d358055adfe11"
+    },
+    "8129a3d6f7a8784d040f6724dca1e0ea5868e556": {
+      "date": "2026-10-08T20:55:05Z",
+      "subject": "Merge branch 'pr-3495' into feat/release-3.56.0-batch",
+      "url": "https://github.com/ruvnet/ruflo/commit/8129a3d6f7a8784d040f6724dca1e0ea5868e556"
+    },
+    "27ed89b06de4bdf065efc3e30275183c5a8ff514": {
+      "date": "2026-10-08T20:54:35Z",
+      "subject": "Merge branch 'pr-3497' into feat/release-3.56.0-batch",
+      "url": "https://github.com/ruvnet/ruflo/commit/27ed89b06de4bdf065efc3e30275183c5a8ff514"
+    },
+    "77a187aa41d6504d9d656e589f794823c6d41995": {
+      "date": "2026-10-08T20:54:35Z",
+      "subject": "Merge branch 'pr-3496' into feat/release-3.56.0-batch",
+      "url": "https://github.com/ruvnet/ruflo/commit/77a187aa41d6504d9d656e589f794823c6d41995"
+    },
+    "9f2ce096d23ade0daed6eb7b843f3e31fbe65008": {
+      "date": "2026-10-08T20:54:34Z",
+      "subject": "Merge branch 'pr-3494' into feat/release-3.56.0-batch",
+      "url": "https://github.com/ruvnet/ruflo/commit/9f2ce096d23ade0daed6eb7b843f3e31fbe65008"
+    },
+    "b0e730d07ce431acbd2dc0ec721ed22ddf5b9a9a": {
+      "date": "2026-10-08T20:54:34Z",
+      "subject": "Merge branch 'pr-3493' into feat/release-3.56.0-batch",
+      "url": "https://github.com/ruvnet/ruflo/commit/b0e730d07ce431acbd2dc0ec721ed22ddf5b9a9a"
+    },
+    "a2bb4fd2e5b4e6c69483c43ab98e7f5803603a43": {
+      "date": "2026-09-27T17:26:20Z",
+      "subject": "fix(agents): preserve fallback model tier during registry merge",
+      "url": "https://github.com/ruvnet/ruflo/commit/a2bb4fd2e5b4e6c69483c43ab98e7f5803603a43"
+    },
+    "3b3681480cdf6dfe7e469b528e7375f52ebb3fac": {
+      "date": "2026-09-27T17:19:08Z",
+      "subject": "fix(router): attribute fallback learning to each attempted model",
+      "url": "https://github.com/ruvnet/ruflo/commit/3b3681480cdf6dfe7e469b528e7375f52ebb3fac"
+    }
+  }
+}

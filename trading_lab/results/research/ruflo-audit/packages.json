@@ -1,0 +1,117 @@
+[
+  {
+    "source": "https://registry.npmjs.org/@claude-flow%2fcli/3.88.0",
+    "name": "@claude-flow/cli",
+    "version": "3.88.0",
+    "integrity": "sha512-t9nzg4zMGTw+vTYGxVKZECyYoXInB6+Mjk4GrrlaRkAP1UvRA+VjFtpyoUHTwjdGnkZgKL50VdSjal/Rip4YkA==",
+    "url": "https://registry.npmjs.org/@claude-flow/cli/-/cli-3.88.0.tgz",
+    "unpacked": 28598861,
+    "files": 2903,
+    "git": null,
+    "license": "MIT",
+    "bin": {
+      "cli": "bin/cli.js",
+      "claude-flow": "bin/cli.js",
+      "claude-flow-mcp": "bin/mcp-server.js"
+    },
+    "lifecycle": {
+      "postinstall": "node ./scripts/postinstall.cjs"
+    },
+    "pins": {
+      "@claude-flow/mcp": "3.1.9",
+      "@claude-flow/codex": "3.0.10",
+      "@claude-flow/memory": "3.4.3",
+      "@claude-flow/neural": "3.1.2",
+      "@claude-flow/shared": "3.0.11",
+      "@claude-flow/cli-core": "3.7.8",
+      "@claude-flow/security": "3.0.8",
+      "@claude-flow/plugin-agent-federation": "1.0.8"
+    },
+    "time": "2026-12-19T18:00:55.828001+00:00",
+    "bytes": 7997485,
+    "sha256": "15c1220bc7317ff056fa50ebd2d557c45747c62ceb2f81e96805d8a4f1070496",
+    "selected": {
+      "package/scripts/postinstall.cjs": "146dd31007208c1c712daa245fce354873ab6231c9c70cd3404d163c46eeac4f",
+      "package/dist/src/mcp-tools/agent-execute-core.js": "dc16c41d7411f1317a468d1c853216e57428a1ee6869db61697caaa128fd95d7",
+      "package/dist/src/mcp-tools/agent-tools.js": "b57e35a5f5e4f1b5e1d67694e4574cc08fa8fa33f84c5e6326abd47e18484662",
+      "package/dist/src/mcp-tools/coordination-tools.js": "535e9d194ed09243bac2b9e21913cae9414107f8d764531e502399e4b43878d7",
+      "package/dist/src/mcp-tools/hive-mind-tools.js": "1b739fadc3eab4aacb178064bc8d165d10f0ddec14b8faca81272603f5ab47b6",
+      "package/dist/src/mcp-tools/neural-tools.js": "db18f61b252b2505680a53fa51c8382f1132d373c7aeb91f3ab0c682c9f19669",
+      "package/node_modules/@claude-flow/codex/dist/dual-mode/orchestrator.js": "eea594771dd4a3a1e9608ab80c65a6c97bc9d19fa3da5e74269d1e62ee7200d2"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/@claude-flow%2fcodex/3.0.8",
+    "name": "@claude-flow/codex",
+    "version": "3.0.8",
+    "integrity": "sha512-XAH5U6Sqr/htUly8s1SuWAO3lJ4o34TYs/kOkEAfACrw8wfzQjSpAQ3QUzvi4bEvAAX13OoKYSyOSeVP2Kr6pg==",
+    "url": "https://registry.npmjs.org/@claude-flow/codex/-/codex-3.0.8.tgz",
+    "unpacked": 787333,
+    "files": 162,
+    "git": null,
+    "license": "MIT",
+    "bin": {
+      "claude-flow-codex": "dist/cli.js"
+    },
+    "lifecycle": {},
+    "pins": {
+      "@claude-flow/security": "^3.0.0"
+    },
+    "time": "2026-12-19T18:00:56.874268+00:00",
+    "bytes": 178484,
+    "sha256": "f05d499891f5a998bc778f5222f491623e08e491beda485f62c6eb998b10d2a4",
+    "selected": {
+      "package/dist/dual-mode/orchestrator.js": "78c31e215541659f0a3f504af86cbbf7156f750533e8bdb3a193ced4e55b530e"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/neural-trader/2.8.11",
+    "name": "neural-trader",
+    "version": "2.8.11",
+    "integrity": "sha512-ByTMdaKTktAHgSvD5tDQMIyTEGcmuQ8BLFxL927worOW5Jg08w77iaT1peH1D4gjWRWAZG7GnXecYOJshhpnWQ==",
+    "url": "https://registry.npmjs.org/neural-trader/-/neural-trader-2.8.11.tgz",
+    "unpacked": 26033744,
+    "files": 236,
+    "git": null,
+    "license": "MIT OR Apache-2.0",
+    "bin": {
+      "neural-trader": "bin/cli.js"
+    },
+    "lifecycle": {
+      "install": "node scripts/install-with-prebuilds.js",
+      "postinstall": "node scripts/postinstall.js"
+    },
+    "pins": {},
+    "time": "2026-12-19T18:00:57.617249+00:00",
+    "bytes": 10627047,
+    "sha256": "fc2ee6abecf3ae7acfed7808ce40911e8f9442617cce04f9d9f7ff60960b174d",
+    "selected": {
+      "package/bin/cli.js": "b9adf24750ff1b13f50a064f203cf61c7682953486c1521b605ca66704947825",
+      "package/src/cli/legacy-flags.js": "94707518fba49f8bb8e4e1ffb3665a4e8e28c29995fb397aae1c0850ec9cd071"
+    }
+  },
+  {
+    "source": "https://registry.npmjs.org/ruflo/3.88.0",
+    "name": "ruflo",
+    "version": "3.88.0",
+    "integrity": "sha512-tt5TGgDkjbJ/m705czWNYDfXMIK3I3aX+hLbLXCpcTsqLeGURo3KNiMcu1l3T5ynekMy+gLD8S3IBC8yctAkzQ==",
+    "url": "https://registry.npmjs.org/ruflo/-/ruflo-3.88.0.tgz",
+    "unpacked": 55432,
+    "files": 3,
+    "git": null,
+    "license": "MIT",
+    "bin": {
+      "ruflo": "bin/ruflo.js"
+    },
+    "lifecycle": {},
+    "pins": {
+      "@claude-flow/cli": "3.88.0"
+    },
+    "time": "2026-12-19T18:00:55.364655+00:00",
+    "bytes": 16319,
+    "sha256": "22931e617ab605051ab81ed203cd4ec2d1a8dbb25bbf5b0b63f98ceb7575d89f",
+    "selected": {
+      "package/bin/ruflo.js": "0c7c95627029df1a9b7cef2f1d892262446b289b390205205289bcf9cad74ca3"
+    }
+  }
+]

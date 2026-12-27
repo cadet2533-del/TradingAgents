@@ -1,0 +1,13 @@
+# Keep data, credentials and generated artifacts out of the local source index.
+graphify-out/
+runs/
+.env*
+*.pem
+*.key
+*.json
+*.jsonl
+*.csv
+*.parquet
+*.gz
+*.md
+*.txt
